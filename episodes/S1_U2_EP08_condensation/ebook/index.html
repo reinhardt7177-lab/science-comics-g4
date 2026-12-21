@@ -824,7 +824,7 @@
             <div class="teaser-block">
               <div class="teaser-head">
                 <span>🗺️ 오늘의 탐험 미리보기</span>
-                <span>총 12컷 · 🎬 라이브 컷 0편</span>
+                <span>총 12컷 · 🎬 라이브 컷 4편</span>
               </div>
               <div class="teaser-grid">
         <div class="teaser-tile">
@@ -844,7 +844,7 @@
         </div>
             </div>
             <div class="guide-tip-box">
-              <strong>💡 전자책 200% 즐기는 법</strong> · 페이지 클릭 / <strong>← →</strong> 키로 넘기기 · <strong> 🎬 움직여 보기</strong>로 애니메이션 재생 · <strong>🔍</strong> 클릭으로 크게 보기
+              <strong>💡 전자책 200% 즐기는 법</strong> · 페이지 클릭 / <strong>← →</strong> 키로 넘기기 · <strong>1컷, 3컷, 8컷, 9컷 🎬 움직여 보기</strong>로 애니메이션 재생 · <strong>🔍</strong> 클릭으로 크게 보기
             </div>
           </div>
           <div class="page-folio">— 2 —</div>
@@ -915,10 +915,22 @@
       <div class="panel-frame">
         <img class="panel-img" src="assets/panel_01.png" alt="컷 01" loading="eager" />
         
+        <video class="panel-video" id="panel-video-1" src="assets/ep08_panel01_i2v.mp4" loop muted playsinline preload="metadata"></video>
         
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">하루</span>
+              <span>으악!! 닦아도 닦아도 얼음 컵 바깥에 물방울이 또 생겨! 컵이 새나 봐!</span>
+            </div>
+            
         <span class="panel-num-chip">#01</span>
         
-        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '햇살 따스한 공원 야외 테라스 테이블! 하루가 차가운 얼음물 컵 바깥에 송글송글 맺힌 물방울을 휴지로 닦아 보지만 금방 또 맺히자 &#x27;어?! 컵에 눈에 안 보이는 구멍이 뚫렸나?!&#x27; 놀란다.', '')" title="크게 보기">🔍</button>
+        <button class="live-toggle-btn" data-panel="1" onclick="toggleLiveVideo(event, 1)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '햇살 따스한 공원 야외 테라스 테이블! 하루가 차가운 얼음물 컵 바깥에 송글송글 맺힌 물방울을 휴지로 닦아 보지만 금방 또 맺히자 &#x27;어?! 컵에 눈에 안 보이는 구멍이 뚫렸나?!&#x27; 놀란다.', 'assets/ep08_panel01_i2v.mp4')" title="크게 보기">🔍</button>
       </div>
     </div>
     
@@ -951,10 +963,22 @@
       <div class="panel-frame">
         <img class="panel-img" src="assets/panel_03.png" alt="컷 03" loading="eager" />
         
+        <video class="panel-video" id="panel-video-3" src="assets/ep08_panel03_i2v.mp4" loop muted playsinline preload="metadata"></video>
         
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">코미</span>
+              <span>공기 속 투명 수증기가 차가운 곳을 만나 물방울로 변하는 게 바로 &#x27;응결&#x27;이야!</span>
+            </div>
+            
         <span class="panel-num-chip">#03</span>
         
-        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '코미가 야외에서 빛나는 포털을 열어 하루·서윤이를 에메랄드빛 무인도 해변으로 워프시킨다! 하늘 위로 공기 중 투명 수증기가 차가운 표면과 만나 물방울로 변하는 &#x27;응결&#x27; 원리 홀로그램이 환상적으로 펼쳐진다!', '')" title="크게 보기">🔍</button>
+        <button class="live-toggle-btn" data-panel="3" onclick="toggleLiveVideo(event, 3)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '코미가 야외에서 빛나는 포털을 열어 하루·서윤이를 에메랄드빛 무인도 해변으로 워프시킨다! 하늘 위로 공기 중 투명 수증기가 차가운 표면과 만나 물방울로 변하는 &#x27;응결&#x27; 원리 홀로그램이 환상적으로 펼쳐진다!', 'assets/ep08_panel03_i2v.mp4')" title="크게 보기">🔍</button>
       </div>
     </div>
     
@@ -1030,10 +1054,22 @@
       <div class="panel-frame">
         <img class="panel-img" src="assets/panel_08.png" alt="컷 08" loading="eager" />
         
+        <video class="panel-video" id="panel-video-8" src="assets/ep08_panel08_i2v.mp4" loop muted playsinline preload="metadata"></video>
         
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">코미</span>
+              <span>바닷물만 증발해 비닐에 응결된 뒤, 맑은 물방울이 똑똑 컵으로 모이고 있어!</span>
+            </div>
+            
         <span class="panel-num-chip">#08</span>
         
-        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '뜨거운 태양 아래 기적이 일어난다!! 대야 속 바닷물에서 소금은 남고 순수한 물만 수증기로 증발 → 비닐 안쪽에 닿아 맑은 물방울로 응결 → 오목한 조약돌 아래로 모여 가운데 컵으로 똑똑 떨어진다!', '')" title="크게 보기">🔍</button>
+        <button class="live-toggle-btn" data-panel="8" onclick="toggleLiveVideo(event, 8)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '뜨거운 태양 아래 기적이 일어난다!! 대야 속 바닷물에서 소금은 남고 순수한 물만 수증기로 증발 → 비닐 안쪽에 닿아 맑은 물방울로 응결 → 오목한 조약돌 아래로 모여 가운데 컵으로 똑똑 떨어진다!', 'assets/ep08_panel08_i2v.mp4')" title="크게 보기">🔍</button>
       </div>
     </div>
     </div>
@@ -1051,10 +1087,22 @@
       <div class="panel-frame">
         <img class="panel-img" src="assets/panel_09.png" alt="컷 09" loading="eager" />
         
+        <video class="panel-video" id="panel-video-9" src="assets/ep08_panel09_i2v.mp4" loop muted playsinline preload="metadata"></video>
         
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">하루</span>
+              <span>우와!! 전혀 안 짜고 엄청 깨끗한 물이야!! 증발과 응결로 생존 대성공!!</span>
+            </div>
+            
         <span class="panel-num-chip">#09</span>
         
-        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '하루가 컵에 모인 맑은 물을 한 모금 마셔 보고 &#x27;우와!! 전혀 안 짜고 엄청 시원하고 깨끗한 물이야!! 과학 대성공!!&#x27; 외치며 서윤·코미와 환호한다!', '')" title="크게 보기">🔍</button>
+        <button class="live-toggle-btn" data-panel="9" onclick="toggleLiveVideo(event, 9)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '하루가 컵에 모인 맑은 물을 한 모금 마셔 보고 &#x27;우와!! 전혀 안 짜고 엄청 시원하고 깨끗한 물이야!! 과학 대성공!!&#x27; 외치며 서윤·코미와 환호한다!', 'assets/ep08_panel09_i2v.mp4')" title="크게 보기">🔍</button>
       </div>
     </div>
     
@@ -1343,11 +1391,11 @@
                 <div class="shelf-unit">
                   <div class="shelf-unit-title">3. 땅의 변화 <em>(지구와 우주)</em></div>
                   <div class="shelf-ep-list">
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S1_U3_EP09_river_landforms/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP09</span>
                           <span class="shelf-ep-title">강물이 조각한 지구! 침식·운반·퇴적</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
                         <div class="shelf-ep planned">
                           <span class="shelf-ep-id">EP10</span>

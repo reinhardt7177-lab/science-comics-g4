@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U3_EP09",
+  "title": "강물이 조각한 지구! 침식·운반·퇴적",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP09_river_landforms\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit riverbank pebble shore, gentle crystal river ripples shimmer and sparkle in golden morning sunlight while willow leaves sway softly in the breeze; Haru turns the smooth round pebble admiring it with sparkling eyes and Seoyun smiles warmly nodding beside him. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강가에서 주운 둥글둥글하고 매끈한 조약돌! 처음부터 이렇게 생겼을까요, 아니면 강물이 만들어 준 걸까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP09_river_landforms\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy adventure motion with locked camera. High on the sunlit mountain canyon overlook, gentle wind rustles grass and distant river rapids shimmer brightly across the sweeping green valley; hovering Komi's glowing cyan river-cycle hologram pulses softly with drifting light particles flowing along the winding water path while Haru and Seoyun look out in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "흐르는 강물은 바위를 깎는 침식, 흙과 돌을 옮기는 운반, 평지에 쌓는 퇴적을 반복하며 멋진 지형을 조각해요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP09_river_landforms\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime underwater fantasy motion with locked camera. Sunlit turquoise river currents and golden light shafts shimmer across the clear sandy riverbed as tiny bubbles and sand sparkles drift smoothly downstream from left to right around smooth tumbling pebbles; inside the hovering translucent bubble, Haru and Seoyun watch with delighted starry eyes while Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강물에 실려 내려가는 흙과 돌! 서로 부딪히고 구르는 동안 모난 바위가 점점 작고 매끈한 조약돌로 변해요.",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP09_river_landforms\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor celebration motion with locked camera. Across the sunlit riverside fertile plain and wildflower meadow, golden grass and yellow blossoms sway softly in the warm breeze while the calm blue river shimmers behind them; Haru cheers brightly with his arms raised, Seoyun waves happily with fluttering hair, and hovering Komi bobs with gentle sparkling light motes. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강물이 오랜 시간 실어 나른 고운 흙이 쌓여 기름진 평야가 되고, 덕분에 우리가 농사를 짓고 살아갈 수 있어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

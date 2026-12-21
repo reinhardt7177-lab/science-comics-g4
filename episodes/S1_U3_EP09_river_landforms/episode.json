@@ -1,0 +1,311 @@
+{
+  "episode_id": "S1_U3_EP09",
+  "slug": "S1_U3_EP09_river_landforms",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 땅의 변화",
+  "title": "강물이 조각한 지구! 침식·운반·퇴적",
+  "subtitle": "뾰족한 산속 바위가 어떻게 매끈한 조약돌이 됐을까? 강물 여행 대탐험!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "흐르는 물은 땅과 바위를 깎고(침식), 흙과 돌을 실어 나르며(운반), 낮고 완만한 곳에 쌓는(퇴적) 작용을 한다",
+    "강 상류는 경사가 급하고 물살이 빨라 침식이 활발하며, 좁고 깊은 계곡과 크고 모난 바위가 많다",
+    "강 하류는 경사가 완만하고 물살이 느려 퇴적이 활발하며, 넓게 굽이치는 강폭과 작고 둥근 자갈·고운 모래가 많다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny Pebble Riverbank Low-Angle Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 반짝이는 강가 자갈밭! 하루가 손바닥만 한 매끈하고 둥글둥글한 조약돌을 주워 들고 '우와, 누가 사포로 갈아 놓은 것처럼 맨들맨들해!' 놀란다.",
+      "caption": "화창한 강가 자갈밭 | 매끈한 돌의 비밀!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 여기 돌들은 누가 사포로 갈아 놓은 것처럼 엄청 매끈하고 둥글둥글해!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR RIVERBANK LOCATION, LOW-ANGLE CLOSE-UP — DO NOT draw an indoor classroom or desk! Sparkling clear shallow river water laps gently over hundreds of smooth round colorful river pebbles gleaming under golden morning sunlight with lush green willow trees and distant blue mountains behind them. Haru (left, crouching happily) holds up a super smooth round river pebble examining it in wide-eyed wonder, while Seoyun (right, crouching beside him holding her blue field notebook) smiles knowingly holding a small sketch of a sharp mountain rock.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit riverbank pebble shore, gentle crystal river ripples shimmer and sparkle in golden morning sunlight while willow leaves sway softly in the breeze; Haru turns the smooth round pebble admiring it with sparkling eyes and Seoyun smiles warmly nodding beside him. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강가에서 주운 둥글둥글하고 매끈한 조약돌! 처음부터 이렇게 생겼을까요, 아니면 강물이 만들어 준 걸까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Park Sandbox Water-Runoff High-Angle Experiment",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "공원 모래밭 위에서 직접 실험! 경사진 흙 언덕에 물조리개로 물을 붓자 윗부분은 깎여 골짜기가 생기고(침식), 흙이 흘러 내려가(운반), 아래 평지에 부채꼴로 쌓인다(퇴적)!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "위쪽은 깎이고, 아래 평지엔 쌓이지?",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "오오! 물줄기가 진짜 땅을 조각하는 조각가 같아!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "졸졸졸~", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR PARK SANDBOX LOCATION, ELEVATED HIGH-ANGLE TOP-DOWN SHOT — DO NOT draw an indoor classroom or desk! Bright green park lawn and sunny wooden playground border surround a big sculpted mound of warm golden sand and soil. Seoyun (right) tilts a bright blue watering can gently pouring clear water down the top slope, carving a neat narrow mini river channel down the hill (erosion), carrying tiny sandy ribbons downward (transportation), and spreading a wide fan-shaped mini sand delta at the flat bottom (deposition)! Haru (left) kneels close pointing excitedly at the mini delta.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Mountain-to-Sea Canyon Portal Hero Cover Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 야외 강가에서 거대한 교과서 포털을 열어 산속 상류부터 넓은 하류까지 한눈에 내려다보이는 웅장한 협곡 전망대로 워프! 빛나는 청록색 홀로그램이 침식·운반·퇴적 3단계를 보여준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "흐르는 물이 땅을 깎는 '침식', 실어 나르는 '운반', 쌓는 '퇴적'을 따라가 보자!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "우웅~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli MAJESTIC MOUNTAIN RIVER CANYON OVERLOOK wide hero shot — COMPLETELY NEW OUTDOOR LOCATION, NO classroom! Standing on a sunlit rocky scenic cliff ledge high above a sweeping turquoise river winding from rugged alpine peaks down into a lush wide green valley and sparkling distant sea under a vivid blue sky with towering white clouds: Haru (bottom-left, amazed adventurous pose), Seoyun (bottom-right, sparkling excited eyes), and hovering robot mascot Komi (upper-right) gaze at a dazzling glowing translucent cyan arc hologram floating above the open textbook showing three crisp visual arrows along the river path (carving cliff rock, rolling pebbles downstream, settling golden sandbar). Generous clear blue sky at top-left.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy adventure motion with locked camera. High on the sunlit mountain canyon overlook, gentle wind rustles grass and distant river rapids shimmer brightly across the sweeping green valley; hovering Komi's glowing cyan river-cycle hologram pulses softly with drifting light particles flowing along the winding water path while Haru and Seoyun look out in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "흐르는 강물은 바위를 깎는 침식, 흙과 돌을 옮기는 운반, 평지에 쌓는 퇴적을 반복하며 멋진 지형을 조각해요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Dramatic Upper-River Rocky Gorge Low-Angle",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "경사가 가파르고 물살이 빠른 강 상류 V자 계곡! 나무 안전 전망대에서 내려다보니 크고 뾰족모난 바위들 사이로 하얀 물보라가 거세게 쏟아지며 땅을 깊게 깎아 내리고 있다!",
+      "caption": "강 상류 계곡 | 경사 급함·빠른 물살",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 여기 바위는 엄청 크고 뾰족뾰족해! 물살도 진짜 빠르다!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "콸콸콸!!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "COMPLETELY NEW DRAMATIC UPPER-RIVER MOUNTAIN GORGE LOCATION, DYNAMIC LOW-ANGLE WIDE SHOT — DO NOT draw an indoor classroom or desk! Towering steep rocky cliffs frame a narrow deep V-shaped alpine valley filled with roaring crystal-clear whitewater rapids crashing vigorously over HUGE sharp jagged angular boulders beneath dappled sunlit pine trees! Standing safely behind a sturdy rustic wooden viewing railing perched on the side rock, Haru (left) braces his cap smiling excitedly pointing down at the jagged giant boulders while Seoyun (right) holds her notebook observing the fast rushing rapids.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Underwater Crystal Riverbed Micro-Dive Cutaway",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 투명 보호 버블을 타고 시원한 강물 속으로 쏙! 빠른 물살에 휩쓸린 모난 돌들이 서로 부딪치고 구르면서 모서리가 둥글게 깎여 하류로 '운반'되는 장면이 눈앞에 펼쳐진다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "물살을 타고 굴러가면서 돌끼리 부딪혀 깎여! 이렇게 작고 둥글어지며 운반돼!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "데굴데굴!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW MAGICAL UNDERWATER CRYSTAL RIVERBED FANTASY SHOT — DO NOT draw an indoor classroom or desk! Inside sunlit turquoise-emerald rushing river water laced with golden sunbeams piercing from the rippling surface above, swirling translucent current ribbons carry stones along the riverbed from left (larger angular stones) to right (smaller rounded smoother pebbles) amidst swirling golden sand particles and tiny sparkling bubbles! Hovering inside a glowing transparent glass-like observation bubble on the upper-left, Komi points excitedly while Haru and Seoyun press their hands gently against the bubble peering amazed at the rolling stones!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime underwater fantasy motion with locked camera. Sunlit turquoise river currents and golden light shafts shimmer across the clear sandy riverbed as tiny bubbles and sand sparkles drift smoothly downstream from left to right around smooth tumbling pebbles; inside the hovering translucent bubble, Haru and Seoyun watch with delighted starry eyes while Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강물에 실려 내려가는 흙과 돌! 서로 부딪히고 구르는 동안 모난 바위가 점점 작고 매끈한 조약돌로 변해요."
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Middle-River Suspension Bridge Winding Bend Overlook",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "시원한 바람이 부는 강 중류 나무 출렁다리 위! 굽이굽이 흐르는 강물에서 바깥쪽은 물살이 빨라 깎이고(침식), 안쪽은 물살이 느려 모래가 하얗게 쌓이는(퇴적) 신기한 곡류를 발견한다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "굽이친 강 바깥쪽은 깎이고, 안쪽은 느려서 모래밭이 쌓였어!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "한 번에 침식이랑 퇴적이 둘 다 일어나는 거구나! 완전 신기해!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "휘휘~", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT MIDDLE-RIVER WOODEN SUSPENSION BRIDGE LOCATION, DIAGONAL HIGH-ANGLE OVERLOOK — DO NOT draw an indoor classroom or desk! High above a sweeping S-curved turquoise river valley framed by golden-green hills, the camera looks diagonally past a sturdy modern wooden suspension bridge walkway where Seoyun (right) points down toward the vivid river bend below: the outer curve clearly shows a steeper cut rocky bank where fast water flows, while the inner curve displays a wide bright curving cream-white sandbar beach of deposited sand! Haru (left) leans cheerfully against the safe steel cable railing grinning amazed.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Wide Golden Lower-River Delta & Sandbar Panorama",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "강폭이 엄청 넓어지고 물살이 잔잔해진 강 하류와 넓은 모래섬(삼각주)! 서윤이가 보드라운 고운 모래를 손에 쥐어 보이고 하루는 작고 둥근 자갈을 찾으며 환호한다!",
+      "caption": "강 하류 모래섬 | 경사 완만·느린 물살",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "여긴 강폭이 바다처럼 넓고 물이 느려! 모래가 진짜 부들부들해!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "사르르~", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW WIDE SUNLIT LOWER-RIVER SANDY DELTA LOCATION, SWEEPING PANORAMIC SHOT — DO NOT draw an indoor classroom or desk! Under a vast golden afternoon sky with warm puffy clouds and flying white river gulls, an ultra-wide calm glistening silver-blue river meanders slowly beside a sprawling golden-cream sandy river island and lush green reeds stretching toward a distant horizon. Seoyun (right) lets ultra-fine golden sand trickle softly through her smiling fingertips, while Haru (left) holds up a tiny smooth rounded pebble grinning happily.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Wooden Riverside Deck 3-Stage Rock Comparison Close-Up",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "강가 나무 데크 위에서 상류·중류·하류 돌 3단 변신 비교! 크고 모난 상류 바위 → 모서리가 둥글어진 중류 돌 → 작고 매끈한 하류 자갈과 고운 모래를 한눈에 확인한다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "상류→중류→하류로 내려올수록 돌은 작고 둥글어지고 모래가 많아져!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "긴 강물 여행을 하면서 뾰족함이 쏙 빠졌구나! 완전 이해됐어!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "딱 정리!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR RIVERSIDE WOODEN OBSERVATION DECK TABLE, CLEAR OVER-THE-SHOULDER COMPARISON SHOT — DO NOT draw an indoor classroom! Sunny sparkling blue river and green hills glow softly out of focus behind a wooden park picnic railing where THREE neatly lined sample trays sit side by side in bright sunlight: left tray holds BIG sharp jagged angular grey rocks (upper river), middle tray holds medium-sized semi-rounded worn stones (middle river), and right tray holds small ultra-smooth rounded polished pebbles plus fine golden sand (lower river)! Seoyun (right) points clearly left-to-right across the three trays smiling proudly, while Haru (left) snaps his fingers grinning in an 'Aha!' moment.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Breezy Riverside Fertile Plain & Bike Path Wide Vista",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "강물이 오랜 세월 쌓아 만든 넓고 기름진 강변 평야! 푸른 논밭과 시원한 강변 자전거길이 어우러진 풍경 속에서, 퇴적 작용이 우리 생활에 얼마나 고마운지 깨닫고 환호한다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "강물이 쌓아 준 기름진 퇴적 평야 덕분에 맛있는 곡식과 멋진 공원이 생겼어!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "와아!!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT KOREAN RIVERSIDE FERTILE GREEN PLAIN & BIKE PATH VISTA — DO NOT draw an indoor classroom! Bright emerald rice fields, blooming yellow wildflower meadows, and a scenic curving riverside bicycle path stretch warmly along a wide calm shimmering river under clear bright summer skies. Standing proudly beside two cute parked kids' bicycles with backpacks, Haru (left) throws both arms up cheering cheerfully, Seoyun (right) waves smiling warmly with her hair blowing in the fresh breeze, and hovering Komi zooms happily radiating golden sunlit sparkle trails!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor celebration motion with locked camera. Across the sunlit riverside fertile plain and wildflower meadow, golden grass and yellow blossoms sway softly in the warm breeze while the calm blue river shimmers behind them; Haru cheers brightly with his arms raised, Seoyun waves happily with fluttering hair, and hovering Komi bobs with gentle sparkling light motes. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강물이 오랜 시간 실어 나른 고운 흙이 쌓여 기름진 평야가 되고, 덕분에 우리가 농사를 짓고 살아갈 수 있어요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Sturdy Stone Riverbank Embankment & Willow Roots Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "마을 앞 강둑 산책길! 비가 많이 내려 강물이 거세져도 흙이 쓸려 내려가지 않게 튼튼하게 쌓은 돌 제방과 땅을 꽉 잡아 주는 버드나무 뿌리의 과학적 역할을 확인한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "비 많이 올 때 흙이 안 깎이게 돌 제방이랑 나무 뿌리가 꽉 잡아 주는구나!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "서윤",
+          "text": "자연의 힘도 알고 마을도 안전하게 지키는 멋진 과학 지혜야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT RIVERSIDE STONE EMBANKMENT & WILLOW TREE PROMENADE SHOT — DO NOT draw an indoor classroom! Along a clean curved riverbank park walkway, sturdy terraced natural stone retaining blocks and thick healthy willow tree roots firmly anchor the grassy riverbank above clear flowing water, protecting cozy riverside Korean houses visible farther inland under sunny blue skies. Haru (left) kneels touching the sturdy stone embankment nodding impressed, while Seoyun (right) stands beside him smiling warmly sketching the strong tree roots in her notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sky-High Hot-Air Balloon Summary Panorama",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "알록달록 과학 탐험 열기구 전망대! 하늘 높이 떠올라 산속 상류부터 바다로 이어지는 강줄기 전체를 내려다보며 코미가 침식·운반·퇴적 3대 핵심 아이콘 홀로그램을 깔끔하게 정리한다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "오늘의 핵심! 흐르는 물의 3대 마법, 침식(깎기)·운반(옮기기)·퇴적(쌓기) 완벽 마스터!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Breathtaking sunlit SKY-HIGH HOT-AIR BALLOON BASKET OVERLOOK summary illustration floating high above a sweeping picturesque river running from rugged mountain peaks down through green fertile plains to a sparkling blue ocean under vivid sky clouds (NO indoor classroom!). Inside the warm woven balloon basket railing, Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving enthusiastic thumbs-up, while Komi hovers brightly in upper-center with generous clear sky headroom! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display are THREE clear side-by-side icons: (1) a steep mountain waterfall carving rock (erosion), (2) flowing waves rolling jagged stones into smooth pebbles (transportation), and (3) a wide golden fan-shaped delta sandbar settling calmly (deposition)!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Crimson Sunset Volcanic Island Sea Horizon Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛이 타오르는 바다 절벽 끝 전망대! 강물이 바다와 만나는 먼 수평선 너머로 거대한 검은 화산섬이 붉은 연기와 마그마 빛을 뿜어내며 다음 화 EP10(화산과 화성암)을 장엄하게 예고한다!",
+      "caption": "다음 화 예고: 부글부글 마그마 대폭발! 화산과 화성암",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어어?! 저기 먼 바다 건너 산에서 붉은 연기랑 번쩍이는 불빛이 올라와!!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화엔 뜨거운 땅속 마그마의 비밀! 화산 폭발 탐험으로 출발하자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking cinematic Makoto Shinkai twilight sunset OCEAN CLIFF OVERLOOK teaser wide shot — COMPLETELY NEW DRAMATIC VOLCANIC HORIZON LOCATION, NO classroom! Standing on a breezy coastal grass cliff where the sparkling river delta meets the vast deep violet-orange sunset sea, Haru (left) points wide-eyed toward the dramatic distant ocean horizon where a majestic dark cone-shaped volcanic island rises silhouetted against blazing crimson-gold clouds with a dramatic glowing orange crater plume and billowing ash cloud stretching into the twilight sky! Seoyun (right) gasps holding her science notebook excitedly, and floating Komi hovers right beside them winking mysteriously in the warm sunset glow!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "흐르는 물은 바위와 흙을 깎는 침식, 흙과 돌을 실어 나르는 운반, 낮고 완만한 곳에 쌓는 퇴적 작용을 하며 땅의 모양을 바꿉니다.",
+    "강 상류는 경사가 급하고 물살이 빨라 침식 작용이 활발하며, 좁고 깊은 계곡과 크고 모난 바위가 많습니다.",
+    "강 하류는 경사가 완만하고 물살이 느려 퇴적 작용이 활발하며, 넓은 강폭·모래밭과 작고 둥근 자갈·고운 모래가 많습니다."
+  ],
+  "quiz": [
+    {
+      "question": "경사가 급하고 물살이 빠른 '강 상류'에서 가장 활발하게 일어나는 물의 작용과, 그곳에서 쉽게 볼 수 있는 돌의 특징은 무엇인가요?",
+      "context": "하루와 서윤이가 안전 전망대에서 내려다본 V자 계곡을 떠올려 보세요!",
+      "options": [
+        "퇴적 작용 — 작고 매끈한 둥근 자갈과 고운 모래가 많다",
+        "침식 작용 — 크고 모가 난 뾰족한 바위가 많다",
+        "응결 작용 — 바닷물이 얼어서 얼음 바위가 많다",
+        "증발 작용 — 돌이 모두 수증기로 사라진다"
+      ],
+      "answer": "2번 (침식 작용 — 크고 모가 난 뾰족한 바위가 많다)",
+      "explanation": "강 상류는 경사가 급하고 물살이 빨라 땅과 바위를 깎아 내리는 '침식 작용'이 활발하며, 아직 멀리 굴러가지 않아 크고 모난 바위가 많습니다."
+    },
+    {
+      "question": "강 상류에 있던 크고 뾰족한 바위가 강 하류로 내려올수록 작고 둥글둥글해지는 가장 알맞은 까닭은 무엇인가요?",
+      "context": "코미의 투명 보호 버블을 타고 물속을 관찰했던 장면을 기억해 보세요!",
+      "options": [
+        "물속 물고기들이 바위를 갉아 먹어서",
+        "햇볕에 바위가 녹아서 동그랗게 굳어서",
+        "강물에 운반되며 다른 돌이나 바닥과 계속 부딪히고 깎여서",
+        "사람들이 강가마다 돌을 갈아 놓아서"
+      ],
+      "answer": "3번 (강물에 운반되며 다른 돌이나 바닥과 계속 부딪히고 깎여서)",
+      "explanation": "돌이 빠른 강물에 실려 운반되는 동안 서로 부딪히고 구르면서 뾰족한 모서리가 깎여 나가 점점 작고 둥근 자갈이 됩니다."
+    },
+    {
+      "question": "강물이 굽이쳐 흐르는 중류 곡류 지형에서, 바깥쪽과 안쪽에 일어나는 작용을 올바르게 짝지은 것은 무엇인가요?",
+      "context": "출렁다리 위에서 서윤이가 가리켰던 굽이친 강물 모습을 떠올려 보세요!",
+      "options": [
+        "바깥쪽: 물살이 빨라 깎임(침식) / 안쪽: 물살이 느려 쌓임(퇴적)",
+        "바깥쪽: 물살이 느려 쌓임(퇴적) / 안쪽: 물살이 빨라 깎임(침식)",
+        "바깥쪽과 안쪽 모두 물이 얼어붙는다",
+        "바깥쪽과 안쪽 모두 모래가 전혀 생기지 않는다"
+      ],
+      "answer": "1번 (바깥쪽: 물살이 빨라 깎임(침식) / 안쪽: 물살이 느려 쌓임(퇴적))",
+      "explanation": "굽이쳐 흐르는 강물은 바깥쪽의 물살이 더 빨라 강둑이 깎이는 침식이 일어나고, 안쪽은 물살이 느려 흙과 모래가 쌓이는 퇴적(모래밭)이 일어납니다."
+    }
+  ]
+}
