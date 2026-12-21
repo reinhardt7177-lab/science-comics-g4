@@ -1,0 +1,58 @@
+{
+  "episode_id": "S1_U1_EP01",
+  "title": "철만 쏙쏙! 보이지 않는 자석의 손",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP01_magnet\\raw_panels\\panel_03.png",
+      "motion_prompt": "Smooth 2D feature anime animation. Haru lowers the red-and-blue bar magnet slowly over the sunlit desk; glowing translucent cyan magnetic ribbons shimmer and pull steel paperclips and screws upward through the air to snap onto the magnet while the shiny coin, aluminum foil ball, and pencil remain untouched on the wood desk. Golden dust motes drift gently in the warm afternoon sunbeam.",
+      "narration_ko": "분명 다 반짝이는 금속인데, 왜 클립이랑 나사만 공중으로 날아붙고 동전이랑 알루미늄 호일은 꿈쩍도 안 할까요?",
+      "duration": 6,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_04",
+      "panel_no": 4,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP01_magnet\\raw_panels\\panel_04.png",
+      "motion_prompt": "Smooth 2D Ghibli-Shinkai anime motion. Glowing cyan and golden light particles swirl upward from the open textbook as Komi pops out gracefully, hovers with a playful spin, and waves its tiny floating robot arms while Haru and Seoyun react with sparkling eyes.",
+      "narration_ko": "바로 그때, 펼쳐진 과학 교과서에서 작은 과학 요정 로봇 코미가 튀어나왔어요!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP01_magnet\\raw_panels\\panel_05.png",
+      "motion_prompt": "Smooth 2D anime science visualization. Komi projects a sweeping translucent cyan hologram beam across the items on the desk; as the beam passes, the steel clip and iron nail light up with a gentle blue outline while the coin, foil ball, plastic ruler, and wooden pencil stay unlit.",
+      "narration_ko": "코미의 스캐너가 알려준 비밀! 자석은 모든 금속이 아니라, 오직 철로 만들어진 물체만 끌어당긴답니다.",
+      "duration": 6,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_08",
+      "panel_no": 8,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP01_magnet\\raw_panels\\panel_08.png",
+      "motion_prompt": "Smooth 2D anime experiment close-up. Seoyun glides the red-and-blue magnet smoothly beneath the horizontal sheet of drawing paper; glowing translucent cyan force waves pass right through the paper, causing the steel paperclip on top to slide smoothly across the paper following the magnet underneath.",
+      "narration_ko": "게다가 자석의 힘은 떨어져 있어도 작용하고, 종이나 유리 같은 얇은 물체도 거뜬히 통과해요!",
+      "duration": 6,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_05_panel_10",
+      "panel_no": 10,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP01_magnet\\raw_panels\\panel_10.png",
+      "motion_prompt": "Smooth 2D feature anime floor-level shot. Haru pushes the magnet-tipped ruler into the shadowy locker gap; glowing cyan magnetic sparks flare as the steel keychain slides forward and snaps cleanly onto the magnet, while Seoyun and Komi cheer in the warm sunlit background.",
+      "narration_ko": "보이지 않는 자석의 힘으로 손이 닿지 않던 틈새 속 철 열쇠고리 구출 성공!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

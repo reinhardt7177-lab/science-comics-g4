@@ -1,0 +1,1892 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EP01 철만 쏙쏙! 보이지 않는 자석의 손 | 교과서 코믹스 전자책</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Jua&family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --desk-bg-1: #3a291d;
+    --desk-bg-2: #1c130d;
+    --cover-navy-1: #1e2f52;
+    --cover-navy-2: #111b31;
+    --gold: #e6be6a;
+    --gold-bright: #ffe08a;
+    --paper: #fcf7eb;
+    --ink: #241a15;
+    --ink-soft: #5c4f45;
+    --accent-cyan: #1084b5;
+    --ribbon: #b92836;
+    /* Full-screen grand hardcover sizing */
+    --page-h: calc(100vh - 94px);
+    --page-w: min(calc((100vw - 40px) / 2), calc(var(--page-h) * 0.80));
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+    font-family: "Noto Sans KR", "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    color: var(--ink);
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(255, 224, 168, 0.16), transparent 64%),
+      repeating-linear-gradient(90deg, rgba(255,255,255,0.014) 0px, rgba(255,255,255,0.014) 2px, transparent 2px, transparent 22px),
+      linear-gradient(165deg, var(--desk-bg-1) 0%, var(--desk-bg-2) 100%);
+    user-select: none;
+  }
+
+  /* Slim floating top toolbar */
+  .topbar {
+    position: fixed; top: 0; left: 0; right: 0; height: 44px; z-index: 200;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 18px;
+    background: linear-gradient(180deg, rgba(14, 9, 6, 0.82), rgba(14, 9, 6, 0.0));
+    color: #f6ede0;
+  }
+  .brand-pill {
+    display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 13.5px;
+  }
+  .brand-emblem {
+    font-family: "Jua", "Noto Sans KR", sans-serif;
+    background: linear-gradient(135deg, var(--gold-bright), #c89438);
+    color: #1c130b; padding: 3px 11px; border-radius: 999px; font-size: 13px; letter-spacing: 0.02em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+  }
+  .top-actions { display: flex; align-items: center; gap: 7px; }
+  .tool-btn {
+    background: rgba(255, 248, 236, 0.12);
+    border: 1px solid rgba(230, 190, 106, 0.34);
+    color: #f8efe1; padding: 5px 11px; border-radius: 9px;
+    font-size: 12px; font-weight: 700; cursor: pointer;
+    backdrop-filter: blur(8px); transition: all 0.16s ease;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .tool-btn:hover {
+    background: rgba(230, 190, 106, 0.28); border-color: var(--gold-bright); transform: translateY(-1px);
+  }
+  .tool-btn.active {
+    background: var(--gold); color: #1d140c; border-color: var(--gold-bright);
+  }
+
+  /* Full-Screen Book Stage */
+  .stage {
+    position: relative; width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    padding: 44px 18px 50px;
+    perspective: 2800px;
+  }
+
+  .book-wrapper {
+    position: relative;
+    width: calc(var(--page-w) * 2);
+    height: var(--page-h);
+    transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    transform-style: preserve-3d;
+  }
+  .book-wrapper.closed-front { transform: translateX(calc(var(--page-w) * -0.5)); }
+  .book-wrapper.closed-back { transform: translateX(calc(var(--page-w) * 0.5)); }
+
+  /* Realistic grounded shadow */
+  .book-shadow {
+    position: absolute; inset: 12px 6px -18px 6px;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.28) 62%, transparent 82%);
+    filter: blur(18px); pointer-events: none; z-index: 0;
+    transition: all 0.65s ease;
+  }
+  .book-wrapper.closed-front .book-shadow { left: 50%; right: 0; }
+  .book-wrapper.closed-back .book-shadow { left: 0; right: 50%; }
+
+  /* Hardcover linen boards & stacked paper edges */
+  .hardcover-board {
+    position: absolute; top: -7px; bottom: -7px; width: calc(var(--page-w) + 9px);
+    background:
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 1px, transparent 1px, transparent 4px),
+      linear-gradient(145deg, var(--cover-navy-1), var(--cover-navy-2));
+    border: 2px solid rgba(230, 190, 106, 0.52);
+    box-shadow: 0 22px 46px rgba(0,0,0,0.52);
+    pointer-events: none; transition: opacity 0.45s ease;
+  }
+  .hardcover-board.left { left: -9px; border-radius: 14px 2px 2px 14px; }
+  .hardcover-board.right { right: -9px; border-radius: 2px 14px 14px 2px; }
+  .book-wrapper.closed-front .hardcover-board.left { opacity: 0; }
+  .book-wrapper.closed-back .hardcover-board.right { opacity: 0; }
+
+  .paper-stack {
+    position: absolute; top: 3px; bottom: 3px; width: 12px; pointer-events: none; z-index: 1;
+    background: repeating-linear-gradient(90deg, #ece0c7 0px, #d5c5a7 1.5px, #f8f0df 3px);
+    transition: opacity 0.4s ease;
+  }
+  .paper-stack.left { left: -3px; border-radius: 4px 0 0 4px; }
+  .paper-stack.right { right: -3px; border-radius: 0 4px 4px 0; }
+  .book-wrapper.closed-front .paper-stack.left { opacity: 0; }
+  .book-wrapper.closed-back .paper-stack.right { opacity: 0; }
+
+  /* Crimson Silk Bookmark Ribbon peeking at the spine */
+  .bookmark-ribbon {
+    position: absolute; top: -6px; left: calc(50% - 10px); width: 20px; height: 56px;
+    z-index: 95; pointer-events: none;
+    background: linear-gradient(90deg, #8e1925 0%, #cf3241 48%, #8f1a26 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.42));
+    transition: opacity 0.4s ease;
+  }
+  .book-wrapper.closed-front .bookmark-ribbon,
+  .book-wrapper.closed-back .bookmark-ribbon { opacity: 0; }
+
+  /* 3D Flipping Sheets */
+  .sheet {
+    position: absolute; top: 0; left: 50%;
+    width: 50%; height: 100%;
+    transform-origin: left center;
+    transform-style: preserve-3d;
+    transition: transform 0.84s cubic-bezier(0.32, 0.08, 0.18, 1);
+    cursor: pointer;
+  }
+  .sheet.flipped { transform: rotateY(-180deg); }
+
+  /* Realistic curved-page illumination */
+  .face {
+    position: absolute; inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    overflow: hidden;
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(rgba(110, 82, 48, 0.032) 1px, transparent 0);
+    background-size: 18px 18px;
+  }
+  .face.front {
+    border-radius: 2px 10px 10px 2px;
+    box-shadow:
+      inset 26px 0 34px -20px rgba(38, 24, 12, 0.36),
+      inset 4px 0 6px -2px rgba(20, 12, 6, 0.2),
+      2px 0 6px rgba(0,0,0,0.12);
+  }
+  .face.back {
+    transform: rotateY(180deg);
+    border-radius: 10px 2px 2px 10px;
+    box-shadow:
+      inset -26px 0 34px -20px rgba(38, 24, 12, 0.36),
+      inset -4px 0 6px -2px rgba(20, 12, 6, 0.2),
+      -2px 0 6px rgba(0,0,0,0.12);
+  }
+
+  /* Tactile page corner curl hint */
+  .face.front::after {
+    content: ""; position: absolute; right: 0; bottom: 0; width: 32px; height: 32px;
+    background: linear-gradient(135deg, transparent 50%, rgba(120, 92, 54, 0.15) 55%, rgba(255,255,255,0.48) 100%);
+    pointer-events: none; transition: width 0.2s, height 0.2s;
+  }
+  .sheet:not(.flipped):hover .face.front::after { width: 46px; height: 46px; }
+
+  /* Luxury Hardcover Front & Back */
+  .cover-face {
+    background:
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 1px, transparent 1px, transparent 4px),
+      linear-gradient(155deg, #243860 0%, #15213c 55%, #0e1629 100%) !important;
+    color: #fff;
+    border: 2px solid rgba(230, 190, 106, 0.62);
+    box-shadow: inset 18px 0 28px rgba(0,0,0,0.48), inset -2px 0 0 rgba(255,224,138,0.4) !important;
+  }
+  .cover-face.front::after { display: none; }
+  .cover-inner {
+    position: relative; height: 100%; padding: 26px 28px 22px 36px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .cover-spine-ridge {
+    position: absolute; top: 0; bottom: 0; left: 16px; width: 5px;
+    background: linear-gradient(90deg, rgba(0,0,0,0.5), rgba(255,255,255,0.16), rgba(0,0,0,0.34));
+  }
+  .cover-border-frame {
+    position: absolute; inset: 13px 13px 13px 27px;
+    border: 1.5px solid rgba(230, 190, 106, 0.48); border-radius: 6px; pointer-events: none;
+  }
+  .gold-corner {
+    position: absolute; width: 22px; height: 22px; pointer-events: none;
+    border: 3px solid var(--gold);
+  }
+  .gold-corner.tr { top: 10px; right: 10px; border-left: none; border-bottom: none; border-radius: 0 5px 0 0; }
+  .gold-corner.br { bottom: 10px; right: 10px; border-left: none; border-top: none; border-radius: 0 0 5px 0; }
+
+  .cover-top-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .cover-series-tag {
+    font-family: "Jua", "Noto Sans KR", sans-serif;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+    color: #1b130c; font-size: 13.5px; padding: 5px 14px; border-radius: 999px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+  .cover-vol-tag {
+    color: var(--gold-bright); font-weight: 900; font-size: 13px; letter-spacing: 0.1em;
+    border: 1.5px solid rgba(255, 224, 138, 0.55); padding: 4px 12px; border-radius: 999px;
+  }
+  .cover-title-block { margin-top: 8px; }
+  .cover-kicker { font-size: 14px; color: #9ed9fa; font-weight: 700; margin-bottom: 5px; }
+  .cover-title {
+    font-family: "Jua", "Noto Sans KR", sans-serif;
+    margin: 0; font-size: clamp(28px, 2.7vw, 38px); line-height: 1.18; font-weight: 400;
+    color: #fffef9; text-shadow: 0 4px 14px rgba(0,0,0,0.48);
+  }
+  .cover-sub {
+    margin: 8px 0 0; font-size: 14.5px; color: rgba(244, 236, 222, 0.88); line-height: 1.42; font-weight: 500;
+  }
+  .cover-art-frame {
+    position: relative; margin: 14px 0; flex: 1; min-height: 0;
+    border-radius: 12px; overflow: hidden;
+    border: 2.5px solid var(--gold);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.48);
+  }
+  .cover-art-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover-live-ribbon {
+    position: absolute; left: 12px; bottom: 12px;
+    background: rgba(14, 24, 44, 0.88); color: var(--gold-bright);
+    border: 1px solid rgba(255, 224, 138, 0.6);
+    padding: 6px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    backdrop-filter: blur(6px);
+  }
+  .cover-footer {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12.5px; color: rgba(230, 190, 106, 0.92); font-weight: 700;
+    border-top: 1px solid rgba(230, 190, 106, 0.3); padding-top: 10px;
+  }
+  .open-cta {
+    background: rgba(255, 224, 138, 0.18); border: 1.5px solid var(--gold);
+    color: var(--gold-bright); padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    animation: pulseSoft 2.2s infinite;
+  }
+  @keyframes pulseSoft { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+
+  /* Interior Page Common Layout */
+  .page-inner {
+    height: 100%; padding: 16px 24px 12px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .running-header {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px; font-weight: 700; color: #7a6b5e;
+    border-bottom: 1.5px solid rgba(38, 28, 24, 0.14);
+    padding-bottom: 6px; margin-bottom: 10px; flex-shrink: 0;
+  }
+  .rh-unit { color: #1d2b49; font-weight: 900; }
+  .page-folio {
+    text-align: center; font-size: 12px; font-weight: 700; color: #8c7b69;
+    margin-top: 6px; font-family: "Gowun Batang", Georgia, serif; flex-shrink: 0;
+  }
+
+  /* Page 2: Rich Editorial Inside Cover (ZERO wasted whitespace) */
+  .inside-body {
+    flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-height: 0;
+  }
+  .inside-title-box {
+    text-align: center; padding: 12px 14px 14px;
+    background: linear-gradient(180deg, rgba(29,43,73,0.05), rgba(29,43,73,0.0));
+    border-top: 2px solid #1d2b49; border-bottom: 2px double rgba(29, 43, 73, 0.28);
+  }
+  .inside-badge {
+    display: inline-block; background: #1d2b49; color: var(--gold-bright);
+    font-size: 12px; font-weight: 800; padding: 4px 13px; border-radius: 999px; margin-bottom: 8px;
+  }
+  .inside-title-box h2 {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    margin: 4px 0; font-size: clamp(24px, 2.1vw, 31px); line-height: 1.24; color: #1a2744;
+  }
+  .inside-title-box p {
+    font-family: "Gowun Batang", serif;
+    margin: 6px 0 0; font-size: 14.5px; color: var(--ink-soft); font-weight: 700;
+  }
+
+  .goals-card {
+    background: #fffefb; border: 1.5px solid rgba(29, 43, 73, 0.2);
+    border-left: 5px solid #d99b26;
+    border-radius: 12px; padding: 14px 16px;
+    box-shadow: 0 5px 16px rgba(45, 30, 16, 0.06);
+  }
+  .goals-card h3 {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    margin: 0 0 10px; font-size: 17px; color: #1d2b49;
+  }
+  .goals-list {
+    list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px;
+    font-size: 14.5px; line-height: 1.48; font-weight: 600;
+  }
+  .goals-list li { display: flex; gap: 10px; align-items: flex-start; }
+  .goal-num {
+    width: 22px; height: 22px; border-radius: 7px; background: #1d2b49; color: var(--gold-bright);
+    font-size: 12px; font-weight: 900; flex-shrink: 0;
+    display: inline-flex; align-items: center; justify-content: center; margin-top: 1px;
+  }
+
+  /* 3-Step Visual Story Teaser Strip */
+  .teaser-block {
+    background: #f6efe0; border: 1.5px solid rgba(38, 28, 24, 0.12);
+    border-radius: 12px; padding: 10px 12px;
+  }
+  .teaser-head {
+    font-size: 12.5px; font-weight: 900; color: #6e5324; margin-bottom: 8px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .teaser-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .teaser-tile {
+    background: #fff; border-radius: 8px; overflow: hidden;
+    border: 1.5px solid rgba(38, 28, 24, 0.16);
+  }
+  .teaser-tile img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .teaser-tile span {
+    display: block; text-align: center; font-size: 11.5px; font-weight: 800;
+    padding: 4px 4px; color: #1d2b49; background: #fffdf7;
+  }
+
+  .guide-tip-box {
+    background: linear-gradient(135deg, #e7f6fd, #f4fbff);
+    border: 1.5px dashed rgba(16, 132, 181, 0.45);
+    border-radius: 12px; padding: 11px 14px; font-size: 13px; line-height: 1.55; color: #164963;
+  }
+  .guide-tip-box strong { color: #0c6a94; }
+
+  /* Page 3: Character Bible — Full Height & Big Cropped Portraits */
+  .section-heading {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    margin: 0 0 10px; font-size: clamp(20px, 1.8vw, 25px); color: #1d2b49;
+    display: flex; align-items: center; gap: 8px; flex-shrink: 0;
+  }
+  .char-list {
+    flex: 1; min-height: 0;
+    display: grid; grid-template-rows: repeat(3, 1fr); gap: 12px;
+  }
+  .char-card {
+    display: flex; gap: 14px; align-items: stretch;
+    background: var(--char-bg);
+    border: 2px solid rgba(38, 28, 24, 0.14);
+    border-left: 6px solid var(--char-accent);
+    border-radius: 14px; padding: 10px 14px;
+    box-shadow: 0 5px 14px rgba(45, 30, 16, 0.06);
+    min-height: 0;
+  }
+  .char-portrait {
+    width: 112px; border-radius: 10px; overflow: hidden; flex-shrink: 0;
+    border: 2px solid rgba(38, 28, 24, 0.16); background: #fcf6e6;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .char-portrait img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .char-info {
+    flex: 1; min-width: 0;
+    display: flex; flex-direction: column; justify-content: center; gap: 5px;
+  }
+  .char-name-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .char-name-row strong {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    font-size: 21px; color: #1d2b49;
+  }
+  .char-role-pill {
+    font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+    background: var(--char-accent); color: #fff;
+  }
+  .char-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+  .char-tag {
+    font-size: 11px; font-weight: 800; color: var(--char-accent);
+    background: #fff; border: 1px solid rgba(38, 28, 24, 0.12);
+    padding: 2px 7px; border-radius: 6px;
+  }
+  .char-desc { margin: 0; font-size: 13px; line-height: 1.44; color: var(--ink); font-weight: 500; }
+  .char-quote {
+    font-family: "Gowun Batang", serif;
+    font-size: 12.5px; font-weight: 700; color: #4c3f34;
+    background: rgba(255,255,255,0.75); padding: 4px 9px; border-radius: 8px;
+  }
+
+  /* Comic Pages (Pages 4-9): Full-Width 4:3 Panels, ZERO Sidebars! */
+  .comic-page { padding: 12px 16px 10px; }
+  .two-panel-stack {
+    flex: 1; min-height: 0;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    gap: 10px;
+  }
+  .comic-slot {
+    flex: 1; min-height: 0; width: 100%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .panel-frame {
+    position: relative;
+    height: 100%; max-width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 6px; overflow: hidden;
+    background: #1b1613;
+    box-shadow: 0 5px 14px rgba(38, 28, 24, 0.22);
+  }
+  .panel-img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+  }
+  .panel-video {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    display: none; background: #000; z-index: 4;
+  }
+  .panel-frame.playing .panel-video { display: block; }
+
+  /* Living Comic Speech Caption during video playback */
+  .live-caption-bar {
+    position: absolute; top: 10px; left: 10px; right: 10px; z-index: 6;
+    display: none; align-items: center; gap: 8px;
+    background: rgba(255, 253, 246, 0.92); color: #241a15;
+    border: 2px solid #241a15; border-radius: 14px;
+    padding: 6px 12px; font-size: 13px; font-weight: 800;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.28);
+  }
+  .panel-frame.playing .live-caption-bar { display: flex; }
+  .live-speaker {
+    background: #ffd64f; color: #241a15; padding: 2px 8px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 900; flex-shrink: 0; border: 1.5px solid #241a15;
+  }
+
+  .panel-num-chip {
+    position: absolute; left: 10px; bottom: 10px; z-index: 7;
+    background: rgba(24, 34, 58, 0.84); color: #fff; font-size: 11.5px; font-weight: 800;
+    padding: 3px 8px; border-radius: 6px; pointer-events: none;
+  }
+  .zoom-btn {
+    position: absolute; right: 10px; bottom: 10px; z-index: 7;
+    background: rgba(255, 252, 245, 0.92); border: 1.5px solid rgba(38, 28, 24, 0.35);
+    border-radius: 8px; width: 32px; height: 32px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; font-size: 14px;
+    transition: transform 0.15s ease, background 0.15s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .zoom-btn:hover { transform: scale(1.1); background: #fff; }
+
+  .live-toggle-btn {
+    position: absolute; right: 48px; bottom: 10px; z-index: 8;
+    background: linear-gradient(135deg, #0d89bd, #125891);
+    color: #fff; border: 1.5px solid #a9ecff;
+    border-radius: 999px; padding: 6px 13px; font-size: 12.5px; font-weight: 800;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    box-shadow: 0 4px 14px rgba(13, 137, 189, 0.5);
+    transition: transform 0.16s ease, filter 0.16s ease;
+  }
+  .live-toggle-btn:hover { transform: translateY(-1px) scale(1.04); filter: brightness(1.08); }
+  .live-dot {
+    width: 8px; height: 8px; border-radius: 50%; background: #ffef6b;
+    box-shadow: 0 0 8px #ffef6b; animation: blinkDot 1.3s infinite;
+  }
+  @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+  /* Page 10: Visual Science Summary — Uncropped 4:3 Art + Right Side Card */
+  .summary-body {
+    flex: 1; min-height: 0;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  }
+  .summary-hero-row {
+    display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: stretch; flex-shrink: 0;
+  }
+  .summary-art {
+    height: 205px; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
+    border: 2px solid rgba(29, 43, 73, 0.32); background: #1d1612;
+    box-shadow: 0 6px 16px rgba(38, 28, 24, 0.14); position: relative;
+  }
+  .summary-art img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .summary-side-card {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    background: linear-gradient(145deg, #e8f7ff, #f7fcff);
+    border: 1.5px solid rgba(16, 132, 181, 0.38); border-radius: 12px;
+    padding: 12px 13px; color: #12445d; min-width: 0;
+  }
+  .summary-side-head {
+    display: flex; align-items: center; gap: 8px;
+  }
+  .komi-mini {
+    width: 42px; height: 42px; border-radius: 10px; object-fit: contain;
+    background: #fff; border: 1.5px solid rgba(16, 132, 181, 0.35); flex-shrink: 0;
+  }
+  .summary-side-head strong { font-family: "Jua", sans-serif; font-weight: 400; font-size: 16px; color: #1d2b49; }
+  .summary-side-text { margin: 0; font-size: 12.6px; line-height: 1.52; font-weight: 600; color: #164963; }
+  .summary-unit-pill {
+    display: inline-block; align-self: flex-start;
+    background: #1d2b49; color: var(--gold-bright);
+    font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+  }
+
+  .summary-stack { display: flex; flex-direction: column; gap: 10px; flex: 1; justify-content: center; }
+  .summary-card {
+    display: flex; gap: 13px; align-items: center;
+    background: #fffefb; border: 1.5px solid rgba(29, 43, 73, 0.18);
+    border-left: 5px solid #1d2b49;
+    border-radius: 13px; padding: 13px 15px;
+    box-shadow: 0 4px 12px rgba(45, 30, 16, 0.05);
+  }
+  .summary-idx {
+    font-family: "Jua", sans-serif;
+    background: #1d2b49; color: var(--gold-bright); font-size: 17px;
+    width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .summary-card p { margin: 0; font-size: 14.5px; line-height: 1.52; font-weight: 700; color: #241a15; }
+
+  /* Page 11: Unified Compact Bar + Big 2x2 Options + Full Unclipped Explanation */
+  .quiz-header-bar {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    background: linear-gradient(135deg, #1d2b49, #293e6b); color: #fff;
+    border-radius: 12px; padding: 7px 12px; margin-bottom: 10px; flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(29, 43, 73, 0.22);
+  }
+  .quiz-tabs { display: flex; gap: 6px; }
+  .q-tab {
+    background: rgba(255, 255, 255, 0.14); border: 1.5px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px; padding: 5px 12px; font-size: 13px; font-weight: 900; color: #e2e8f0;
+    cursor: pointer; transition: all 0.16s ease;
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .q-tab:hover { background: rgba(255, 224, 138, 0.28); color: #fff; }
+  .q-tab.active {
+    background: var(--gold-bright); color: #1b130b; border-color: var(--gold-bright);
+  }
+  .q-tab.solved:not(.active) { border-color: #4ade80; color: #bbf7d0; }
+  .qtab-mark { font-size: 11.5px; }
+  .quiz-score-right { display: flex; align-items: center; gap: 8px; }
+  .quiz-score-label { font-size: 12.5px; font-weight: 800; color: #dbeafe; }
+  .quiz-stars { display: flex; gap: 4px; font-size: 17px; }
+  .quiz-star { opacity: 0.28; transition: all 0.25s ease; display: inline-block; }
+  .quiz-star.lit { opacity: 1; transform: scale(1.18); filter: drop-shadow(0 0 6px #ffd97d); }
+
+  .quiz-wrap {
+    display: flex; flex-direction: column;
+    flex: 1; min-height: 0; overflow: hidden;
+  }
+  .quiz-card {
+    display: none; flex-direction: column; justify-content: space-between; gap: 10px;
+    background: #fffefb; border: 2px solid rgba(29, 43, 73, 0.2);
+    border-radius: 15px; padding: 15px 16px; height: 100%;
+    box-shadow: 0 6px 18px rgba(45, 30, 16, 0.06);
+  }
+  .quiz-card.active { display: flex; }
+  .quiz-top-group { display: flex; flex-direction: column; gap: 8px; }
+  .quiz-q {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    font-size: clamp(18px, 1.45vw, 21px); line-height: 1.38; color: #182542;
+  }
+  .q-badge {
+    display: inline-block; font-family: "Noto Sans KR", sans-serif; font-weight: 900;
+    background: #1d2b49; color: var(--gold-bright);
+    font-size: 11.5px; padding: 2px 8px; border-radius: 7px; margin-right: 6px; vertical-align: 2px;
+  }
+  .quiz-context {
+    background: #f6f0e2; border-left: 4px solid #d99b26; border-radius: 9px;
+    padding: 8px 12px; font-size: 13px; line-height: 1.48; color: #473b31; font-weight: 600;
+  }
+  .quiz-context strong { color: #8c5c0c; font-size: 12px; }
+  .quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .quiz-opt {
+    display: flex; align-items: center; gap: 9px; text-align: left;
+    background: #f8f2e4; border: 1.5px solid rgba(38, 28, 24, 0.18);
+    border-radius: 11px; padding: 10px 12px; font-size: 14px; font-weight: 700; line-height: 1.38;
+    color: var(--ink); cursor: pointer; transition: all 0.15s ease;
+  }
+  .quiz-opt:hover { background: #fff0b8; border-color: #d69d2c; transform: translateY(-1px); }
+  .quiz-opt .opt-num {
+    width: 24px; height: 24px; border-radius: 50%; background: #1d2b49; color: #fff;
+    font-size: 12px; font-weight: 900; flex-shrink: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .quiz-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+  .quiz-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+  .quiz-feedback-wrap { display: flex; flex-direction: column; gap: 7px; }
+  .quiz-feedback {
+    font-size: 13.4px; line-height: 1.52; display: block;
+    padding: 10px 12px; border-radius: 11px; font-weight: 600;
+  }
+  .quiz-feedback.idle { background: #f2f8fc; color: #2b546c; border: 1.5px dashed rgba(16, 132, 181, 0.4); }
+  .quiz-feedback.ok { background: #ecfdf5; color: #065f46; border: 1.5px solid #4ade80; }
+  .quiz-feedback.no { background: #fef2f2; color: #991b1b; border: 1.5px solid #f87171; }
+  .next-q-btn {
+    display: none; align-self: flex-end;
+    background: #1d2b49; color: var(--gold-bright); border: none; border-radius: 999px;
+    padding: 7px 16px; font-size: 13px; font-weight: 800; cursor: pointer;
+    box-shadow: 0 3px 10px rgba(29, 43, 73, 0.25);
+  }
+  .next-q-btn.show { display: inline-flex; }
+  .stamp-banner {
+    text-align: center; padding: 10px 14px; border-radius: 13px; margin-top: 10px; flex-shrink: 0;
+    background: #f5efe1; border: 2px dashed rgba(140, 114, 72, 0.45);
+    color: #7c6950; font-size: 13px; font-weight: 800; transition: all 0.28s ease;
+  }
+  .stamp-banner.show {
+    background: linear-gradient(135deg, #fff3b0, #ffd97d);
+    border: 2px solid #b45309; color: #78350f; font-family: "Jua", sans-serif; font-size: 17px;
+    box-shadow: 0 5px 16px rgba(180, 83, 9, 0.22); transform: scale(1.02);
+  }
+
+  /* Back Cover (Page 12) */
+  .back-cover-inner {
+    position: relative; height: 100%; padding: 30px 32px 24px 26px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .next-ep-card {
+    background: rgba(255, 248, 234, 0.08);
+    border: 1.5px solid rgba(230, 190, 106, 0.55);
+    border-radius: 16px; padding: 22px;
+  }
+  .next-ep-card .next-label {
+    display: inline-block; background: var(--gold); color: #1b140d;
+    font-size: 12px; font-weight: 900; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+  }
+  .next-ep-card h3 {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    margin: 0 0 8px; font-size: 25px; color: #fff; line-height: 1.3;
+  }
+  .next-ep-card p { margin: 0; font-size: 14px; color: rgba(244, 236, 222, 0.85); line-height: 1.5; }
+  .back-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+  .back-btn {
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+    color: #1c140d; border: none; border-radius: 10px; padding: 10px 16px;
+    font-size: 13.5px; font-weight: 900; cursor: pointer; text-decoration: none;
+  }
+  .back-btn.secondary {
+    background: rgba(255, 255, 255, 0.12); color: #fff;
+    border: 1px solid rgba(230, 190, 106, 0.45);
+  }
+  .colophon {
+    font-size: 12.5px; color: rgba(230, 190, 106, 0.82); line-height: 1.7;
+    border-top: 1px solid rgba(230, 190, 106, 0.3); padding-top: 14px;
+  }
+
+  /* Slim Bottom Navigation Pill */
+  .bottombar {
+    position: fixed; bottom: 8px; left: 50%; transform: translateX(-50%); z-index: 200;
+    display: flex; align-items: center; gap: 12px;
+    background: rgba(18, 12, 8, 0.84);
+    border: 1px solid rgba(230, 190, 106, 0.38);
+    padding: 6px 14px; border-radius: 999px;
+    backdrop-filter: blur(10px); color: #f6ede0;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+  }
+  .nav-btn {
+    background: rgba(255, 248, 236, 0.12); color: #fff;
+    border: 1px solid rgba(230, 190, 106, 0.35);
+    padding: 5px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    cursor: pointer; transition: all 0.15s ease;
+  }
+  .nav-btn:hover:not(:disabled) { background: var(--gold); color: #1b140d; }
+  .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .spread-dots { display: flex; gap: 6px; align-items: center; }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%; border: none; padding: 0;
+    background: rgba(255,255,255,0.28); cursor: pointer; transition: all 0.2s;
+  }
+  .dot.active { width: 22px; border-radius: 999px; background: var(--gold-bright); }
+  .page-indicator { font-size: 12.5px; font-weight: 800; color: var(--gold-bright); min-width: 112px; text-align: center; }
+
+  /* Lightbox Zoom Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; z-index: 500; display: none;
+    background: rgba(10, 7, 5, 0.9); backdrop-filter: blur(8px);
+    align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .lightbox-box {
+    position: relative; max-width: 94vw; max-height: 92vh;
+    background: #1c1612; border: 2px solid var(--gold); border-radius: 16px;
+    padding: 14px; display: flex; flex-direction: column; gap: 10px; color: #f6ede0;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.68);
+  }
+  .lightbox-media { max-width: 88vw; max-height: 76vh; border-radius: 10px; display: block; object-fit: contain; }
+  .lightbox-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13.5px; }
+  .close-x {
+    background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 5px 12px; font-weight: 800; cursor: pointer;
+  }
+
+  /* 34-Episode Series Bookshelf Drawer */
+  .drawer {
+    position: fixed; top: 0; right: -430px; width: min(410px, 92vw); height: 100%; z-index: 400;
+    background: #1a1410; color: #f5ecdf; border-left: 2px solid rgba(230, 190, 106, 0.45);
+    box-shadow: -16px 0 40px rgba(0,0,0,0.55); transition: right 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    display: flex; flex-direction: column;
+  }
+  .drawer.open { right: 0; }
+  .drawer-head {
+    padding: 16px 18px; border-bottom: 1px solid rgba(230, 190, 106, 0.25);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .drawer-head h3 { margin: 0; font-size: 17px; color: var(--gold-bright); font-family: "Jua", sans-serif; font-weight: 400; }
+  .drawer-body { padding: 14px 18px 24px; overflow-y: auto; flex: 1; }
+  .shelf-season h4 {
+    margin: 14px 0 8px; font-size: 13.5px; color: var(--gold-bright);
+    border-bottom: 1px solid rgba(230, 190, 106, 0.25); padding-bottom: 4px;
+  }
+  .shelf-unit { margin-bottom: 12px; }
+  .shelf-unit-title { font-size: 13px; font-weight: 800; color: #d6c8b6; margin-bottom: 5px; }
+  .shelf-unit-title em { font-style: normal; color: #8cbcd6; font-weight: 600; font-size: 11.5px; }
+  .shelf-ep-list { display: flex; flex-direction: column; gap: 4px; }
+  .shelf-ep {
+    display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 8px;
+    background: rgba(255,255,255,0.04); font-size: 12.2px;
+  }
+  .shelf-ep.current { background: rgba(230, 190, 106, 0.22); border: 1px solid var(--gold); }
+  .shelf-ep.ready { background: rgba(47, 153, 119, 0.2); }
+  .shelf-ep-id { font-weight: 900; color: var(--gold); min-width: 38px; }
+  .shelf-ep-title { flex: 1; color: #f6ede0; }
+  .shelf-ep-badge {
+    font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+    background: rgba(255,255,255,0.12); color: #e2d8c8;
+  }
+  .shelf-ep.current .shelf-ep-badge { background: var(--gold); color: #1b140d; }
+
+  @media (max-width: 900px) {
+    .char-portrait { width: 78px; }
+    .quiz-opts { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand-pill">
+    <span class="brand-emblem">교과서 코믹스</span>
+    <span>초등 4학년 과학 · EP01 철만 쏙쏙! 보이지 않는 자석의 손</span>
+  </div>
+  <div class="top-actions">
+    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()">🔊 책장 소리 ON</button>
+    <button class="tool-btn" onclick="toggleDrawer()">📚 34화 책장</button>
+    <a class="tool-btn" href="../comic_out/S1_U1_EP01_magnet_print.html" target="_blank">🖨️ A4 인쇄본</a>
+    <button class="tool-btn" onclick="toggleFullscreen()">⛶ 전체화면</button>
+  </div>
+</header>
+
+<main class="stage" id="stage">
+  <div class="book-wrapper closed-front" id="book">
+    <div class="book-shadow"></div>
+    <div class="hardcover-board left"></div>
+    <div class="hardcover-board right"></div>
+    <div class="paper-stack left"></div>
+    <div class="paper-stack right"></div>
+    <div class="bookmark-ribbon"></div>
+
+    <!-- SHEET 0: Front Cover (P1) / Inside Cover & Goals (P2) -->
+    <div class="sheet" data-sheet="0">
+      <div class="face front cover-face">
+        <div class="cover-spine-ridge"></div>
+        <div class="cover-border-frame"></div>
+        <div class="gold-corner tr"></div>
+        <div class="gold-corner br"></div>
+        <div class="cover-inner">
+          <div>
+            <div class="cover-top-row">
+              <span class="cover-series-tag">2022 개정 초등 4학년 과학</span>
+              <span class="cover-vol-tag">EP01</span>
+            </div>
+            <div class="cover-title-block">
+              <div class="cover-kicker">1단원. 자석의 이용</div>
+              <h1 class="cover-title">철만 쏙쏙! 보이지 않는 자석의 손</h1>
+              <p class="cover-sub">금속은 다 자석에 붙을까? 떨어져 있어도 당기는 힘의 비밀</p>
+            </div>
+          </div>
+          <div class="cover-art-frame">
+            <img src="assets/cover_art.png" alt="표지 일러스트" />
+            <div class="cover-live-ribbon">🎬 살아 움직이는 컷 · 인터랙티브 퀴즈 수록</div>
+          </div>
+          <div class="cover-footer">
+            <span>교과서 코믹스 · 과학 탐험대 양장판</span>
+            <span class="open-cta">클릭해서 책 펼치기 →</span>
+          </div>
+        </div>
+      </div>
+      <div class="face back">
+        <div class="page-inner">
+          <div class="running-header">
+            <span class="rh-unit">교과서 코믹스</span>
+            <span>초등 4학년 1학기 (2022 개정)</span>
+          </div>
+          <div class="inside-body">
+            <div class="inside-title-box">
+              <div class="inside-badge">EP01 · 1단원. 자석의 이용</div>
+              <h2>철만 쏙쏙! 보이지 않는 자석의 손</h2>
+              <p>금속은 다 자석에 붙을까? 떨어져 있어도 당기는 힘의 비밀</p>
+            </div>
+            <div class="goals-card">
+              <h3>🎯 이번 화에서 꼭 알아야 할 과학 핵심</h3>
+              <ul class="goals-list">
+        <li>
+          <span class="goal-num">1</span>
+          <span>자석에는 철로 된 물체만 붙는다 (알루미늄·구리·플라스틱·나무는 붙지 않는다)</span>
+        </li>
+        
+        <li>
+          <span class="goal-num">2</span>
+          <span>자석과 철로 된 물체 사이에는 떨어져 있어도 끌어당기는 힘(자기력)이 작용한다</span>
+        </li>
+        
+        <li>
+          <span class="goal-num">3</span>
+          <span>종이나 유리 같은 얇은 물체가 사이에 있어도 자석의 힘은 통과한다</span>
+        </li>
+        </ul>
+            </div>
+            <div class="teaser-block">
+              <div class="teaser-head">
+                <span>🗺️ 오늘의 탐험 미리보기</span>
+                <span>총 12컷 · 🎬 라이브 컷 5편</span>
+              </div>
+              <div class="teaser-grid">
+        <div class="teaser-tile">
+          <img src="assets/teaser_01.png" alt="1. 사건 발생" />
+          <span>1. 사건 발생</span>
+        </div>
+        
+        <div class="teaser-tile">
+          <img src="assets/teaser_02.png" alt="2. 원리 스캔" />
+          <span>2. 원리 스캔</span>
+        </div>
+        
+        <div class="teaser-tile">
+          <img src="assets/teaser_03.png" alt="3. 미션 해결!" />
+          <span>3. 미션 해결!</span>
+        </div>
+        </div>
+            </div>
+            <div class="guide-tip-box">
+              <strong>💡 전자책 200% 즐기는 법</strong> · 페이지 클릭 / <strong>← →</strong> 키로 넘기기 · <strong>3컷, 4컷, 5컷, 8컷, 10컷 🎬 움직여 보기</strong>로 애니메이션 재생 · <strong>🔍</strong> 클릭으로 크게 보기
+            </div>
+          </div>
+          <div class="page-folio">— 2 —</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHEET 1: Character Bible (P3) / Comic Panels 01-02 (P4) -->
+    <div class="sheet" data-sheet="1">
+      <div class="face front">
+        <div class="page-inner">
+          <div class="running-header">
+            <span class="rh-unit">등장인물 도감</span>
+            <span>과학 탐험대 3인방</span>
+          </div>
+          <h3 class="section-heading">✨ 과학 탐험대를 소개합니다!</h3>
+          <div class="char-list">
+        <div class="char-card" style="--char-accent:#e09f24; --char-bg:#fff9eb;">
+          <div class="char-portrait"><img src="assets/char_haru_portrait.png" alt="하루" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>하루</strong>
+              <span class="char-role-pill">호기심·행동파 초등 4학년 주인공</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#호기심MAX</span><span class="char-tag">#행동파</span><span class="char-tag">#오개념담당</span></div>
+            <p class="char-desc">에너지 넘치고 호기심이 강해 뭐든 먼저 만져보고 시도하는 밝은 소년. 학생들의 흔한 오개념을 대변해 재미를 만든다.</p>
+            <div class="char-quote">“일단 직접 해보면 알지! 어, 왜 안 붙어?!”</div>
+          </div>
+        </div>
+        
+        <div class="char-card" style="--char-accent:#289270; --char-bg:#eefbf5;">
+          <div class="char-portrait"><img src="assets/char_seoyun_portrait.png" alt="서윤" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>서윤</strong>
+              <span class="char-role-pill">관찰·논리파 초등 4학년 파트너</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#관찰천재</span><span class="char-tag">#실험노트</span><span class="char-tag">#논리왕</span></div>
+            <p class="char-desc">차분하고 관찰력이 뛰어나며 실험 기록을 꼼꼼히 챙기는 똑똑한 소녀. 하루의 엉뚱한 추측을 과학적 근거로 짚어준다.</p>
+            <div class="char-quote">“잠깐! 반짝인다고 다 철은 아니야, 비교해 보자!”</div>
+          </div>
+        </div>
+        
+        <div class="char-card" style="--char-accent:#1387b8; --char-bg:#edf9ff;">
+          <div class="char-portrait"><img src="assets/char_komi_portrait.png" alt="코미" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>코미</strong>
+              <span class="char-role-pill">교과서 속 AI 과학 탐험 마스코트</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#교과서AI</span><span class="char-tag">#홀로그램스캔</span><span class="char-tag">#원리요정</span></div>
+            <p class="char-desc">교과서가 펼쳐지면 빛과 함께 튀어나오는 유쾌한 미니 과학 로봇. 원리를 눈앞에 홀로그램으로 보여주며 아이들을 탐험 세계로 안내한다.</p>
+            <div class="char-quote">“삐빅! 눈에 안 보이는 과학 원리, 바로 스캔해 줄게!”</div>
+          </div>
+        </div>
+        </div>
+          <div class="page-folio">— 3 —</div>
+        </div>
+      </div>
+      <div class="face back">
+            <div class="page-inner comic-page">
+              <div class="running-header">
+                <span class="rh-unit">1단원. 자석의 이용</span>
+                <span class="rh-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+              </div>
+              <div class="two-panel-stack">
+    <div class="comic-slot" id="comic-slot-1">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_01.png" alt="컷 01" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#01</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '쉬는 시간, 하루가 책상 위 필통과 실험 바구니를 팔꿈치로 툭 쳐서 클립, 나사, 100원 동전, 알루미늄 호일 공, 열쇠고리가 사물함 밑 좁은 틈으로 와르르 쏟아진다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    
+    <div class="comic-slot" id="comic-slot-2">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_02.png" alt="컷 02" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#02</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_02.png', '컷 02', '손이 안 닿아 난감해하는 서윤 앞에서 하루가 막대자석을 꺼내 들며 &#x27;반짝이는 금속은 다 붙잖아!&#x27; 하고 자신만만하게 외친다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    </div>
+              <div class="page-folio">— 4 —</div>
+            </div>
+            </div>
+    </div>
+
+    <!-- SHEET 2: Comic Panels 03-04 (P5, Panel 03 Live Video!) / Comic Panels 05-06 (P6) -->
+    <div class="sheet" data-sheet="2">
+      <div class="face front">
+            <div class="page-inner comic-page">
+              <div class="running-header">
+                <span class="rh-unit">1단원. 자석의 이용</span>
+                <span class="rh-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+              </div>
+              <div class="two-panel-stack">
+    <div class="comic-slot" id="comic-slot-3">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_03.png" alt="컷 03" loading="eager" />
+        
+        <video class="panel-video" id="panel-video-3" src="assets/ep01_panel03_i2v_test.mp4" loop muted playsinline preload="metadata"></video>
+        
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">하루</span>
+              <span>어?! 클립은 촥 붙었는데... 동전이랑 호일은 왜 안 붙어?!</span>
+            </div>
+            
+        <span class="panel-num-chip">#03</span>
+        
+        <button class="live-toggle-btn" data-panel="3" onclick="toggleLiveVideo(event, 3)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '하루가 막대자석을 가까이 대자 철 클립과 나사만 푸른 자기장 빛을 따라 공중으로 촥 날아 붙고, 100원 동전과 알루미늄 호일 공, 연필은 꿈쩍도 안 한다.', 'assets/ep01_panel03_i2v_test.mp4')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    
+    <div class="comic-slot" id="comic-slot-4">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_04.png" alt="컷 04" loading="eager" />
+        
+        <video class="panel-video" id="panel-video-4" src="assets/ep01_panel04_i2v.mp4" loop muted playsinline preload="metadata"></video>
+        
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">코미</span>
+              <span>삐빅! 오개념 경보 발령! 자석은 &#x27;아무 금속&#x27;이나 좋아하지 않아!</span>
+            </div>
+            
+        <span class="panel-num-chip">#04</span>
+        
+        <button class="live-toggle-btn" data-panel="4" onclick="toggleLiveVideo(event, 4)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_04.png', '컷 04', '책상 위 펼쳐진 4학년 과학 교과서에서 황금빛과 하늘빛 입자가 터져 나오며 마스코트 로봇 &#x27;코미&#x27;가 뿅! 하고 등장한다.', 'assets/ep01_panel04_i2v.mp4')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    </div>
+              <div class="page-folio">— 5 —</div>
+            </div>
+            </div>
+      <div class="face back">
+            <div class="page-inner comic-page">
+              <div class="running-header">
+                <span class="rh-unit">1단원. 자석의 이용</span>
+                <span class="rh-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+              </div>
+              <div class="two-panel-stack">
+    <div class="comic-slot" id="comic-slot-5">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_05.png" alt="컷 05" loading="eager" />
+        
+        <video class="panel-video" id="panel-video-5" src="assets/ep01_panel05_i2v.mp4" loop muted playsinline preload="metadata"></video>
+        
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">코미</span>
+              <span>스캔 완료! 자석이 반응하는 건 바로 &#x27;철&#x27;로 된 물체뿐이야!</span>
+            </div>
+            
+        <span class="panel-num-chip">#05</span>
+        
+        <button class="live-toggle-btn" data-panel="5" onclick="toggleLiveVideo(event, 5)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_05.png', '컷 05', '코미가 책상 위 물건들에 하늘빛 홀로그램 스캐너 광선을 쏘아, 철(클립·나사)은 빛나고 알루미늄·구리·플라스틱·나무는 어둡게 구분해 보여준다.', 'assets/ep01_panel05_i2v.mp4')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    
+    <div class="comic-slot" id="comic-slot-6">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_06.png" alt="컷 06" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#06</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_06.png', '컷 06', '서윤이가 관찰 수첩에 분류표를 그리며 100원 동전(구리·니켈)과 알루미늄 호일은 철이 아니라서 안 붙은 거라고 짚어주고, 하루가 머리를 긁적인다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    </div>
+              <div class="page-folio">— 6 —</div>
+            </div>
+            </div>
+    </div>
+
+    <!-- SHEET 3: Comic Panels 07-08 (P7) / Comic Panels 09-10 (P8) -->
+    <div class="sheet" data-sheet="3">
+      <div class="face front">
+            <div class="page-inner comic-page">
+              <div class="running-header">
+                <span class="rh-unit">1단원. 자석의 이용</span>
+                <span class="rh-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+              </div>
+              <div class="two-panel-stack">
+    <div class="comic-slot" id="comic-slot-7">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_07.png" alt="컷 07" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#07</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_07.png', '컷 07', '하루가 아까 클립이 자석에 닿기도 전에 공중으로 점프해 붙은 걸 떠올리며, 자석을 클립 위로 살짝 띄워 관찰한다. 보이지 않는 푸른 자기장 선이 공기를 가로지른다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    
+    <div class="comic-slot" id="comic-slot-8">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_08.png" alt="컷 08" loading="eager" />
+        
+        <video class="panel-video" id="panel-video-8" src="assets/ep01_panel08_i2v.mp4" loop muted playsinline preload="metadata"></video>
+        
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">코미</span>
+              <span>자석의 힘은 떨어져 있어도, 종이나 유리가 가로막아도 통과하거든!</span>
+            </div>
+            
+        <span class="panel-num-chip">#08</span>
+        
+        <button class="live-toggle-btn" data-panel="8" onclick="toggleLiveVideo(event, 8)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '서윤이가 두꺼운 도화지(또는 투명 플라스틱 판) 위에 클립을 올리고 아래에서 자석을 움직이자, 클립이 종이 위를 슥슥 따라 움직인다!', 'assets/ep01_panel08_i2v.mp4')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    </div>
+              <div class="page-folio">— 7 —</div>
+            </div>
+            </div>
+      <div class="face back">
+            <div class="page-inner comic-page">
+              <div class="running-header">
+                <span class="rh-unit">1단원. 자석의 이용</span>
+                <span class="rh-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+              </div>
+              <div class="two-panel-stack">
+    <div class="comic-slot" id="comic-slot-9">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_09.png" alt="컷 09" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#09</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '하루의 눈이 번쩍 뜨인다! 사물함 밑 어두운 틈에 떨어진 &#x27;철 열쇠고리&#x27;를 종이 막대 끝에 자석을 붙여 구출할 아이디어가 떠올랐다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    
+    <div class="comic-slot" id="comic-slot-10">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_10.png" alt="컷 10" loading="eager" />
+        
+        <video class="panel-video" id="panel-video-10" src="assets/ep01_panel10_i2v.mp4" loop muted playsinline preload="metadata"></video>
+        
+        
+            <div class="live-caption-bar">
+              <span class="live-speaker">하루</span>
+              <span>걸렸다!! 보이지 않는 손, 땡겨라~!</span>
+            </div>
+            
+        <span class="panel-num-chip">#10</span>
+        
+        <button class="live-toggle-btn" data-panel="10" onclick="toggleLiveVideo(event, 10)" title="살아 움직이는 애니메이션 컷 재생">
+          <span class="live-dot"></span>
+          <span class="live-label">🎬 움직여 보기</span>
+        </button>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_10.png', '컷 10', '바닥에 엎드린 하루가 자에 자석을 묶어 사물함 밑 어두운 틈으로 밀어 넣자, 틈새 깊숙이 있던 철 열쇠고리가 푸른 자기장에 끌려 찰칵! 붙어 나온다.', 'assets/ep01_panel10_i2v.mp4')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    </div>
+              <div class="page-folio">— 8 —</div>
+            </div>
+            </div>
+    </div>
+
+    <!-- SHEET 4: Comic Panels 11-12 (P9) / Komi Summary (P10) -->
+    <div class="sheet" data-sheet="4">
+      <div class="face front">
+            <div class="page-inner comic-page">
+              <div class="running-header">
+                <span class="rh-unit">1단원. 자석의 이용</span>
+                <span class="rh-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+              </div>
+              <div class="two-panel-stack">
+    <div class="comic-slot" id="comic-slot-11">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_11.png" alt="컷 11" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#11</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_11.png', '컷 11', '열쇠를 들고 환호하는 하루 옆에서, 서윤이가 긴 자로 구석에 남아있던 100원 동전을 슥 밀어 꺼내며 &#x27;동전은 자석에 안 붙으니까 내 자가 해결했지롱&#x27; 하고 웃는다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    
+    <div class="comic-slot" id="comic-slot-12">
+      <div class="panel-frame">
+        <img class="panel-img" src="assets/panel_12.png" alt="컷 12" loading="eager" />
+        
+        
+        <span class="panel-num-chip">#12</span>
+        
+        <button class="zoom-btn" onclick="openLightbox(event, 'assets/panel_12.png', '컷 12', '노을빛 교실 창가에서 세 친구가 막대자석의 양 끝(빨간색·파란색)을 바라보며 다음 화 떡밥(&#x27;근데 왜 끝부분에만 클립이 몰려 붙지?&#x27;)을 던진다.', '')" title="크게 보기">🔍</button>
+      </div>
+    </div>
+    </div>
+              <div class="page-folio">— 9 —</div>
+            </div>
+            </div>
+      <div class="face back">
+        <div class="page-inner">
+          <div class="running-header">
+            <span class="rh-unit">권말 핵심 정리</span>
+            <span>1단원. 자석의 이용</span>
+          </div>
+          <h3 class="section-heading">🤖 코미의 과학 핵심 쏙쏙 3줄 정리</h3>
+          <div class="summary-body">
+            <div class="summary-hero-row">
+              <div class="summary-art">
+                <img src="assets/summary_hero.png" alt="핵심 과학 원리 도감" />
+              </div>
+              <div class="summary-side-card">
+                <span class="summary-unit-pill">🔬 오늘의 원리 도감</span>
+                <div class="summary-side-head">
+                  <img class="komi-mini" src="assets/char_komi_portrait.png" alt="코미" />
+                  <strong>코미의 한마디</strong>
+                </div>
+                <p class="summary-side-text">
+                  그림과 아래 3줄 정리를 한 번 훑어본 뒤, 오른쪽 <strong>문해력 퀴즈 3문항</strong>을 풀고 <strong>황금 인증 도장</strong>을 받아 보세요!
+                </p>
+              </div>
+            </div>
+            <div class="summary-stack">
+        <div class="summary-card">
+          <div class="summary-idx">01</div>
+          <p>자석에는 클립, 못, 나사, 철제 열쇠고리처럼 &#x27;철로 된 물체&#x27;만 붙습니다.</p>
+        </div>
+        
+        <div class="summary-card">
+          <div class="summary-idx">02</div>
+          <p>알루미늄 호일, 구리, 100원 동전, 플라스틱, 나무, 유리처럼 철이 아닌 물체는 자석에 붙지 않습니다.</p>
+        </div>
+        
+        <div class="summary-card">
+          <div class="summary-idx">03</div>
+          <p>자석과 철로 된 물체는 서로 떨어져 있거나 사이에 종이·유리가 있어도 끌어당기는 힘(자기력)이 작용합니다.</p>
+        </div>
+        </div>
+          </div>
+          <div class="page-folio">— 10 —</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHEET 5: Interactive Quiz (P11) / Back Cover (P12) -->
+    <div class="sheet" data-sheet="5">
+      <div class="face front">
+        <div class="page-inner">
+          <div class="running-header">
+            <span class="rh-unit">인터랙티브 확인 평가</span>
+            <span>문해력 3문항 퀴즈</span>
+          </div>
+          <h3 class="section-heading">📝 콕콕 눌러 푸는 문해력 퀴즈</h3>
+          <div class="quiz-header-bar">
+            <div class="quiz-tabs"><button class="q-tab active" id="qtab-0" onclick="selectQuiz(0, event)">Q1 <span class="qtab-mark" id="qmark-0">·</span></button><button class="q-tab" id="qtab-1" onclick="selectQuiz(1, event)">Q2 <span class="qtab-mark" id="qmark-1">·</span></button><button class="q-tab" id="qtab-2" onclick="selectQuiz(2, event)">Q3 <span class="qtab-mark" id="qmark-2">·</span></button></div>
+            <div class="quiz-score-right">
+              <span class="quiz-score-label" id="quiz-score-text">0 / 3</span>
+              <div class="quiz-stars">
+                <span class="quiz-star" id="qstar-0">⭐</span>
+                <span class="quiz-star" id="qstar-1">⭐</span>
+                <span class="quiz-star" id="qstar-2">⭐</span>
+              </div>
+            </div>
+          </div>
+          <div class="quiz-wrap">
+            <div class="quiz-card active" id="quiz-card-0">
+              <div class="quiz-top-group">
+                <div class="quiz-q"><span class="q-badge">Q1 / 3</span> 다음 중 막대자석을 가까이 가져갔을 때 자석에 붙는 물체는 어느 것인가요?</div>
+                <div class="quiz-context"><strong>📖 만화 속 상황 떠올리기</strong><br/>하루가 교실 책상 위에서 막대자석을 들이밀었을 때, 반짝이는 물건들 중에서도 딱 한 가지 재료로 만든 물체만 공중으로 촥 끌려왔어요.</div>
+              </div>
+              <div class="quiz-opts"><button class="quiz-opt" data-q="0" data-opt="0" onclick="answerQuiz(event, 0, 0)"><span class="opt-num">1</span><span>반짝이는 알루미늄 호일 공</span></button><button class="quiz-opt" data-q="0" data-opt="1" onclick="answerQuiz(event, 0, 1)"><span class="opt-num">2</span><span>철로 만들어진 클립과 나사</span></button><button class="quiz-opt" data-q="0" data-opt="2" onclick="answerQuiz(event, 0, 2)"><span class="opt-num">3</span><span>투명한 플라스틱 자</span></button><button class="quiz-opt" data-q="0" data-opt="3" onclick="answerQuiz(event, 0, 3)"><span class="opt-num">4</span><span>노란색 나무 연필</span></button></div>
+              <div class="quiz-feedback-wrap">
+                <div class="quiz-feedback idle" id="quiz-fb-0">
+                  <strong>🤖 코미의 상세 과학 해설</strong><br/>
+                  위 4개 보기 중 정답을 콕 눌러 보세요! 선택하면 왜 정답인지 자세한 과학 원리 해설이 바로 열립니다.
+                </div>
+                <button class="next-q-btn" id="next-q-0" onclick="selectQuiz(1, event)">다음 문제 (Q2) →</button>
+              </div>
+            </div>
+            
+            <div class="quiz-card" id="quiz-card-1">
+              <div class="quiz-top-group">
+                <div class="quiz-q"><span class="q-badge">Q2 / 3</span> 두꺼운 도화지 위에 철 클립을 올려놓고, 도화지 아래에서 막대자석을 움직이면 어떤 일이 벌어질까요?</div>
+                <div class="quiz-context"><strong>📖 만화 속 상황 떠올리기</strong><br/>서윤이가 도화지 위에 클립을 올려두고 아래쪽에서 막대자석을 천천히 움직이자, 코미가 자석의 힘이 가진 특별한 성질을 알려주었죠!</div>
+              </div>
+              <div class="quiz-opts"><button class="quiz-opt" data-q="1" data-opt="0" onclick="answerQuiz(event, 1, 0)"><span class="opt-num">1</span><span>종이가 막고 있어서 클립이 전혀 움직이지 않는다.</span></button><button class="quiz-opt" data-q="1" data-opt="1" onclick="answerQuiz(event, 1, 1)"><span class="opt-num">2</span><span>클립이 종이 위에서 자석을 따라 움직인다.</span></button><button class="quiz-opt" data-q="1" data-opt="2" onclick="answerQuiz(event, 1, 2)"><span class="opt-num">3</span><span>클립이 종이 밖으로 튕겨 나간다.</span></button><button class="quiz-opt" data-q="1" data-opt="3" onclick="answerQuiz(event, 1, 3)"><span class="opt-num">4</span><span>자석의 힘이 완전히 사라진다.</span></button></div>
+              <div class="quiz-feedback-wrap">
+                <div class="quiz-feedback idle" id="quiz-fb-1">
+                  <strong>🤖 코미의 상세 과학 해설</strong><br/>
+                  위 4개 보기 중 정답을 콕 눌러 보세요! 선택하면 왜 정답인지 자세한 과학 원리 해설이 바로 열립니다.
+                </div>
+                <button class="next-q-btn" id="next-q-1" onclick="selectQuiz(2, event)">다음 문제 (Q3) →</button>
+              </div>
+            </div>
+            
+            <div class="quiz-card" id="quiz-card-2">
+              <div class="quiz-top-group">
+                <div class="quiz-q"><span class="q-badge">Q3 / 3</span> 하루가 사물함 밑 좁은 틈에 빠진 물건 중 자석으로 꺼낼 수 &#x27;없는&#x27; 것은 무엇일까요?</div>
+                <div class="quiz-context"><strong>📖 만화 속 상황 떠올리기</strong><br/>사물함 밑 어두운 틈새에서 하루는 자석으로 열쇠고리를 멋지게 구출했지만, 마지막 남은 한 가지 물건은 서윤이가 긴 자로 밀어 꺼내야 했어요.</div>
+              </div>
+              <div class="quiz-opts"><button class="quiz-opt" data-q="2" data-opt="0" onclick="answerQuiz(event, 2, 0)"><span class="opt-num">1</span><span>철로 만든 사물함 열쇠고리</span></button><button class="quiz-opt" data-q="2" data-opt="1" onclick="answerQuiz(event, 2, 1)"><span class="opt-num">2</span><span>쇠로 만든 나사못</span></button><button class="quiz-opt" data-q="2" data-opt="2" onclick="answerQuiz(event, 2, 2)"><span class="opt-num">3</span><span>철제 집게 클립</span></button><button class="quiz-opt" data-q="2" data-opt="3" onclick="answerQuiz(event, 2, 3)"><span class="opt-num">4</span><span>구리와 니켈로 만든 100원 동전</span></button></div>
+              <div class="quiz-feedback-wrap">
+                <div class="quiz-feedback idle" id="quiz-fb-2">
+                  <strong>🤖 코미의 상세 과학 해설</strong><br/>
+                  위 4개 보기 중 정답을 콕 눌러 보세요! 선택하면 왜 정답인지 자세한 과학 원리 해설이 바로 열립니다.
+                </div>
+                
+              </div>
+            </div>
+            </div>
+          <div class="stamp-banner" id="quiz-stamp" data-done="🏆 3문항 모두 정답! 1단원. 자석의 이용 (EP01) 박사 인증 완료!">⬜ 3문항을 모두 맞히면 과학 탐험대 인증 도장이 쾅! 찍혀요</div>
+          <div class="page-folio">— 11 —</div>
+        </div>
+      </div>
+      <div class="face back cover-face">
+        <div class="cover-border-frame" style="inset:13px 27px 13px 13px;"></div>
+        <div class="back-cover-inner">
+          <div class="cover-top-row">
+            <span class="cover-series-tag">THE END · EP01 완독!</span>
+            <span class="cover-vol-tag">NEXT EPISODE</span>
+          </div>
+          <div class="next-ep-card">
+            <span class="next-label">다음 화 예고 · EP02</span>
+            <h3>가장 센 힘은 끝부분! 자석의 극 비밀</h3>
+            <p>자석의 이용 — 하루·서윤·코미의 다음 과학 탐험이 계속됩니다!</p>
+            <div class="back-actions">
+              <button class="back-btn" onclick="goToSheet(event, 0)">📖 표지부터 다시 읽기</button>
+              <button class="back-btn secondary" onclick="toggleDrawer(event)">📚 전체 34화 책장 보기</button>
+            </div>
+          </div>
+          <div class="colophon">
+            <strong>교과서 코믹스: 초등 4학년 과학 탐험대</strong><br/>
+            2022 개정 교육과정 연계 인터랙티브 양장 전자책<br/>
+            NotebookLM 교과 검증 · Google Flow 시네마틱 2D 작화 &amp; 애니메이션
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<nav class="bottombar">
+  <button class="nav-btn" id="prev-btn" onclick="prevPage()">← 이전</button>
+  <div class="spread-dots" id="spread-dots"></div>
+  <span class="page-indicator" id="page-indicator">앞표지 (1/12)</span>
+  <button class="nav-btn" id="next-btn" onclick="nextPage()">다음 →</button>
+</nav>
+
+<!-- Lightbox Zoom Modal -->
+<div class="modal-backdrop" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lightbox-box" onclick="event.stopPropagation()">
+    <div id="lightbox-content"></div>
+    <div class="lightbox-bar">
+      <span id="lightbox-caption"></span>
+      <button class="close-x" onclick="closeLightbox()">닫기 ✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- 34-Episode Series Bookshelf Drawer -->
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3>📚 초4 과학 34화 전체 책장</h3>
+    <div style="display:flex;gap:6px;">
+      <a class="tool-btn" href="../../../library.html">🏛️ 서재 홈</a>
+      <button class="close-x" onclick="toggleDrawer()">닫기 ✕</button>
+    </div>
+  </div>
+  <div class="drawer-body">
+    
+            <div class="shelf-season">
+              <h4>시즌 1 · 4학년 1학기</h4>
+              
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">1. 자석의 이용 <em>(운동과 에너지)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep current">
+                          <span class="shelf-ep-id">EP01</span>
+                          <span class="shelf-ep-title">철만 쏙쏙! 보이지 않는 자석의 손</span>
+                          <span class="shelf-ep-badge">읽는 중</span>
+                        </div>
+                        
+                        <a class="shelf-ep ready" href="../../S1_U1_EP02_poles/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP02</span>
+                          <span class="shelf-ep-title">가장 센 힘은 끝부분! 자석의 극 비밀</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        
+                        <a class="shelf-ep ready" href="../../S1_U1_EP03_attract_repel/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP03</span>
+                          <span class="shelf-ep-title">밀고 당기는 마법! N극과 S극 대결</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        
+                        <a class="shelf-ep ready" href="../../S1_U1_EP04_compass/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP04</span>
+                          <span class="shelf-ep-title">길을 잃었어! 나침반과 생활 속 자석 발명</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">2. 물의 상태 변화 <em>(물질)</em></div>
+                  <div class="shelf-ep-list">
+                        <a class="shelf-ep ready" href="../../S1_U2_EP05_water_states/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP05</span>
+                          <span class="shelf-ep-title">얼음·물·수증기! 물방울의 3단 변신</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        
+                        <a class="shelf-ep ready" href="../../S1_U2_EP06_freeze_melt/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP06</span>
+                          <span class="shelf-ep-title">냉동실 페트병 폭발 사건! 얼 때와 녹을 때</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        
+                        <a class="shelf-ep ready" href="../../S1_U2_EP07_evaporate_boil/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP07</span>
+                          <span class="shelf-ep-title">사라진 웅덩이의 비밀! 증발 vs 끓음</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        
+                        <a class="shelf-ep ready" href="../../S1_U2_EP08_condensation/ebook/index.html" style="text-decoration:none;">
+                          <span class="shelf-ep-id">EP08</span>
+                          <span class="shelf-ep-title">무인도에서 물 만들기! 응결과 물의 소중함</span>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">3. 땅의 변화 <em>(지구와 우주)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP09</span>
+                          <span class="shelf-ep-title">강물이 조각한 지구! 침식·운반·퇴적</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP10</span>
+                          <span class="shelf-ep-title">부글부글 마그마 대폭발! 화산과 화성암</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP11</span>
+                          <span class="shelf-ep-title">땅이 흔들린다! 지진의 원리와 안전 대피</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP12</span>
+                          <span class="shelf-ep-title">위험하지만 고마운 땅! 화산·지진과 공존하기</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">4. 다양한 생물과 우리 생활 <em>(생명)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP13</span>
+                          <span class="shelf-ep-title">식물이 아니라고? 버섯과 곰팡이의 정체</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP14</span>
+                          <span class="shelf-ep-title">물방울 속 작은 우주! 해캄과 짚신벌레</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP15</span>
+                          <span class="shelf-ep-title">눈에 안 보이는 초능력자! 세균의 두 얼굴</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP16</span>
+                          <span class="shelf-ep-title">미생물이 만드는 미래! 첨단 생명과학</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+            </div>
+            
+            <div class="shelf-season">
+              <h4>시즌 2 · 4학년 2학기</h4>
+              
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">1. 밤하늘 관찰 <em>(지구와 우주)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP17</span>
+                          <span class="shelf-ep-title">달토끼는 어디에? 달의 표면과 모양 변화</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP18</span>
+                          <span class="shelf-ep-title">태양계 행성 대탐험! 수금지화목토천해</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP19</span>
+                          <span class="shelf-ep-title">별을 이으면 이야기가! 별과 별자리</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP20</span>
+                          <span class="shelf-ep-title">밤하늘의 나침반! 북극성 찾기 대작전</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">2. 생물과 환경 <em>(생명)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP21</span>
+                          <span class="shelf-ep-title">숲속은 거대한 팀워크! 생태계 구성 요소</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP22</span>
+                          <span class="shelf-ep-title">먹고 먹히는 연결망! 먹이사슬과 먹이그물</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP23</span>
+                          <span class="shelf-ep-title">사막 여우와 북극 여우! 환경과 생물의 적응</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP24</span>
+                          <span class="shelf-ep-title">생태계 SOS! 환경 오염과 생물 보전</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">3. 여러 가지 기체 <em>(물질)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP25</span>
+                          <span class="shelf-ep-title">불을 키우는 산소 vs 불을 끄는 이산화탄소</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP26</span>
+                          <span class="shelf-ep-title">찌그러진 탁구공 부활! 온도와 기체 부피</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP27</span>
+                          <span class="shelf-ep-title">주사기 속 투명 스프링! 압력과 기체 부피</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP28</span>
+                          <span class="shelf-ep-title">공기 속 숨은 히어로들! 생활 속 기체 활용</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">4. 기후변화와 우리 생활 <em>(과학과 사회)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP29</span>
+                          <span class="shelf-ep-title">녹아내리는 빙하! 북극곰의 구조 신호</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP30</span>
+                          <span class="shelf-ep-title">지구를 덮은 이불! 인간 활동과 온실가스</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP31</span>
+                          <span class="shelf-ep-title">바다가 높아진다! 해수면 상승과 우리 생활</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">EP32</span>
+                          <span class="shelf-ep-title">푸른지구 지킴이 출동! 탄소 중립 실천 미션</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+                <div class="shelf-unit">
+                  <div class="shelf-unit-title">5. [보완] 감염병과 건강한 생활 <em>(과학과 사회)</em></div>
+                  <div class="shelf-ep-list">
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">SP01</span>
+                          <span class="shelf-ep-title">침입자 경보! 감염병은 어떻게 퍼질까?</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        
+                        <div class="shelf-ep planned">
+                          <span class="shelf-ep-id">SP02</span>
+                          <span class="shelf-ep-title">철벽 방어 작전! 손 씻기와 건강한 습관</span>
+                          <span class="shelf-ep-badge">예정</span>
+                        </div>
+                        </div>
+                </div>
+                
+            </div>
+            
+  </div>
+</aside>
+
+<script>
+  const TOTAL_SHEETS = 6;
+  const QUIZ_DATA = [{"question": "다음 중 막대자석을 가까이 가져갔을 때 자석에 붙는 물체는 어느 것인가요?", "context": "하루가 교실 책상 위에서 막대자석을 들이밀었을 때, 반짝이는 물건들 중에서도 딱 한 가지 재료로 만든 물체만 공중으로 촥 끌려왔어요.", "options": ["반짝이는 알루미늄 호일 공", "철로 만들어진 클립과 나사", "투명한 플라스틱 자", "노란색 나무 연필"], "answer": "2번 (철로 만들어진 클립과 나사)", "explanation": "자석은 반짝이는 모든 금속을 끌어당기는 것이 아니라 오직 '철'로 된 물체에만 반응합니다. 알루미늄 호일은 금속이지만 철이 아니어서 붙지 않고, 플라스틱과 나무도 철이 아니므로 붙지 않아요."}, {"question": "두꺼운 도화지 위에 철 클립을 올려놓고, 도화지 아래에서 막대자석을 움직이면 어떤 일이 벌어질까요?", "context": "서윤이가 도화지 위에 클립을 올려두고 아래쪽에서 막대자석을 천천히 움직이자, 코미가 자석의 힘이 가진 특별한 성질을 알려주었죠!", "options": ["종이가 막고 있어서 클립이 전혀 움직이지 않는다.", "클립이 종이 위에서 자석을 따라 움직인다.", "클립이 종이 밖으로 튕겨 나간다.", "자석의 힘이 완전히 사라진다."], "answer": "2번 (클립이 종이 위에서 자석을 따라 움직인다)", "explanation": "자석과 철로 된 물체 사이에는 서로 떨어져 있어도 끌어당기는 힘(자기력)이 작용합니다. 종이·유리·플라스틱처럼 얇은 물체가 사이에 가로막고 있어도 자석의 힘은 거뜬히 통과해 클립을 움직여요."}, {"question": "하루가 사물함 밑 좁은 틈에 빠진 물건 중 자석으로 꺼낼 수 '없는' 것은 무엇일까요?", "context": "사물함 밑 어두운 틈새에서 하루는 자석으로 열쇠고리를 멋지게 구출했지만, 마지막 남은 한 가지 물건은 서윤이가 긴 자로 밀어 꺼내야 했어요.", "options": ["철로 만든 사물함 열쇠고리", "쇠로 만든 나사못", "철제 집게 클립", "구리와 니켈로 만든 100원 동전"], "answer": "4번 (구리와 니켈로 만든 100원 동전)", "explanation": "우리나라 100원 동전은 구리와 니켈을 섞어 만든 금속이라 '철'이 들어 있지 않습니다. 그래서 자석을 아무리 가까이 대도 붙지 않아요. (열쇠고리·나사못·집게 클립은 철이라 자석에 촥 붙습니다!)"}];
+  const SPREAD_LABELS = [
+    "앞표지 (1/12)",
+    "속표지 · 캐릭터 (2-3)",
+    "본편 1~4컷 (4-5)",
+    "본편 5~8컷 (6-7)",
+    "본편 9~12컷 (8-9)",
+    "정리 · 퀴즈 (10-11)",
+    "뒷표지 (12/12)"
+  ];
+
+  let currentSheet = 0;
+  let soundEnabled = true;
+  let audioCtx = null;
+  const solvedSet = new Set();
+
+  const bookEl = document.getElementById("book");
+  const sheets = Array.from(document.querySelectorAll(".sheet"));
+  const prevBtn = document.getElementById("prev-btn");
+  const nextBtn = document.getElementById("next-btn");
+  const indicatorEl = document.getElementById("page-indicator");
+  const dotsWrap = document.getElementById("spread-dots");
+
+  for (let i = 0; i <= TOTAL_SHEETS; i++) {
+    const btn = document.createElement("button");
+    btn.className = "dot";
+    btn.title = SPREAD_LABELS[i];
+    btn.onclick = (e) => goToSheet(e, i);
+    dotsWrap.appendChild(btn);
+  }
+  const dots = Array.from(dotsWrap.querySelectorAll(".dot"));
+
+  function playPaperSound() {
+    if (!soundEnabled) return;
+    try {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx) audioCtx = new AudioContext();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const duration = 0.24;
+      const bufferSize = Math.floor(audioCtx.sampleRate * duration);
+      const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < bufferSize; i++) {
+        const env = Math.sin((i / bufferSize) * Math.PI);
+        data[i] = (Math.random() * 2 - 1) * env * 0.16;
+      }
+      const noise = audioCtx.createBufferSource();
+      noise.buffer = buffer;
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.setValueAtTime(1450, audioCtx.currentTime);
+      filter.frequency.exponentialRampToValueAtTime(620, audioCtx.currentTime + duration);
+      filter.Q.value = 1.4;
+      noise.connect(filter);
+      filter.connect(audioCtx.destination);
+      noise.start();
+    } catch (_) {}
+  }
+
+  function playChime(isCorrect) {
+    if (!soundEnabled) return;
+    try {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx) audioCtx = new AudioContext();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = isCorrect ? "triangle" : "sine";
+      const now = audioCtx.currentTime;
+      if (isCorrect) {
+        osc.frequency.setValueAtTime(523.25, now);
+        osc.frequency.setValueAtTime(659.25, now + 0.08);
+        osc.frequency.setValueAtTime(783.99, now + 0.16);
+      } else {
+        osc.frequency.setValueAtTime(240, now);
+        osc.frequency.setValueAtTime(195, now + 0.1);
+      }
+      gain.gain.setValueAtTime(0.12, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.34);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.35);
+    } catch (_) {}
+  }
+
+  function pauseAllInlineVideos() {
+    document.querySelectorAll(".panel-frame.playing").forEach((frame) => {
+      const vid = frame.querySelector("video");
+      if (vid) vid.pause();
+      frame.classList.remove("playing");
+      const label = frame.querySelector(".live-label");
+      if (label) label.textContent = "🎬 움직여 보기";
+    });
+  }
+
+  function updateBook() {
+    pauseAllInlineVideos();
+    bookEl.classList.toggle("closed-front", currentSheet === 0);
+    bookEl.classList.toggle("closed-back", currentSheet === TOTAL_SHEETS);
+
+    sheets.forEach((sheet, idx) => {
+      const flipped = idx < currentSheet;
+      sheet.classList.toggle("flipped", flipped);
+      sheet.style.zIndex = flipped ? (10 + idx) : (TOTAL_SHEETS - idx + 10);
+    });
+
+    prevBtn.disabled = currentSheet === 0;
+    nextBtn.disabled = currentSheet === TOTAL_SHEETS;
+    indicatorEl.textContent = SPREAD_LABELS[currentSheet];
+    dots.forEach((d, idx) => d.classList.toggle("active", idx === currentSheet));
+  }
+
+  function nextPage() {
+    if (currentSheet < TOTAL_SHEETS) {
+      currentSheet++;
+      playPaperSound();
+      updateBook();
+    }
+  }
+
+  function prevPage() {
+    if (currentSheet > 0) {
+      currentSheet--;
+      playPaperSound();
+      updateBook();
+    }
+  }
+
+  function goToSheet(e, target) {
+    if (e) e.stopPropagation();
+    if (target !== currentSheet && target >= 0 && target <= TOTAL_SHEETS) {
+      currentSheet = target;
+      playPaperSound();
+      updateBook();
+    }
+  }
+
+  sheets.forEach((sheet, idx) => {
+    sheet.addEventListener("click", (e) => {
+      if (e.target.closest("button, a, video, .quiz-opt")) return;
+      if (idx < currentSheet) prevPage();
+      else nextPage();
+    });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (document.getElementById("lightbox").classList.contains("open")) {
+      if (e.key === "Escape") closeLightbox();
+      return;
+    }
+    if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); nextPage(); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); prevPage(); }
+  });
+
+  let touchStartX = null;
+  document.getElementById("stage").addEventListener("touchstart", (e) => {
+    touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  document.getElementById("stage").addEventListener("touchend", (e) => {
+    if (touchStartX === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (dx < -45) nextPage();
+    if (dx > 45) prevPage();
+    touchStartX = null;
+  }, { passive: true });
+
+  function toggleLiveVideo(e, panelNo) {
+    e.stopPropagation();
+    const slot = document.getElementById("comic-slot-" + panelNo);
+    const frame = slot.querySelector(".panel-frame");
+    const video = document.getElementById("panel-video-" + panelNo);
+    const label = frame.querySelector(".live-label");
+    if (!video) return;
+    if (frame.classList.contains("playing")) {
+      video.pause();
+      frame.classList.remove("playing");
+      label.textContent = "🎬 움직여 보기";
+    } else {
+      frame.classList.add("playing");
+      video.currentTime = 0;
+      video.play();
+      label.textContent = "🖼️ 만화로 보기";
+    }
+  }
+
+  function selectQuiz(qIdx, e) {
+    if (e) e.stopPropagation();
+    document.querySelectorAll(".quiz-card").forEach((el, i) => el.classList.toggle("active", i === qIdx));
+    document.querySelectorAll(".q-tab").forEach((el, i) => el.classList.toggle("active", i === qIdx));
+  }
+
+  function answerQuiz(e, qIdx, optIdx) {
+    e.stopPropagation();
+    const q = QUIZ_DATA[qIdx];
+    const ansMatch = String(q.answer).match(/(\d+)/);
+    const correctIndex = ansMatch ? parseInt(ansMatch[1], 10) - 1 : 0;
+    const isCorrect = optIdx === correctIndex;
+
+    const card = document.getElementById("quiz-card-" + qIdx);
+    const opts = card.querySelectorAll(".quiz-opt");
+    opts.forEach((btn, i) => {
+      btn.classList.remove("correct", "wrong");
+      if (i === correctIndex && isCorrect) btn.classList.add("correct");
+      if (i === optIdx && !isCorrect) btn.classList.add("wrong");
+    });
+
+    const fb = document.getElementById("quiz-fb-" + qIdx);
+    fb.className = "quiz-feedback " + (isCorrect ? "ok" : "no");
+    fb.innerHTML = isCorrect
+      ? "<strong>⭕ 정답입니다! — 코미의 상세 과학 해설</strong><br/>" + q.explanation
+      : "<strong>❌ 아쉬워요! 다시 한 번 골라 볼까요?</strong><br/>힌트: 위 [만화 속 상황 떠올리기]와 왼쪽 10페이지 3줄 정리를 다시 살펴보면 답이 쏙 보입니다!";
+
+    playChime(isCorrect);
+    if (isCorrect) {
+      solvedSet.add(qIdx);
+      const star = document.getElementById("qstar-" + qIdx);
+      if (star) star.classList.add("lit");
+      const tab = document.getElementById("qtab-" + qIdx);
+      if (tab) tab.classList.add("solved");
+      const mark = document.getElementById("qmark-" + qIdx);
+      if (mark) mark.textContent = "⭕";
+      const nextBtn = document.getElementById("next-q-" + qIdx);
+      if (nextBtn) nextBtn.classList.add("show");
+      const scoreEl = document.getElementById("quiz-score-text");
+      if (scoreEl) scoreEl.textContent = solvedSet.size + " / " + QUIZ_DATA.length;
+      if (solvedSet.size === QUIZ_DATA.length) {
+        const stamp = document.getElementById("quiz-stamp");
+        stamp.textContent = stamp.dataset.done;
+        stamp.classList.add("show");
+      }
+    }
+  }
+
+  function openLightbox(e, imgSrc, title, summary, videoSrc) {
+    e.stopPropagation();
+    const content = document.getElementById("lightbox-content");
+    if (videoSrc) {
+      content.innerHTML = `
+        <div style="display:flex;gap:8px;margin-bottom:8px;">
+          <button class="tool-btn active" onclick="switchLightboxMedia('img', '${imgSrc}')">🖼️ 고화질 만화 컷</button>
+          <button class="tool-btn" onclick="switchLightboxMedia('vid', '${videoSrc}')">🎬 Flow 애니메이션 영상</button>
+        </div>
+        <div id="lb-media-host"><img class="lightbox-media" src="${imgSrc}" alt="${title}" /></div>
+      `;
+    } else {
+      content.innerHTML = `<div id="lb-media-host"><img class="lightbox-media" src="${imgSrc}" alt="${title}" /></div>`;
+    }
+    document.getElementById("lightbox-caption").textContent = title + " — " + summary;
+    document.getElementById("lightbox").classList.add("open");
+  }
+
+  function switchLightboxMedia(kind, src) {
+    const host = document.getElementById("lb-media-host");
+    if (kind === "vid") {
+      host.innerHTML = `<video class="lightbox-media" src="${src}" controls autoplay loop playsinline></video>`;
+    } else {
+      host.innerHTML = `<img class="lightbox-media" src="${src}" />`;
+    }
+  }
+
+  function closeLightbox() {
+    document.getElementById("lightbox-content").innerHTML = "";
+    document.getElementById("lightbox").classList.remove("open");
+  }
+
+  function toggleSound() {
+    soundEnabled = !soundEnabled;
+    const btn = document.getElementById("sound-btn");
+    btn.classList.toggle("active", soundEnabled);
+    btn.textContent = soundEnabled ? "🔊 책장 소리 ON" : "🔇 책장 소리 OFF";
+  }
+
+  function toggleDrawer(e) {
+    if (e) e.stopPropagation();
+    document.getElementById("drawer").classList.toggle("open");
+  }
+
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+    else document.exitFullscreen?.();
+  }
+
+  updateBook();
+</script>
+</body>
+</html>

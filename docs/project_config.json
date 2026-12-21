@@ -1,0 +1,15 @@
+{
+  "project_name": "초등 4학년 과학 교과서 코믹스 (2022 개정)",
+  "art_style": "Style B — 시네마틱 2D 극장판 웹툰",
+  "notebooklm": {
+    "notebook_id": "10e83728-4364-4c2b-bbea-5492339c396c",
+    "notebook_url": "https://notebook.google.com/notebook/10e83728-4364-4c2b-bbea-5492339c396c"
+  },
+  "flow": {
+    "profile": "reinhardt7177",
+    "project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+    "project_name": "Textbook Comics G4 Science",
+    "image_model": "nano2",
+    "video_model": "omni-1.2"
+  }
+}

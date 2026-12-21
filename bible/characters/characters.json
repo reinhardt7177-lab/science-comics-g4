@@ -1,0 +1,49 @@
+{
+  "series": "교과서 코믹스: 초등 4학년 과학 탐험대",
+  "art_style": "Style B — 시네마틱 2D 극장판 웹툰 (Ghibli x Shinkai Sunlit Cinematic 2D Anime Webtoon)",
+  "style_anchor_image": "d:\\교과서 코믹스\\bible\\style_tests\\style_B_cinematic.png",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "style_prefix": "Breathtaking high-budget 2D animated feature film still and top-tier cinematic Korean webtoon illustration style (Studio Ghibli meets Makoto Shinkai sunlit atmosphere and modern sleek manhwa character design), ultra-clean refined 2D anime character lineart with warm golden afternoon rim light and painterly gouache background with gentle depth of field, seamless full-bleed edge-to-edge composition with NO horizontal band, NO faded top strip, NO split frame, NO 3D plastic CGI, NO photorealism, NO text, NO letters, NO speech bubbles, NO watermark",
+  "characters": [
+    {
+      "id": "haru",
+      "flow_name": "Haru",
+      "korean_name": "하루",
+      "role": "호기심·행동파 초등 4학년 주인공",
+      "age": "10세 (초4)",
+      "personality": "에너지 넘치고 호기심이 강해 뭐든 먼저 만져보고 시도하는 밝은 소년. 학생들의 흔한 오개념을 대변해 재미를 만든다.",
+      "visual_signature": "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack",
+      "sheet_prompt": "Character design reference sheet in high-budget 2D animated feature film and cinematic Korean webtoon style (Studio Ghibli meets Makoto Shinkai warm lighting, exact same character design and refined anime lineart as the reference image). Starring Haru, a stylish 5-head-ratio 10-year-old Korean boy with tousled warm chestnut-brown hair, expressive dark eyes, wearing an ochre-yellow multi-pocket utility vest over a white raglan shirt with dark-navy sleeves, dark navy shorts, white socks, and red-and-white sneakers. Layout on a clean warm cream studio paper background: full-body dynamic standing pose on the left holding a small magnifying glass, and three expressive bust-up headshots on the right (bright joyful grin, comically wide-eyed shock, and focused curious thinking). Seamless clean single-tone pale cream background, crisp anime cel shading with soft warm rim light, STRICTLY NO text, NO labels, NO letters, NO watermark, NO 3D CGI.",
+      "flow_entity_id": null,
+      "flow_media_id": "a45a5e4e-6497-494e-b4cf-090a60d741d3",
+      "reference_image": "d:\\교과서 코믹스\\bible\\characters\\haru_styleB.png"
+    },
+    {
+      "id": "seoyun",
+      "flow_name": "Seoyun",
+      "korean_name": "서윤",
+      "role": "관찰·논리파 초등 4학년 파트너",
+      "age": "10세 (초4)",
+      "personality": "차분하고 관찰력이 뛰어나며 실험 기록을 꼼꼼히 챙기는 똑똑한 소녀. 하루의 엉뚱한 추측을 과학적 근거로 짚어준다.",
+      "visual_signature": "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook",
+      "sheet_prompt": "Character design reference sheet in high-budget 2D animated feature film and cinematic Korean webtoon style (Studio Ghibli meets Makoto Shinkai warm lighting, exact same art style and refined 2D anime lineart as the reference image). Starring Seoyun, a stylish 5-head-ratio 10-year-old Korean elementary school girl with neat dark-brown bob hair and a tiny mint-green star hairclip, thin round gold glasses, bright intelligent eyes, wearing a soft sage-mint knit cardigan over a white collared shirt, warm-beige pleated skirt, white socks, and brown loafers, holding a slim sky-blue science field notebook. Layout on a clean warm cream studio paper background: full-body smart standing pose on the left holding her notebook, and three expressive bust-up headshots on the right (gentle confident smile, amused eyebrow-raised teasing look, and amazed sparkling eyes). Seamless clean single-tone pale cream background, crisp anime cel shading with soft warm rim light, STRICTLY NO text, NO labels, NO letters, NO watermark, NO 3D CGI.",
+      "flow_entity_id": null,
+      "flow_media_id": "72466898-9823-4e86-be02-7f985f455a41",
+      "reference_image": "d:\\교과서 코믹스\\bible\\characters\\seoyun_styleB.png"
+    },
+    {
+      "id": "komi",
+      "flow_name": "Komi",
+      "korean_name": "코미",
+      "role": "교과서 속 AI 과학 탐험 마스코트",
+      "age": "교과서 요정 AI",
+      "personality": "교과서가 펼쳐지면 빛과 함께 튀어나오는 유쾌한 미니 과학 로봇. 원리를 눈앞에 홀로그램으로 보여주며 아이들을 탐험 세계로 안내한다.",
+      "visual_signature": "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath",
+      "sheet_prompt": "Character design reference sheet in high-budget 2D animated feature film and cinematic Korean webtoon style (Studio Ghibli meets Makoto Shinkai warm lighting, exact same art style and refined 2D anime lineart as the reference image). Starring Komi, an adorable palm-sized floating round white and sky-blue capsule science robot mascot with a rounded dark visor face displaying luminous glowing cyan digital smiling eyes, two cute small floating stubby arms, a tiny glowing golden lightbulb antenna on top of its head, a cute coral-orange mini scarf collar, and soft glowing cyan hover sparkles underneath. Layout on a clean warm cream studio paper background: full floating front pose on the left with a tiny glowing holographic star above its palm, and three expressive close-ups on the right (happy crescent digital eyes, surprised wide O digital eyes, and mischievous winking digital eye). Seamless clean single-tone pale cream background, crisp 2D anime cel shading with luminous soft glow, STRICTLY NO text, NO labels, NO letters, NO watermark, NO 3D CGI.",
+      "flow_entity_id": null,
+      "flow_media_id": "37456447-0ee6-4948-817b-6b8856da7cfa",
+      "reference_image": "d:\\교과서 코믹스\\bible\\characters\\komi_styleB.png"
+    }
+  ]
+}

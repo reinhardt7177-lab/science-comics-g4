@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>교과서 코믹스 34권 서재 | 초등 4학년 과학 탐험대</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Jua&family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: #f6ede0;
+    font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(255, 224, 165, 0.14), transparent 55%),
+      linear-gradient(180deg, #2b1e15 0%, #19110c 100%);
+    min-height: 100vh;
+  }
+  .hero {
+    max-width: 1280px; margin: 0 auto; padding: 34px 28px 22px;
+    display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap;
+    border-bottom: 1px solid rgba(230, 190, 106, 0.25);
+  }
+  .hero-badge {
+    display: inline-block; font-family: "Jua", sans-serif;
+    background: linear-gradient(135deg, #ffe08a, #d4a144); color: #1b130b;
+    padding: 5px 14px; border-radius: 999px; font-size: 13.5px; margin-bottom: 10px;
+  }
+  .hero h1 {
+    font-family: "Jua", sans-serif; font-weight: 400; margin: 0;
+    font-size: clamp(28px, 3vw, 42px); color: #fffdf7;
+  }
+  .hero p { margin: 6px 0 0; color: rgba(246, 237, 224, 0.78); font-size: 15px; }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; }
+  .stat-pill {
+    background: rgba(255, 248, 236, 0.08); border: 1px solid rgba(230, 190, 106, 0.35);
+    border-radius: 14px; padding: 10px 16px; text-align: center; min-width: 112px;
+  }
+  .stat-pill strong { display: block; font-family: "Jua", sans-serif; font-size: 24px; color: #ffe08a; }
+  .stat-pill span { font-size: 12px; color: rgba(246, 237, 224, 0.78); font-weight: 700; }
+
+  .container { max-width: 1280px; margin: 0 auto; padding: 26px 28px 60px; }
+  .season-block { margin-bottom: 44px; }
+  .season-banner {
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px;
+    margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid rgba(230, 190, 106, 0.38);
+  }
+  .season-banner h2 { font-family: "Jua", sans-serif; font-weight: 400; margin: 0; font-size: 26px; color: #ffe08a; }
+  .season-banner span { font-size: 13px; color: rgba(246, 237, 224, 0.68); font-weight: 700; }
+
+  .unit-shelf { margin-bottom: 34px; }
+  .unit-header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .domain-chip {
+    font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+    border: 1.5px solid; color: #fff;
+  }
+  .unit-header h3 { margin: 0; font-size: 19px; font-weight: 900; color: #fff9ed; }
+
+  .shelf-row {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px;
+    padding: 0 10px;
+  }
+  .wood-plank {
+    height: 18px; margin-top: 12px; border-radius: 6px;
+    background: linear-gradient(180deg, #6e4a2e 0%, #4d311c 55%, #2f1d10 100%);
+    box-shadow: 0 12px 22px rgba(0,0,0,0.55), inset 0 2px 1px rgba(255,220,175,0.22);
+  }
+
+  .book-card {
+    position: relative; display: flex; flex-direction: column; justify-content: space-between;
+    min-height: 270px; padding: 14px 14px 14px 22px; border-radius: 6px 12px 12px 6px;
+    background: linear-gradient(155deg, var(--spine), #111829);
+    border: 1.5px solid rgba(230, 190, 106, 0.35);
+    color: #fff; text-decoration: none;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.45);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .book-card.ready {
+    border: 2px solid #ffe08a; cursor: pointer;
+    box-shadow: 0 14px 28px rgba(0,0,0,0.52), 0 0 22px rgba(255, 224, 138, 0.16);
+  }
+  .book-card.ready:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 22px 38px rgba(0,0,0,0.65), 0 0 30px rgba(255, 224, 138, 0.32);
+  }
+  .book-card.planned { opacity: 0.62; }
+  .book-card.draft { opacity: 0.88; border-style: dashed; border-color: #9ed9fa; }
+
+  .book-spine-edge {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 12px; border-radius: 6px 0 0 6px;
+    background: linear-gradient(90deg, rgba(0,0,0,0.45), rgba(255,255,255,0.16), rgba(0,0,0,0.35));
+  }
+  .book-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 10px; }
+  .vol-pill { font-weight: 900; font-size: 12px; color: var(--accent); letter-spacing: 0.06em; }
+  .state-pill { font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: rgba(255,255,255,0.12); }
+  .state-pill.ready { background: #ffe08a; color: #1b130b; }
+  .state-pill.draft { background: #38bdf8; color: #0c1f2c; }
+
+  .book-cover-img {
+    width: 100%; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden;
+    border: 2px solid rgba(255, 224, 138, 0.7); margin-bottom: 10px;
+  }
+  .book-cover-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .book-placeholder {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: rgba(255,255,255,0.05); border-radius: 8px; margin-bottom: 10px;
+    border: 1px dashed rgba(255,255,255,0.16); color: rgba(255,255,255,0.55); gap: 6px;
+  }
+  .book-placeholder span { font-size: 28px; }
+  .book-title {
+    font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
+    font-size: 17px; line-height: 1.32; color: #fffef9;
+  }
+  .book-bottom { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 10px; }
+  .vid-pill {
+    font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+    background: rgba(16, 132, 181, 0.35); border: 1px solid #82dcff; color: #d8f4ff;
+  }
+  .mini-link {
+    font-size: 11px; font-weight: 800; color: #ffe08a; text-decoration: none;
+    padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,0.1);
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <span class="hero-badge">2022 개정 초등 4학년 과학 · 대규모 인터랙티브 시리즈</span>
+      <h1>📚 교과서 코믹스 34권 디지털 서재</h1>
+      <p>책을 클릭하면 3D 양장 그림책 · 살아 움직이는 애니메이션 컷 · 인터랙티브 문해력 퀴즈가 바로 열립니다.</p>
+    </div>
+    <div class="stats">
+      <div class="stat-pill"><strong>8 / 34</strong><span>완성된 전자책</span></div>
+      <div class="stat-pill"><strong>29편</strong><span>살아 움직이는 컷</span></div>
+      <div class="stat-pill"><strong>8+1단원</strong><span>4학년 전 범위</span></div>
+    </div>
+  </header>
+  <main class="container">
+    
+            <div class="season-block">
+              <div class="season-banner">
+                <h2>SEASON 1 · 4학년 1학기</h2>
+                <span>2022 개정 초등학교 4학년 과학</span>
+              </div>
+              
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#1f3a68; border-color:#e8be66;">운동과 에너지</span>
+                    <h3>1. 자석의 이용</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <a class="book-card ready" href="episodes/S1_U1_EP01_magnet/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP01</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP01_magnet/ebook/assets/cover_art.png" alt="철만 쏙쏙! 보이지 않는 자석의 손" /></div>
+                          <div class="book-title">철만 쏙쏙! 보이지 않는 자석의 손</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 5편</span>
+                            <a class="mini-link" href="episodes/S1_U1_EP01_magnet/comic_out/S1_U1_EP01_magnet_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        
+                        <a class="book-card ready" href="episodes/S1_U1_EP02_poles/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP02</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP02_poles/ebook/assets/cover_art.png" alt="가장 센 힘은 끝부분! 자석의 극 비밀" /></div>
+                          <div class="book-title">가장 센 힘은 끝부분! 자석의 극 비밀</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <a class="mini-link" href="episodes/S1_U1_EP02_poles/comic_out/S1_U1_EP02_poles_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        
+                        <a class="book-card ready" href="episodes/S1_U1_EP03_attract_repel/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP03</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP03_attract_repel/ebook/assets/cover_art.png" alt="밀고 당기는 마법! N극과 S극 대결" /></div>
+                          <div class="book-title">밀고 당기는 마법! N극과 S극 대결</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <a class="mini-link" href="episodes/S1_U1_EP03_attract_repel/comic_out/S1_U1_EP03_attract_repel_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        
+                        <a class="book-card ready" href="episodes/S1_U1_EP04_compass/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP04</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP04_compass/ebook/assets/cover_art.png" alt="길을 잃었어! 나침반과 생활 속 자석 발명" /></div>
+                          <div class="book-title">길을 잃었어! 나침반과 생활 속 자석 발명</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <a class="mini-link" href="episodes/S1_U1_EP04_compass/comic_out/S1_U1_EP04_compass_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#15536b; border-color:#7be0ff;">물질</span>
+                    <h3>2. 물의 상태 변화</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <a class="book-card ready" href="episodes/S1_U2_EP05_water_states/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP05</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP05_water_states/ebook/assets/cover_art.png" alt="얼음·물·수증기! 물방울의 3단 변신" /></div>
+                          <div class="book-title">얼음·물·수증기! 물방울의 3단 변신</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <a class="mini-link" href="episodes/S1_U2_EP05_water_states/comic_out/S1_U2_EP05_water_states_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        
+                        <a class="book-card ready" href="episodes/S1_U2_EP06_freeze_melt/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP06</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP06_freeze_melt/ebook/assets/cover_art.png" alt="냉동실 페트병 폭발 사건! 얼 때와 녹을 때" /></div>
+                          <div class="book-title">냉동실 페트병 폭발 사건! 얼 때와 녹을 때</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <a class="mini-link" href="episodes/S1_U2_EP06_freeze_melt/comic_out/S1_U2_EP06_freeze_melt_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        
+                        <a class="book-card ready" href="episodes/S1_U2_EP07_evaporate_boil/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP07</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP07_evaporate_boil/ebook/assets/cover_art.png" alt="사라진 웅덩이의 비밀! 증발 vs 끓음" /></div>
+                          <div class="book-title">사라진 웅덩이의 비밀! 증발 vs 끓음</div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <a class="mini-link" href="episodes/S1_U2_EP07_evaporate_boil/comic_out/S1_U2_EP07_evaporate_boil_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        
+                        <a class="book-card ready" href="episodes/S1_U2_EP08_condensation/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP08</span>
+                            <span class="state-pill ready">읽기 가능</span>
+                          </div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP08_condensation/ebook/assets/cover_art.png" alt="무인도에서 물 만들기! 응결과 물의 소중함" /></div>
+                          <div class="book-title">무인도에서 물 만들기! 응결과 물의 소중함</div>
+                          <div class="book-bottom">
+                            
+                            <a class="mini-link" href="episodes/S1_U2_EP08_condensation/comic_out/S1_U2_EP08_condensation_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                          </div>
+                        </a>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#3a2c60; border-color:#f4b96a;">지구와 우주</span>
+                    <h3>3. 땅의 변화</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP09</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>땅의 변화</small>
+                          </div>
+                          <div class="book-title">강물이 조각한 지구! 침식·운반·퇴적</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP10</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>땅의 변화</small>
+                          </div>
+                          <div class="book-title">부글부글 마그마 대폭발! 화산과 화성암</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP11</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>땅의 변화</small>
+                          </div>
+                          <div class="book-title">땅이 흔들린다! 지진의 원리와 안전 대피</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP12</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>땅의 변화</small>
+                          </div>
+                          <div class="book-title">위험하지만 고마운 땅! 화산·지진과 공존하기</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#1d5543; border-color:#8de6be;">생명</span>
+                    <h3>4. 다양한 생물과 우리 생활</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP13</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>다양한 생물과 우리 생활</small>
+                          </div>
+                          <div class="book-title">식물이 아니라고? 버섯과 곰팡이의 정체</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP14</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>다양한 생물과 우리 생활</small>
+                          </div>
+                          <div class="book-title">물방울 속 작은 우주! 해캄과 짚신벌레</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP15</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>다양한 생물과 우리 생활</small>
+                          </div>
+                          <div class="book-title">눈에 안 보이는 초능력자! 세균의 두 얼굴</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP16</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>다양한 생물과 우리 생활</small>
+                          </div>
+                          <div class="book-title">미생물이 만드는 미래! 첨단 생명과학</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+            </div>
+            
+            <div class="season-block">
+              <div class="season-banner">
+                <h2>SEASON 2 · 4학년 2학기</h2>
+                <span>2022 개정 초등학교 4학년 과학</span>
+              </div>
+              
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#3a2c60; border-color:#f4b96a;">지구와 우주</span>
+                    <h3>1. 밤하늘 관찰</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP17</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>밤하늘 관찰</small>
+                          </div>
+                          <div class="book-title">달토끼는 어디에? 달의 표면과 모양 변화</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP18</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>밤하늘 관찰</small>
+                          </div>
+                          <div class="book-title">태양계 행성 대탐험! 수금지화목토천해</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP19</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>밤하늘 관찰</small>
+                          </div>
+                          <div class="book-title">별을 이으면 이야기가! 별과 별자리</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP20</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>밤하늘 관찰</small>
+                          </div>
+                          <div class="book-title">밤하늘의 나침반! 북극성 찾기 대작전</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#1d5543; border-color:#8de6be;">생명</span>
+                    <h3>2. 생물과 환경</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP21</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>생물과 환경</small>
+                          </div>
+                          <div class="book-title">숲속은 거대한 팀워크! 생태계 구성 요소</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP22</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>생물과 환경</small>
+                          </div>
+                          <div class="book-title">먹고 먹히는 연결망! 먹이사슬과 먹이그물</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP23</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>생물과 환경</small>
+                          </div>
+                          <div class="book-title">사막 여우와 북극 여우! 환경과 생물의 적응</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP24</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>생물과 환경</small>
+                          </div>
+                          <div class="book-title">생태계 SOS! 환경 오염과 생물 보전</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#15536b; border-color:#7be0ff;">물질</span>
+                    <h3>3. 여러 가지 기체</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP25</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>여러 가지 기체</small>
+                          </div>
+                          <div class="book-title">불을 키우는 산소 vs 불을 끄는 이산화탄소</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP26</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>여러 가지 기체</small>
+                          </div>
+                          <div class="book-title">찌그러진 탁구공 부활! 온도와 기체 부피</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP27</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>여러 가지 기체</small>
+                          </div>
+                          <div class="book-title">주사기 속 투명 스프링! 압력과 기체 부피</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP28</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>여러 가지 기체</small>
+                          </div>
+                          <div class="book-title">공기 속 숨은 히어로들! 생활 속 기체 활용</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#5c3138; border-color:#ffb38a;">과학과 사회</span>
+                    <h3>4. 기후변화와 우리 생활</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP29</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>기후변화와 우리 생활</small>
+                          </div>
+                          <div class="book-title">녹아내리는 빙하! 북극곰의 구조 신호</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP30</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>기후변화와 우리 생활</small>
+                          </div>
+                          <div class="book-title">지구를 덮은 이불! 인간 활동과 온실가스</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP31</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>기후변화와 우리 생활</small>
+                          </div>
+                          <div class="book-title">바다가 높아진다! 해수면 상승과 우리 생활</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">EP32</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>기후변화와 우리 생활</small>
+                          </div>
+                          <div class="book-title">푸른지구 지킴이 출동! 탄소 중립 실천 미션</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+                <section class="unit-shelf">
+                  <div class="unit-header">
+                    <span class="domain-chip" style="background:#5c3138; border-color:#ffb38a;">과학과 사회</span>
+                    <h3>5. [보완] 감염병과 건강한 생활</h3>
+                  </div>
+                  <div class="shelf-row">
+                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">SP01</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>[보완] 감염병과 건강한 생활</small>
+                          </div>
+                          <div class="book-title">침입자 경보! 감염병은 어떻게 퍼질까?</div>
+                        </div>
+                        
+                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                          <div class="book-spine-edge"></div>
+                          <div class="book-top">
+                            <span class="vol-pill">SP02</span>
+                            <span class="state-pill planned">제작 예정</span>
+                          </div>
+                          <div class="book-placeholder">
+                            <span>📖</span>
+                            <small>[보완] 감염병과 건강한 생활</small>
+                          </div>
+                          <div class="book-title">철벽 방어 작전! 손 씻기와 건강한 습관</div>
+                        </div>
+                        </div>
+                  <div class="wood-plank"></div>
+                </section>
+                
+            </div>
+            
+  </main>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U2_EP05",
+  "title": "얼음·물·수증기! 물방울의 3단 변신",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP05_water_states\\raw_panels\\panel_01.png",
+      "motion_prompt": "Smooth high-budget 2D anime science scene. On the sunlit lab table, sparkling ice cubes glisten, water ripples gently in a clear beaker, and delicate white steam curls gracefully upward from a glass kettle spout leaving a clear transparent gap right at the nozzle tip; Haru points excitedly while Seoyun observes closely.",
+      "narration_ko": "얼음, 물, 그리고 주전자에서 피어오르는 하얀 김! 잠깐, 저 하얀 김이 정말 기체 수증기일까요?",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP05_water_states\\raw_panels\\panel_03.png",
+      "motion_prompt": "Smooth high-budget 2D feature anime hologram animation. Floating robot Komi projects a dazzling three-stage water hologram above the open textbook: shimmering crystal ice smoothly flows into a rippling glossy water drop and rises into airy glowing translucent vapor sparkles floating upward while Haru and Seoyun watch with starry eyes.",
+      "narration_ko": "물은 온도에 따라 단단한 고체 얼음, 흐르는 액체 물, 그리고 눈에 보이지 않는 기체 수증기로 자유롭게 변신한답니다!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP05_water_states\\raw_panels\\panel_05.png",
+      "motion_prompt": "Smooth high-budget 2D anime liquid animation. Sparkling sunlit water pours smoothly in a clear glistening stream from Seoyun's glass beaker into a triangular Erlenmeyer flask, rising gently and filling the triangular walls with lively ripples while Haru watches fascinated.",
+      "narration_ko": "액체 상태의 물은 고체 얼음과 달리 스스로 흐르며, 어떤 그릇에 담느냐에 따라 모양이 자유롭게 변해요.",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_07",
+      "panel_no": 7,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP05_water_states\\raw_panels\\panel_07.png",
+      "motion_prompt": "Smooth high-budget 2D feature anime hologram panorama. Inside the sunlit classroom, a luminous holographic landscape glows in mid-air with sparkling snow peaks, gently flowing turquoise river currents, and shimmering translucent vapor sparkles drifting upward into sunny clouds while Haru, Seoyun, and Komi watch in wonder.",
+      "narration_ko": "자연 속 눈과 빙하, 흐르는 강과 바다, 그리고 우리 주변 공기 속 보이지 않는 수증기까지 모두 물의 세 가지 모습이랍니다!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

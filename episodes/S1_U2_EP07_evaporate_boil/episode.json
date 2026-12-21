@@ -1,0 +1,300 @@
+{
+  "episode_id": "S1_U2_EP07",
+  "slug": "S1_U2_EP07_evaporate_boil",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 물의 상태 변화",
+  "title": "사라진 웅덩이의 비밀! 증발 vs 끓음",
+  "subtitle": "불도 안 땠는데 운동장 웅덩이가 사라졌다고?! 조용한 증발과 부글부글 끓음의 차이!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "증발은 물이 표면에서 천천히 수증기로 변해 공기 중으로 날아가는 현상이다",
+    "끓음은 물에 열을 가했을 때 물 속과 표면 모두에서 기포가 생기며 빠르게 수증기로 변하는 현상이다",
+    "증발과 끓음은 모두 액체 물이 기체 수증기로 변해 물의 양이 줄어든다는 공통점이 있다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Outdoor School Playground Low-Angle Wide Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "비 온 뒤 맑게 갠 푸른 하늘 아래 드넓은 학교 야외 운동장! 하루가 흙바닥에 쭈그려 앉아 어제까지만 해도 철벅이던 큰 물웅덩이가 흔적만 남기고 사라진 걸 보고 깜짝 놀란다.",
+      "caption": "화창한 오후, 학교 운동장 | 사라진 웅덩이 미스터리!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 아침에 첨벙거리던 큰 물웅덩이가 불도 안 땠는데 다 사라졌어!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "바싹~!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Dynamic sunlit outdoor low-angle wide shot on a bright Korean elementary school dirt playground under a deep blue sky with fluffy white clouds and green trees! Haru (left foreground) crouches down close to the ground in comedic wide-eyed shock peering closely at a drying oval damp patch where a rain puddle has nearly vanished leaving just one tiny glistening water puddle with delicate shimmering golden vapor sparkles drifting upward into the sunny air! Seoyun (right midground) stands cheerfully shading her eyes smiling up toward the warm bright sun.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit school playground under a breezy blue sky, delicate shimmering golden vapor sparkles drift softly upward from the tiny glistening drying puddle on the sandy ground while green tree leaves sway gently behind them; crouching Haru blinks wide-eyed amazed and standing Seoyun smiles warmly looking toward the sun. Crisp 2D anime style, no text.",
+      "narration_ko": "불을 때지도 않았는데 아침에 가득하던 운동장 물웅덩이가 감쪽같이 사라졌어요! 물은 어디로 날아간 걸까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Breezy Rooftop Clothesline Diagonal Shot",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "바람 솔솔 부는 햇볕 쨍쨍한 야외 테라스 빨래줄 앞! 서윤이가 바람에 펄럭이는 젖은 파란 손수건을 활짝 펴 보이며 '물이 표면에서 수증기로 변해 공기 중으로 날아가는 증발이야!'라고 알려 준다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "햇볕과 바람을 만나 물이 표면에서 수증기로 날아가는 걸 '증발'이라고 해!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와!! 빨래가 마르는 것도 물이 눈에 안 보이게 탈출하는 거였구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "펄럭~!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Vibrant breezy outdoor rooftop terrace shot overlooking sunlit pastel town rooftops and a sweeping blue sky! Laundry lines stretch diagonally across the bright sunny frame with crisp white t-shirts and a light-blue handkerchief fluttering happily in the breeze as shimmering translucent cyan evaporation sparkles lift gently off the damp fabric into the golden sunbeams! Seoyun (right) clips a spread-out handkerchief with a bright smile while Haru (left) watches wide-eyed catching the wind in his messy hair.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Sky-Portal Fantasy Split-World Cover Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 야외에서 교과서 포털을 활짝 열어 환상적인 이중 과학 세계를 펼친다! 왼쪽엔 황금 햇살 아래 잔잔한 호수 표면에서 수증기가 오르는 '증발의 바다', 오른쪽엔 뜨거운 화산 온천 속에서 거대 기포가 솟구치는 '끓음의 샘'!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "표면에서 조용히 날아가면 '증발', 물 속과 표면에서 보글보글 빠르게 날아가면 '끓음'이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "워프!!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli outdoor fantasy-portal wide shot! Haru (bottom-left), Seoyun (bottom-right), and hovering robot mascot Komi (upper-right-center) stand on a sunlit grassy cliff overlook peering into a gigantic glowing circular science portal split dramatically into two vivid miniature worlds: LEFT HALF shows a calm sparkling turquoise lake under a golden sun with gentle cyan vapor sparkles drifting slowly ONLY from the flat water surface (Evaporation); RIGHT HALF shows a glowing amber-lit crystal thermal spring where vigorous rising bubbles surge from deep underwater and burst across the lively surface sending luminous vapor plumes skyward (Boiling)! Sweeping blue sky and sunlit clouds surround the dramatic fantasy portal.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy motion with locked camera. On the sunlit grassy cliff overlook, the giant glowing split-world portal shimmers magically: on its left calm turquoise lake, gentle cyan sparkles drift softly upward from the still surface; on its right warm glowing spring, lively bubbles surge smoothly from deep underwater and burst upward with bright sparkles while Haru, Seoyun, and hovering Komi watch in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "물 표면에서 조용히 천천히 수증기가 되면 증발, 물 속과 표면 모두에서 기포와 함께 빠르게 수증기가 되면 끓음이라고 해요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Sunny Park Bench Extreme Close-Up Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "나무 그늘이 드리운 공원 벤치! 하루가 손등에 물방울을 한 방울 묻히고 얼굴 가까이 대고 '후우~' 불자 물이 금세 증발하며 시원해지는 걸 체험한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "손등에 물을 바르고 후~ 부니까 금방 말라 사라지고 엄청 시원해!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "후우~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Charming sunlit outdoor close-up on a wooden park bench dappled with green leaf shadows and sparkling bokeh! Haru (left foreground, close-up dynamic three-quarter angle with cute puffed cheeks) holds the back of his damp hand near his mouth blowing a gentle cool breath across it as sparkling sky-blue cool evaporation wisps lift cleanly off his skin into the dappled sunlight! Seoyun (right midground) laughs warmly holding a small blue water canteen.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Coastal Korean Salt Pan Sweeping Panorama",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미 포털로 날아간 눈부신 바닷가 염전 현장 학습! 끝없이 펼쳐진 얕은 바닷물 칸에서 햇볕과 바닷바람에 물만 증발해 날아가고, 반짝이는 하얀 소금 산이 쌓이는 장관을 직접 만난다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "여긴 바닷가 염전! 바닷물을 넓게 펼쳐 햇볕과 바람에 증발시키면 하얀 소금만 남아!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Breathtaking wide sunlit coastal Korean salt-pan (염전) landscape under a bright seaside sky with distant blue ocean and white seagulls! Standing joyfully along a wooden boardwalk between glistening mirror-like shallow salt-pan pools and gleaming pyramids of pure white sea salt, Haru (left) kneels touching a sparkling salt mound amazed, Seoyun (right) shades her eyes smiling across the sunlit pools with delicate translucent evaporation sparkles rising from the shallow water, and Komi hovers happily above pointing across the vast coastal salt farm!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime scenic motion with locked camera. Across the sweeping sunlit Korean coastal salt pans, the shallow mirror-like water pools shimmer gently as delicate glowing translucent vapor sparkles drift softly upward into the sunny sea breeze while white clouds glide slowly in the distance; Haru, Seoyun, and hovering Komi enjoy the sparkling salt-pan view happily. Crisp 2D anime style, no text.",
+      "narration_ko": "바닷가 염전에서는 햇볕이 잘 들고 바람이 부는 넓은 곳에 바닷물을 펼쳐, 물만 증발시키고 귀한 소금을 얻는답니다!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Warm School Kitchen Side-Angle Cooking Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "이번엔 따뜻한 학교 조리실(가정실)! 앞치마를 두른 하루와 서윤이가 투명 내열 유리 냄비 속 물이 가스/인덕션 열을 받아 바닥부터 보글보글 끓어오르는 걸 옆에서 관찰한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 냄비에 열을 가하니까 바닥에서부터 기포가 보글보글 엄청 빠르게 끓어올라!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "보글보글!!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Warm cozy sunlit school cooking kitchen (home economics room) side-angle medium close-up — tiled pastel backsplash, hanging wooden ladles, stainless counter! Wearing cute kitchen aprons over their outfits, Haru (left) and Seoyun (right) lean forward safely beside a glowing induction stove holding a clear heatproof glass cooking pot of vigorously BOILING water: energetic streams of silver-blue bubbles surge upward from the very bottom of the pot and pop briskly at the lively surface with warm rising steam wisps!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Underwater Boiling Bubble Micro-Dive Fantasy",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 축소 빔 발동!! 작아진 하루·서윤·코미가 투명 방울 보호구를 타고 끓는 물속 세계로 다이빙! 물 바닥에서 거대한 수증기 기포들이 뽀글뽀글 솟구쳐 오르는 장관을 눈앞에서 목격한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와아!! 물속 바닥에서부터 수증기 방울들이 로켓처럼 솟아오르고 있어!!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "맞아! 저 기포는 공기가 아니라 물이 열을 받아 속에서 바로 변한 '수증기 방울'이야!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "뽀글뽀글!", "position": "bottom-left", "angle": -10 },
+      "image_prompt": "Spectacular imaginative Studio Ghibli x Pixar-inspired 2D anime underwater micro-adventure shot INSIDE the boiling glass pot! Shrunk down to tiny size inside a glowing translucent protective cyan bubble-pod steered by Komi, Haru (left, cheering amazed) and Seoyun (right, taking notes thrilled) float mid-water surrounded by luminous glowing emerald-blue water currents and giant shimmering crystalline rising water-vapor bubbles surging rapidly from the glowing warm amber pot floor straight upward toward the sunlit rippling water surface above!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime underwater fantasy motion with locked camera. Inside the luminous glowing boiling water world, sparkling transparent water-vapor bubbles rise smoothly and continuously upward past Haru, Seoyun, and Komi floating gently inside their glowing protective bubble-pod while warm amber light glows from the pot floor below and sunlit water shimmers above! Crisp 2D anime style, no text.",
+      "narration_ko": "물이 끓을 때는 표면뿐 아니라 물속 바닥에서도 액체 물이 기체 수증기로 빠르게 변해 커다란 기포가 솟구쳐 올라요!"
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "High-Angle Top-Down Science Lab Comparison",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "잠시 과학실로 돌아와 핵심 확인! 위에서 내려다보는 하이앵글 구도로 뚜껑 닫은 컵(그대로) vs 뚜껑 열어 둔 컵(증발로 줄어듦) vs 끓인 컵(훨씬 많이 줄어듦) 3개를 한눈에 비교 기록한다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "세 컵을 나란히 비교해 봐! 증발도 끓음도 물이 수증기로 변해 양이 줄어드는 건 똑같아!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Fresh elevated high-angle three-quarter shot looking down across a clean wooden science lab table bathed in sunlit window rays! Aligned neatly across the center are THREE clear glass beakers all marked with identical red height bands: (1) LEFT lidded beaker full RIGHT AT the red band, (2) MIDDLE open beaker slightly BELOW the red band (gentle evaporation), and (3) RIGHT recently boiled beaker noticeably FAR BELOW the red band (fast boiling)! Seoyun (right) jots clean checkmarks in her sky-blue notebook while Haru (left) leans over comparing the three levels intently.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Cozy Home Living Room Aquarium Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "따뜻한 햇살이 드는 집 거실, 예쁜 열대어 어항 앞! 하루가 어항 위쪽 물 높이가 며칠 새 줄어든 걸 가리키며 '어항 물 줄어드는 것도 조용한 증발이구나!' 무릎을 탁 친다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "아하!! 우리 집 어항 물이 며칠 만에 줄어드는 것도 바로 '증발' 때문이었어!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "맞아! 젖은 바닥 마르기, 빨래 말리기, 어항 물 줄어듦 모두 생활 속 증발이야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Warm cozy sunlit Korean home living room interior — wooden floor, indoor potted plants, cozy sofa visible in soft background! Standing happily in front of a glowing rectangular glass home aquarium filled with cute colorful tiny orange and blue tropical fish and green water plants, Haru (left) points excitedly at the slightly lowered water surface line near the open top of the tank while Seoyun (right) smiles warmly nodding beside him!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Windy Green Hill Pinwheel Celebration Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "시원한 바람이 부는 초록빛 학교 뒷동산 언덕! 빙글빙글 도는 알록달록 바람개비 아래 하루가 두 팔 번쩍 들어 100점 환호하고, 서윤이와 코미가 신나게 축하한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "이제 완벽 마스터!! 표면에서 천천히 증발, 속까지 보글보글 끓음! 100점 만세!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "만세!!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Joyful dynamic wide outdoor low-angle shot on a breezy sunlit green grassy hilltop overlooking the town under a sweeping bright blue sky with big white clouds! Colorful paper pinwheels spin briskly in the grassy breeze as Haru (left) leaps cheerfully into the air with both arms raised in victory, Seoyun (right) claps laughing brightly with her hair blowing gently in the wind, and Komi zooms playfully in a sparkling loop overhead!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sunny Outdoor Sky-Terrace Summary Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "탁 트인 하늘 전망대 테라스에서 코미가 빛나는 3대 핵심 아이콘 홀로그램(① 햇볕 아래 잔잔한 증발, ② 가열기 위 기포 끓음, ③ 바닷가 염전·빨래 생활 활용)을 띄우고 하루·서윤이 엄지척!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "핵심 정리! 표면에서 천천히 '증발', 속과 표면에서 빠르게 '끓음' 완벽 기억해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright refreshing outdoor sunlit rooftop sky-terrace summary shot (blue sky, fluffy white clouds, wooden railing and green potted plants in warm sunlight — NO indoor classroom!). Floating Komi hovers cheerfully in upper-center (with plenty of sky headroom), Haru (bottom-left) and Seoyun (bottom-right) smile brightly giving big thumbs-up! Floating across the center in a crisp glowing translucent cyan holographic display are THREE clear visual icons side by side: (1) a sunny dish with calm vapor sparkles rising from the flat surface (Evaporation), (2) a heated pot with rising underwater bubbles bursting fast (Boiling), and (3) a sparkling sunny clothesline & coastal salt mound icon.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunset Park Bench Cold-Can Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "주황빛 노을이 물든 동네 공원 벤치! 탐험을 마치고 나란히 앉은 하루가 방금 꺼낸 차가운 음료수 캔 바깥에 물방울이 송글송글 맺힌 걸 보고 '어?! 캔이 새나?!' 놀라며 2단원 완결편(응결 & 무인도 물 만들기) 예고!",
+      "caption": "다음 화 예고: 무인도에서 물 만들기! 응결과 물의 소중함",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 닫힌 차가운 음료수 캔 바깥에 물방울이 송글송글 맺혔어! 캔이 새나?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후! 다음 2단원 완결편에선 공기 중 수증기로 물을 만드는 '응결'의 마법을 공개할게!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Emotional Makoto Shinkai warm golden-hour sunset outdoor shot at a cozy neighborhood park wooden bench overlooking a glowing orange-gold evening sky and silhouetted trees! Sitting side by side on the park bench, Haru (left) holds up a sealed frosty-cold sky-blue aluminum beverage can (no brand text!) glistening with sparkling fresh dew water droplets beaded all over its cold outside surface catching the warm sunset light, peering at it wide-eyed puzzled! Seoyun (right, holding her sky-blue notebook) smiles warmly, and floating Komi hovers right beside them winking mysteriously bathed in dramatic warm sunset rim light.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "증발은 액체 상태의 물이 표면에서 천천히 기체 상태의 수증기로 변해 공기 중으로 날아가는 현상입니다. (예: 운동장 웅덩이 마르기, 빨래 말리기, 바닷가 염전)",
+    "끓음은 물에 열을 가했을 때 물 속과 표면 모두에서 수증기 기포가 생기며 빠르게 수증기로 변하는 현상입니다. (예: 냄비 물 끓이기)",
+    "증발과 끓음은 모두 액체 물이 기체 수증기로 변하며 물의 양이 줄어든다는 공통점이 있고, 일어나는 위치와 빠르기가 다릅니다."
+  ],
+  "quiz": [
+    {
+      "question": "물의 '증발'과 '끓음'의 차이점을 가장 바르게 설명한 것은 무엇인가요?",
+      "context": "코미가 열어 준 환상 포털 속 잔잔한 호수(증발)와 보글보글 끓는 온천·냄비(끓음)를 떠올려 보세요!",
+      "options": [
+        "증발은 물이 얼음으로 변하고, 끓음은 물이 수증기로 변한다",
+        "증발은 물 표면에서 천천히 일어나고, 끓음은 물 속과 표면 모두에서 기포와 함께 빠르게 일어난다",
+        "증발은 물의 양이 늘어나고, 끓음은 물의 양이 줄어든다",
+        "증발은 반드시 불을 때야만 일어나고, 끓음은 불 없이 일어난다"
+      ],
+      "answer": "2번 (증발은 물 표면에서 천천히 일어나고, 끓음은 물 속과 표면 모두에서 기포와 함께 빠르게 일어난다)",
+      "explanation": "증발과 끓음은 둘 다 액체 물이 기체 수증기로 변해 물의 양이 줄어들지만, 증발은 물 표면에서 천천히 일어나고 끓음은 열을 받아 물 속과 표면 모두에서 수증기 기포가 생기며 빠르게 일어납니다."
+    },
+    {
+      "question": "다음 중 우리 생활 속에서 물의 '증발' 현상을 이용한 예가 아닌 것은 무엇인가요?",
+      "context": "운동장, 빨래터, 바닷가 염전, 집 어항과 조리실 냄비 장면을 비교해 보세요!",
+      "options": [
+        "젖은 빨래를 햇볕과 바람이 잘 드는 곳에 널어 말린다",
+        "염전에서 바닷물을 햇볕과 바람에 말려 소금을 얻는다",
+        "비 온 뒤 운동장에 고인 물웅덩이가 해가 뜨자 사라진다",
+        "냄비에 물을 붓고 뜨겁게 가열해 보글보글 국을 끓인다"
+      ],
+      "answer": "4번 (냄비에 물을 붓고 뜨겁게 가열해 보글보글 국을 끓인다)",
+      "explanation": "빨래 말리기, 염전 소금 얻기, 물웅덩이 마르기는 모두 물 표면에서 천천히 수증기가 되는 '증발'이고, 냄비에 열을 가해 보글보글 가열하는 것은 '끓음'입니다."
+    },
+    {
+      "question": "하루와 서윤이가 축소 포드를 타고 끓는 냄비 물속으로 잠수했을 때, 바닥에서 보글보글 올라오던 기포의 정체는 무엇인가요?",
+      "context": "코미가 물속에서 설명해 준 기포의 진짜 정체를 기억해 보세요!",
+      "options": [
+        "물이 열을 받아 기체로 변해 생긴 수증기 방울이다",
+        "냄비 바깥에서 뚫고 들어온 먼지 덩어리이다",
+        "물속에 숨어 있던 작은 얼음 알갱이이다",
+        "냄비 유리가 녹아서 생긴 유리 방울이다"
+      ],
+      "answer": "1번 (물이 열을 받아 기체로 변해 생긴 수증기 방울이다)",
+      "explanation": "물이 끓을 때는 표면뿐 아니라 물 속에서도 액체 물이 기체 수증기로 빠르게 변하기 때문에, 물 속에서 수증기 방울(기포)이 만들어져 위로 보글보글 올라옵니다."
+    }
+  ]
+}

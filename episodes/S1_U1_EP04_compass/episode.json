@@ -1,0 +1,299 @@
+{
+  "episode_id": "S1_U1_EP04",
+  "slug": "S1_U1_EP04_compass",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "1단원. 자석의 이용",
+  "title": "길을 잃었어! 나침반과 생활 속 자석 발명",
+  "subtitle": "나침반 바늘은 왜 항상 북쪽을 가리킬까? 자석으로 만드는 신박한 발명품!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "물에 띄운 막대자석과 나침반 바늘은 자유롭게 돌다 멈추면 언제나 일정한 방향(북쪽과 남쪽)을 가리킨다",
+    "나침반 바늘도 작은 자석이므로, 가까이 자석을 대면 다른 극끼리 끌어당겨 바늘 방향이 돌아간다",
+    "자석의 성질(철을 당김, 척력·인력, 방향성)을 이용해 냉장고 문, 자석 필통, 나침반 등 편리한 발명품을 만든다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Floating Magnet Discovery Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "과학실 책상 위 물이 담긴 투명 수조! 하루가 스티로폼 조각 위에 올려 물에 띄운 막대자석을 손가락으로 빙글 돌렸는데, 돌다 멈추면 매번 똑같은 방향을 가리켜 깜짝 놀란다.",
+      "caption": "4학년 2반 과학실 | 물 위에서 춤추는 자석?",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 분명 빙글 돌렸는데 자석이 매번 똑같은 방향에서 딱 멈춰!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "빙글~!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Dynamic sunlit 2D anime science discovery shot at the wooden Korean elementary science lab desk. In the foreground sits a wide clear glass bowl filled with shimmering water; floating on a small round white foam disc in the water is a classic half-red half-blue bar magnet slowly settling into one steady direction with gentle glowing water ripples and soft golden directional shimmer! Haru (left) leans forward wide-eyed amazed pointing at the floating magnet, while Seoyun (right) watches smiling intently beside him.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D feature anime motion. On the sunlit Korean science lab desk, a half-red half-blue bar magnet resting on a small floating white foam disc inside a clear glass bowl of water gently spins and gradually slows down, coming to a steady stop pointing in one fixed direction as delicate shimmering water ripples expand; Haru leans closer with wide amazed eyes and Seoyun smiles thoughtfully.",
+      "narration_ko": "물에 띄운 막대자석을 아무리 빙글빙글 돌려도, 멈출 때마다 신기하게 똑같은 방향을 가리키네요!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Side-by-Side Compass Match Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "서윤이가 수조 옆 책상에 진짜 나침반을 딱 올려놓자, 나침반의 빨간 바늘과 물에 띄운 막대자석의 빨간 끝이 정확히 같은 방향(북쪽)을 나란히 가리킨다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "옆에 나침반을 놓아 볼게! 빨간 끝이 둘 다 똑같이 북쪽을 가리켜!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와!! 진짜네?! 막대자석이 나침반 바늘이랑 똑같이 움직여!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "짜잔!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Crisp sunlit medium shot in the Korean science lab. Beside the clear water bowl with the floating red-and-blue bar magnet, Seoyun (right) places a classic pocket compass flat on the wooden desk; a subtle glowing golden parallel alignment line shows that BOTH the floating magnet's RED end and the compass needle's RED tip point in the exact same direction! Haru (left) grins in amazement while Seoyun smiles proudly.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Giant Earth Magnet Hologram Showcase",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교과서 위에서 반짝 등장해 교실 공중에 거대한 지구 홀로그램과 황금빛·하늘빛 자기장 선, 그 위에서 북쪽을 가리키는 거대 나침반 바늘을 환상적으로 띄운다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "나침반 바늘도 작은 자석이야! 지구가 거대한 자석처럼 북쪽과 남쪽을 알려 주지!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝!!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy sunlit 2D anime science showcase inside the Korean science lab starring Haru (left), Seoyun (right), and floating mascot robot Komi (upper-right-center) above an open textbook. Hovering majestically in the center is a dazzling luminous glowing cyan-and-gold hologram of planet Earth wrapped in graceful glowing magnetic field arcs from pole to pole, with a crystal-clear translucent glowing compass needle hovering beside Earth pointing steadily north! Haru and Seoyun gaze upward in breathless wonder bathed in golden sunlight and glowing holographic stardust.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D theatrical anime hologram animation. Floating robot Komi projects a majestic luminous glowing hologram of planet Earth slowly rotating above the open textbook with shimmering cyan-and-gold magnetic field lines curving smoothly around the globe and a glowing compass needle locking steadily northward while Haru and Seoyun gaze in awe.",
+      "narration_ko": "사실 나침반 바늘도 자유롭게 도는 작은 자석이고, 우리 지구 자체가 거대한 자석처럼 작용해 늘 북쪽과 남쪽을 알려 준답니다!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Comedic Compass Panic Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루가 손에 든 막대자석을 나침반 바로 옆에 쓱 갖다 대자, 나침반 바늘이 갑자기 휙 돌아가 버린다! 하루는 나침반이 고장 났다며 화들짝 놀란다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 나침반 바늘이 갑자기 휙 돌아갔어! 고장 난 거 아니야?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "휙~!!", "position": "bottom-right", "angle": -12 },
+      "image_prompt": "Lively comedic sunlit medium shot in the Korean science lab. Haru (left) leans back in funny wide-eyed panic as he holds a classic red-and-blue bar magnet close to a pocket compass sitting on the wooden table; the compass needle spins sharply sideways toward Haru's handheld magnet with bright cyan magnetic pull arcs! Seoyun (right) watches calmly with a knowing smile.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Precision Polarity Observation Shot",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "서윤이가 막대자석의 파란 끝(S극)을 나침반에 가까이 대자 나침반 바늘의 빨간 끝(N극)이 쏙 끌려오는 걸 정확히 보여 주며, 다른 극끼리 당기는 원리를 설명한다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "고장이 아니야! 자석의 파란 끝을 대면 나침반의 빨간 바늘이 끌려오는 거야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "스르륵!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Crisp sunlit close-up observation shot over the wooden lab table. Seoyun (right) carefully holds the BLUE end of a red-and-blue bar magnet near a large clear pocket compass resting on the desk; the RED tip of the compass needle turns directly toward Seoyun's BLUE magnet end with warm golden attraction sparkles between BLUE and RED (opposite poles attracting)! Haru (left) nods brightly realizing the secret.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D anime close-up science animation. Seoyun slowly brings the blue end of a bar magnet closer to a pocket compass on the sunlit wooden table; the red tip of the compass needle smoothly swings and locks directly toward the blue end with soft warm golden attraction sparkles while Haru leans in nodding with sparkling eyes.",
+      "narration_ko": "나침반 바늘도 자석이기 때문에, 가까이 막대자석을 대면 서로 다른 극끼리 끌어당겨 바늘 방향이 돌아가게 된답니다!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Adventure Caution Hologram Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 숲속 탐험 지도 홀로그램을 띄우며 '나침반을 정확히 쓰려면 주변에서 자석이나 철로 된 물건을 멀리 치워야 해!'라고 중요한 안전 팁을 알려 준다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "길을 찾을 땐 나침반 주변의 자석이나 철 물건을 꼭 치워야 정확해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Vibrant sunlit 2D anime scene inside the Korean science lab. Komi hovers in upper-center projecting a crisp glowing green-and-cyan holographic forest trail map with a shining golden compass rose above the table, gently gesturing with a helpful warning pose while Haru (left) slides his metal pencil case and bar magnet safely far away from the compass and Seoyun (right) jots notes in her sky-blue science notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Everyday Magnet Showcase Hologram",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 우리 생활 속 자석 활용 물건 3가지(냉장고 문 고무자석, 자석 필통·칠판 자석, 자석 클립 통)를 반짝이는 홀로그램 카드로 보여 주며 발명 아이디어를 깨운다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "냉장고 문, 자석 필통, 클립 통까지! 자석은 우리 생활 곳곳에 숨어 있어!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "하루",
+          "text": "오!! 그럼 우리도 자석 성질로 초특급 발명품을 만들어 보자!",
+          "position": "bottom-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Bright sunlit 2D anime showcase shot in the Korean science lab. Komi floats cheerfully in upper-right projecting three glowing translucent cyan holographic panels across the center: (1) a refrigerator door sealing shut with a magnetic strip, (2) colorful classroom whiteboard magnets holding art drawings, and (3) a magnetic desk tray neatly catching metal paperclips! Haru (left) pumps his fist excitedly with inspired starry eyes while Seoyun (right) smiles enthusiastically.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Hands-On Invention Workshop Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루와 서윤이가 과학실 책상에 색종이, 실, 나무젓가락, 막대자석, 컵을 펼쳐 놓고 '틈새 준비물 구조 자석 낚싯대 & 미니 나침반 키트'를 진지하게 조립한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "나무젓가락 끝에 실과 자석을 묶으면 좁은 틈 전용 낚싯대 완성!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "여기에 물에 띄우는 간이 나침반까지 붙이면 완벽한 탐험 키트야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Warm sunlit creative workshop medium shot at the wooden science lab table. Haru (left) happily ties a classic red-and-blue bar magnet onto a string dangling from a wooden chopstick fishing rod, while Seoyun (right) carefully crafts a cute mini DIY compass using a small clear cup of water, foam disc, and tiny magnet; craft tape, colored paper, and scissors are neatly arranged on the sunlit table.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Invention Triumph Action Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "하루가 직접 만든 자석 낚싯대를 책상 틈 아래로 내리자 떨어진 철 클립과 철제 자가 촥촥 딸려 올라오고, 옆의 간이 나침반도 반짝 북쪽을 가리키며 대성공!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "성공이다!! 손 안 닿는 틈새 철 준비물이 촥촥 다 올라와!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "촥촥~!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Joyful dynamic sunlit 2D anime climax action shot in the Korean science lab. Haru (left) grins triumphantly holding up his handmade wooden-chopstick magnetic fishing rod as the dangling bar magnet pulls a sparkling cluster of silver steel paperclips and small metal stationery straight up from beside the desk with glowing cyan magnetic attraction swirls! On the table beside them, Seoyun (right) claps happily next to the glowing mini water compass, and floating Komi cheers joyfully with sparkly light rays.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D anime triumph animation. Haru lifts his handmade magnetic fishing rod upward as silver steel paperclips leap and snap cleanly onto the dangling bar magnet with sparkling cyan magnetic swirls; Seoyun claps beaming beside the shimmering mini compass and floating Komi twirls joyfully in warm golden classroom sunlight.",
+      "narration_ko": "자석의 성질을 응용해 만든 발명품으로 틈새 준비물도 쏙쏙 건지고, 간이 나침반으로 방향까지 완벽하게 찾았어요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Unit 1 Celebration Badge Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "1단원 '자석의 이용' 완벽 정복! 코미가 하루와 서윤이에게 황금빛 '자석 탐험 마스터 배지' 홀로그램을 선물하고 셋이 신나게 환호한다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "축하해! 1단원 '자석의 이용' 완전 정복! 자석 마스터 배지 증정!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "만세!!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Festive heartwarming sunlit celebration shot inside the Korean science lab. Floating Komi hovers in upper-center presenting two glowing golden magnet-emblem explorer star badges with festive golden sparkles and ribbons; Haru (left) and Seoyun (right) high-five each other with huge joyful smiles bathed in warm afternoon sunlight.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Luminous 3-Concept Summary Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 빛나는 홀로그램 보드에 ① 나침반·자석의 북쪽 정렬, ② 자석에 반응하는 나침반 바늘, ③ 생활 속 자석 발명품을 깔끔하게 띄워 정리하고 하루·서윤이 엄지척!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "핵심 정리! 나침반도 자석! 자석 성질로 생활을 편리하게 만들자!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Clean luminous sunlit science summary illustration inside the Korean science lab starring Komi floating cheerfully in the upper-center (with plenty of headroom), Haru (bottom-left) and Seoyun (bottom-right) giving cheerful thumbs-up. Floating across the center in a crisp glowing cyan holographic display are THREE clear visual icons side by side: (1) a pocket compass pointing steadily north beside a floating bar magnet, (2) a bar magnet deflecting a compass needle with glowing sparkles, and (3) a cute magnetic fishing rod and refrigerator magnet invention icon.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunset Unit-2 Teaser Ending",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛 창가, 탐험을 마친 하루가 차가운 얼음물 컵을 들었는데 얼음이 녹아 물이 되고 컵 바깥에 송글송글 물방울이 맺힌 걸 보고 호기심 폭발! 2단원 '물의 상태 변화'로 연결!",
+      "caption": "다음 단원 예고: 얼음·물·수증기! 물방울의 3단 변신",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어? 얼음이 녹아 물이 되더니 컵 바깥에도 물방울이 송글송글 생겼어!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후! 다음 2단원에선 물의 신비한 3단 변신 비밀을 탐험해 보자!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "image_prompt": "Warm golden-hour sunset cinematic 2D anime ending shot by the large Korean science lab windows glowing with orange-gold evening light. On the wooden desk in the foreground sits a sparkling clear glass filled with cool water and glistening melting ice cubes, with tiny fresh dew droplets beaded on the outside of the glass catching the sunset light! Haru (left) peers curiously at the frosty glass, Seoyun (right with sky-blue notebook) smiles warmly, and Komi (center-right hovering) winks playfully in sunset rim light.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "물에 띄운 막대자석과 나침반 바늘은 자유롭게 돌다 멈추면 언제나 일정한 방향(북쪽과 남쪽)을 가리킵니다.",
+    "나침반 바늘도 작은 자석이므로, 가까이 막대자석을 대면 서로 다른 극끼리 끌어당겨 바늘이 돌아갑니다.",
+    "자석의 성질(철을 당김, 밀고 당김, 방향성)을 활용하면 냉장고 문, 나침반, 자석 정리함 등 생활 속 편리한 발명품을 만들 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "물에 띄운 막대자석을 손가락으로 여러 번 빙글빙글 돌렸다가 놓으면, 자석이 멈췄을 때 어떤 모습이 될까요?",
+      "context": "하루가 투명 수조 속 스티로폼 접시 위에 막대자석을 올려 돌려 보았을 때, 매번 깜짝 놀랄 결과가 나왔어요!",
+      "options": [
+        "돌릴 때마다 매번 제멋대로 다른 방향을 가리킨다",
+        "언제나 일정한 방향(빨간 N극은 북쪽, 파란 S극은 남쪽)을 가리킨다",
+        "물속으로 가라앉아 전혀 움직이지 않는다",
+        "멈추지 않고 하루 종일 계속 빙글빙글 돈다"
+      ],
+      "answer": "2번 (언제나 일정한 방향(빨간 N극은 북쪽, 파란 S극은 남쪽)을 가리킨다)",
+      "explanation": "지구 자체가 거대한 자석처럼 작용하기 때문에, 자유롭게 회전할 수 있도록 물에 띄우거나 실에 매단 막대자석은 멈출 때마다 언제나 북쪽과 남쪽이라는 일정한 방향을 가리킵니다."
+    },
+    {
+      "question": "평평한 책상 위의 나침반 가까이 막대자석의 파란색 끝(S극)을 가까이 대면, 나침반 바늘은 어떻게 변할까요?",
+      "context": "서윤이가 나침반이 고장 난 게 아니라 자석의 성질 때문이라는 걸 직접 실험으로 보여 주었던 장면을 떠올려 보세요!",
+      "options": [
+        "나침반 바늘이 전혀 움직이지 않는다",
+        "나침반 바늘의 파란색 끝(S극)이 자석 쪽으로 끌려온다",
+        "나침반 바늘의 빨간색 끝(N극)이 자석의 파란색 끝 쪽으로 돌아와 가리킨다",
+        "나침반 바늘이 공중으로 붕 떠오른다"
+      ],
+      "answer": "3번 (나침반 바늘의 빨간색 끝(N극)이 자석의 파란색 끝 쪽으로 돌아와 가리킨다)",
+      "explanation": "나침반 바늘도 작은 자석입니다. 자석은 서로 다른 극끼리 끌어당기므로(인력), 막대자석의 파란 S극을 가까이 대면 나침반 바늘의 빨간 N극이 끌려 돌아옵니다."
+    },
+    {
+      "question": "숲이나 낯선 곳에서 나침반으로 정확한 북쪽을 찾고 싶을 때, 가장 알맞은 행동은 무엇인가요?",
+      "context": "코미가 탐험 지도 홀로그램을 띄우며 하루에게 꼭 기억하라고 알려 준 나침반 사용 안전 팁을 생각해 보세요!",
+      "options": [
+        "나침반 바로 옆에 큰 막대자석을 붙여 놓는다",
+        "철로 된 필통 위에 나침반을 올려놓고 확인한다",
+        "주변의 자석이나 철로 된 물건을 멀리 치우고 평평한 곳에서 확인한다",
+        "나침반을 세게 흔들면서 달려가며 확인한다"
+      ],
+      "answer": "3번 (주변의 자석이나 철로 된 물건을 멀리 치우고 평평한 곳에서 확인한다)",
+      "explanation": "나침반 가까이 자석이나 철로 된 물체가 있으면 나침반 바늘이 그쪽으로 끌려가 방향이 틀어집니다. 정확한 북쪽을 찾으려면 자석과 철 물체를 멀리 치우고 평평하게 놓아야 해요."
+    }
+  ]
+}

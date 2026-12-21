@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U2_EP07",
+  "title": "사라진 웅덩이의 비밀! 증발 vs 끓음",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP07_evaporate_boil\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit school playground under a breezy blue sky, delicate shimmering golden vapor sparkles drift softly upward from the tiny glistening drying puddle on the sandy ground while green tree leaves sway gently behind them; crouching Haru blinks wide-eyed amazed and standing Seoyun smiles warmly looking toward the sun. Crisp 2D anime style, no text.",
+      "narration_ko": "불을 때지도 않았는데 아침에 가득하던 운동장 물웅덩이가 감쪽같이 사라졌어요! 물은 어디로 날아간 걸까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP07_evaporate_boil\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy motion with locked camera. On the sunlit grassy cliff overlook, the giant glowing split-world portal shimmers magically: on its left calm turquoise lake, gentle cyan sparkles drift softly upward from the still surface; on its right warm glowing spring, lively bubbles surge smoothly from deep underwater and burst upward with bright sparkles while Haru, Seoyun, and hovering Komi watch in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "물 표면에서 조용히 천천히 수증기가 되면 증발, 물 속과 표면 모두에서 기포와 함께 빠르게 수증기가 되면 끓음이라고 해요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP07_evaporate_boil\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime scenic motion with locked camera. Across the sweeping sunlit Korean coastal salt pans, the shallow mirror-like water pools shimmer gently as delicate glowing translucent vapor sparkles drift softly upward into the sunny sea breeze while white clouds glide slowly in the distance; Haru, Seoyun, and hovering Komi enjoy the sparkling salt-pan view happily. Crisp 2D anime style, no text.",
+      "narration_ko": "바닷가 염전에서는 햇볕이 잘 들고 바람이 부는 넓은 곳에 바닷물을 펼쳐, 물만 증발시키고 귀한 소금을 얻는답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_07",
+      "panel_no": 7,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP07_evaporate_boil\\raw_panels\\panel_07.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime underwater fantasy motion with locked camera. Inside the luminous glowing boiling water world, sparkling transparent water-vapor bubbles rise smoothly and continuously upward past Haru, Seoyun, and Komi floating gently inside their glowing protective bubble-pod while warm amber light glows from the pot floor below and sunlit water shimmers above! Crisp 2D anime style, no text.",
+      "narration_ko": "물이 끓을 때는 표면뿐 아니라 물속 바닥에서도 액체 물이 기체 수증기로 빠르게 변해 커다란 기포가 솟구쳐 올라요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "episode_id": "S1_U1_EP01",
+  "slug": "S1_U1_EP01_magnet",
+  "cover_panel": 4,
+  "summary_panel": 5,
+  "unit_title": "1단원. 자석의 이용",
+  "title": "철만 쏙쏙! 보이지 않는 자석의 손",
+  "subtitle": "금속은 다 자석에 붙을까? 떨어져 있어도 당기는 힘의 비밀",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "자석에는 철로 된 물체만 붙는다 (알루미늄·구리·플라스틱·나무는 붙지 않는다)",
+    "자석과 철로 된 물체 사이에는 떨어져 있어도 끌어당기는 힘(자기력)이 작용한다",
+    "종이나 유리 같은 얇은 물체가 사이에 있어도 자석의 힘은 통과한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Dynamic High-Angle Action Shot",
+      "characters": ["하루"],
+      "scene_summary_ko": "쉬는 시간, 하루가 책상 위 필통과 실험 바구니를 팔꿈치로 툭 쳐서 클립, 나사, 100원 동전, 알루미늄 호일 공, 열쇠고리가 사물함 밑 좁은 틈으로 와르르 쏟아진다.",
+      "caption": "4학년 2반 쉬는 시간 | 대참사 3초 전",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악! 내 필통이랑 준비물이 사물함 밑으로 다 굴러갔어!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "와르르!", "position": "mid-left", "angle": -15 },
+      "image_prompt": "Dynamic high-angle cinematic 2D anime comic shot inside a sunlit Korean elementary school classroom. Haru accidentally knocks over a pencil case and plastic science tray on his wooden desk; steel paperclips, metal screws, a shiny silver coin, a crumpled aluminum foil ball, a yellow pencil, and a steel locker keychain tumble mid-air toward the narrow dark gap under classroom wooden lockers. Haru lunges forward in comical panic with wide eyes and flying hair, golden afternoon sunbeams streaming through classroom windows.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Low-Angle Heroic Smug Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "손이 안 닿아 난감해하는 서윤 앞에서 하루가 막대자석을 꺼내 들며 '반짝이는 금속은 다 붙잖아!' 하고 자신만만하게 외친다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "틈이 너무 좁아서 손이 안 닿아. 긴 자를 가져올까?",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "흥, 이 막대자석 하나면 끝! 금속은 다 붙잖아?",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "짜잔~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Low-angle heroic comedic close-up inside a sunlit Korean elementary classroom. Haru strikes an overly confident smug pose holding a classic red-and-blue bar magnet up toward the sunny window light like a superhero gadget, while Seoyun stands slightly behind on the left holding her sky-blue notebook with a skeptical amused eyebrow raise. Warm golden rim light on their hair, clean open sunlit classroom ceiling above for breathing room.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Over-the-Desk Dramatic Close-Up",
+      "characters": ["하루"],
+      "scene_summary_ko": "하루가 막대자석을 가까이 대자 철 클립과 나사만 푸른 자기장 빛을 따라 공중으로 촥 날아 붙고, 100원 동전과 알루미늄 호일 공, 연필은 꿈쩍도 안 한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 클립은 촥 붙었는데... 동전이랑 호일은 왜 안 붙어?!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "촥~!!", "position": "mid-left", "angle": -12 },
+      "image_prompt": "Dramatic close-up over a sunlit wooden classroom desk. Haru leans forward holding a red-and-blue bar magnet a few centimeters above scattered items; steel paperclips and iron screws leap dramatically into the air toward the magnet along luminous translucent cyan-blue magnetic energy ribbons, while a shiny coin, a crumpled silver aluminum foil ball, a yellow wooden pencil, and a green plastic ruler stay completely still on the desk. Haru's eyes are wide with stunned confusion.",
+      "video_scene": true,
+      "video_duration": 6,
+      "motion_prompt": "Smooth 2D feature anime animation. Haru lowers the red-and-blue bar magnet slowly over the sunlit desk; glowing translucent cyan magnetic ribbons shimmer and pull steel paperclips and screws upward through the air to snap onto the magnet while the shiny coin, aluminum foil ball, and pencil remain untouched on the wood desk. Golden dust motes drift gently in the warm afternoon sunbeam.",
+      "narration_ko": "분명 다 반짝이는 금속인데, 왜 클립이랑 나사만 공중으로 날아붙고 동전이랑 알루미늄 호일은 꿈쩍도 안 할까요?"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Magical Burst Medium-Wide Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "책상 위 펼쳐진 4학년 과학 교과서에서 황금빛과 하늘빛 입자가 터져 나오며 마스코트 로봇 '코미'가 뿅! 하고 등장한다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "삐빅! 오개념 경보 발령! 자석은 '아무 금속'이나 좋아하지 않아!",
+          "position": "top-center",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "번쩍!!", "position": "mid-right", "angle": -10 },
+      "image_prompt": "Magical sunlit medium-wide cinematic anime shot in the Korean classroom. An open science textbook on the wooden desk radiates a warm burst of golden and luminous cyan holographic sparkles as Komi, the tiny floating white-and-sky-blue capsule robot mascot with glowing cyan digital eyes and tiny lightbulb antenna, pops cheerfully out of the book mid-air. Haru and Seoyun lean back in bright amazed surprise bathed in soft cyan and golden rim light.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth 2D Ghibli-Shinkai anime motion. Glowing cyan and golden light particles swirl upward from the open textbook as Komi pops out gracefully, hovers with a playful spin, and waves its tiny floating robot arms while Haru and Seoyun react with sparkling eyes.",
+      "narration_ko": "바로 그때, 펼쳐진 과학 교과서에서 작은 과학 요정 로봇 코미가 튀어나왔어요!"
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Hologram Science Scan Shot",
+      "characters": ["코미"],
+      "scene_summary_ko": "코미가 책상 위 물건들에 하늘빛 홀로그램 스캐너 광선을 쏘아, 철(클립·나사)은 빛나고 알루미늄·구리·플라스틱·나무는 어둡게 구분해 보여준다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "스캔 완료! 자석이 반응하는 건 바로 '철'로 된 물체뿐이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Cinematic close-up science visualization shot. Komi floats playfully on the right projecting a translucent luminous sky-blue hologram scanner fan over objects lined up on the wooden desk: a steel paperclip, iron nail, and steel binder clip glow brightly with a soft blue aura, while an aluminum foil ball, a copper coin, a plastic ruler, and a wooden pencil remain unlit without glow. Clean painterly sunlit classroom backdrop, NO text or symbols.",
+      "video_scene": true,
+      "video_duration": 6,
+      "motion_prompt": "Smooth 2D anime science visualization. Komi projects a sweeping translucent cyan hologram beam across the items on the desk; as the beam passes, the steel clip and iron nail light up with a gentle blue outline while the coin, foil ball, plastic ruler, and wooden pencil stay unlit.",
+      "narration_ko": "코미의 스캐너가 알려준 비밀! 자석은 모든 금속이 아니라, 오직 철로 만들어진 물체만 끌어당긴답니다."
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Two-Shot Observation Reaction",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "서윤이가 관찰 수첩에 분류표를 그리며 100원 동전(구리·니켈)과 알루미늄 호일은 철이 아니라서 안 붙은 거라고 짚어주고, 하루가 머리를 긁적인다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "알루미늄 호일이나 동전은 반짝여도 철이 아니어서 안 붙은 거구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "아하... 난 반짝이면 다 철인 줄 알았지!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Warm sunlit two-shot medium view in the Korean classroom. On the left, Seoyun points thoughtfully at her open sky-blue field notebook while holding an aluminum foil ball in her other hand; on the right, Haru sheepishly scratches the back of his messy chestnut hair with a wry grin while staring at the shiny coin on the desk. Warm afternoon light filtering through windows, gentle depth of field.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Extreme Close-Up Scientific Focus",
+      "characters": ["하루", "코미"],
+      "scene_summary_ko": "하루가 아까 클립이 자석에 닿기도 전에 공중으로 점프해 붙은 걸 떠올리며, 자석을 클립 위로 살짝 띄워 관찰한다. 보이지 않는 푸른 자기장 선이 공기를 가로지른다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "잠깐! 아까 보니까 자석이 안 닿았는데도 클립이 쑥 끌려왔어!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Extreme macro-style cinematic 2D anime close-up of Haru's hand slowly lowering a red-and-blue bar magnet about three centimeters above a single steel paperclip on a wooden desk. Translucent glowing cyan magnetic force lines curve invisibly through the empty air gap between the magnet and the paperclip as the paperclip tilts upward defying gravity. Haru's amazed eyes peer closely from behind in soft background bokeh, Komi peeking eagerly beside him.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Cross-Section Experiment Shot",
+      "characters": ["서윤", "코미"],
+      "scene_summary_ko": "서윤이가 두꺼운 도화지(또는 투명 플라스틱 판) 위에 클립을 올리고 아래에서 자석을 움직이자, 클립이 종이 위를 슥슥 따라 움직인다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "자석의 힘은 떨어져 있어도, 종이나 유리가 가로막아도 통과하거든!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "스르륵~", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "Clever cinematic side-angle experiment shot in a sunlit classroom. Seoyun holds a sheet of thick cream drawing paper flat in mid-air with a steel paperclip standing on top of the paper, while her other hand slides a red-and-blue bar magnet underneath the paper; luminous translucent cyan magnetic ribbons pass right through the paper sheet making the paperclip glide smoothly across the top like magic. Komi hovers proudly nearby with twinkling digital eyes.",
+      "video_scene": true,
+      "video_duration": 6,
+      "motion_prompt": "Smooth 2D anime experiment close-up. Seoyun glides the red-and-blue magnet smoothly beneath the horizontal sheet of drawing paper; glowing translucent cyan force waves pass right through the paper, causing the steel paperclip on top to slide smoothly across the paper following the magnet underneath.",
+      "narration_ko": "게다가 자석의 힘은 떨어져 있어도 작용하고, 종이나 유리 같은 얇은 물체도 거뜬히 통과해요!"
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Eureka Sparkle Close-Up",
+      "characters": ["하루"],
+      "scene_summary_ko": "하루의 눈이 번쩍 뜨인다! 사물함 밑 어두운 틈에 떨어진 '철 열쇠고리'를 종이 막대 끝에 자석을 붙여 구출할 아이디어가 떠올랐다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "빙고!! 자석의 보이지 않는 손으로 사물함 열쇠를 구출하자!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝!", "position": "top-right", "angle": 10 },
+      "image_prompt": "Energetic sunlit anime close-up of Haru having a eureka moment, snapping his fingers with a huge confident grin and sparkling warm golden light rays behind his tousled chestnut hair, holding a wooden ruler and a red-and-blue bar magnet together in his hands ready for a clever rescue mission.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Floor-Level Dramatic Rescue Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "바닥에 엎드린 하루가 자에 자석을 묶어 사물함 밑 어두운 틈으로 밀어 넣자, 틈새 깊숙이 있던 철 열쇠고리가 푸른 자기장에 끌려 찰칵! 붙어 나온다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "걸렸다!! 보이지 않는 손, 땡겨라~!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "찰칵!!", "position": "mid-left", "angle": -10 },
+      "image_prompt": "Dramatic floor-level cinematic anime shot looking along the warm wooden classroom floor into the shadowy gap beneath classroom lockers. Haru lies playfully on his stomach sliding a long ruler with a red-and-blue bar magnet taped to its tip into the dark gap; a shiny steel locker keychain leaps with glowing cyan magnetic sparks and snaps onto the magnet tip. Seoyun and floating Komi cheer happily behind him in sunlit classroom perspective.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth 2D feature anime floor-level shot. Haru pushes the magnet-tipped ruler into the shadowy locker gap; glowing cyan magnetic sparks flare as the steel keychain slides forward and snaps cleanly onto the magnet, while Seoyun and Komi cheer in the warm sunlit background.",
+      "narration_ko": "보이지 않는 자석의 힘으로 손이 닿지 않던 틈새 속 철 열쇠고리 구출 성공!"
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Comedic Banter Medium Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "열쇠를 들고 환호하는 하루 옆에서, 서윤이가 긴 자로 구석에 남아있던 100원 동전을 슥 밀어 꺼내며 '동전은 자석에 안 붙으니까 내 자가 해결했지롱' 하고 웃는다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "열쇠는 자석이 구했지만, 100원 동전은 철이 아니라서 내 긴 자가 구했다?",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "으으... 완패다! 이제 절대 안 헷갈려!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Cheerful comedic sunlit medium shot in the Korean classroom. Seoyun smiles teasingly holding up the recovered shiny coin in one hand and a long green ruler in the other, while Haru laughs sheepishly clutching his rescued steel keychain and bar magnet. Warm golden afternoon window light fills the classroom.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Warm Sunset Ending Group Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛 교실 창가에서 세 친구가 막대자석의 양 끝(빨간색·파란색)을 바라보며 다음 화 떡밥('근데 왜 끝부분에만 클립이 몰려 붙지?')을 던진다.",
+      "caption": "다음 화 예고: 가장 센 힘은 끝부분! 자석의 극 비밀",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어? 가만 보니 클립이 자석 가운데 말고 양 끝에만 잔뜩 붙었네?",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "오~ 예리한데? 다음 화엔 자석의 '극' 비밀을 파헤쳐 보자!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "image_prompt": "Warm golden-hour sunset cinematic anime ending group shot by a large Korean classroom window overlooking a soft glowing evening sky. Haru holds the red-and-blue bar magnet up to the sunset light noticing steel paperclips clustered densely on both ends rather than the middle, while Seoyun leans in curiously with her notebook and Komi floats excitedly between them with glowing happy digital eyes and golden rim light.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "자석에는 클립, 못, 나사, 철제 열쇠고리처럼 '철로 된 물체'만 붙습니다.",
+    "알루미늄 호일, 구리, 100원 동전, 플라스틱, 나무, 유리처럼 철이 아닌 물체는 자석에 붙지 않습니다.",
+    "자석과 철로 된 물체는 서로 떨어져 있거나 사이에 종이·유리가 있어도 끌어당기는 힘(자기력)이 작용합니다."
+  ],
+  "quiz": [
+    {
+      "question": "다음 중 막대자석을 가까이 가져갔을 때 자석에 붙는 물체는 어느 것인가요?",
+      "context": "하루가 교실 책상 위에서 막대자석을 들이밀었을 때, 반짝이는 물건들 중에서도 딱 한 가지 재료로 만든 물체만 공중으로 촥 끌려왔어요.",
+      "options": [
+        "반짝이는 알루미늄 호일 공",
+        "철로 만들어진 클립과 나사",
+        "투명한 플라스틱 자",
+        "노란색 나무 연필"
+      ],
+      "answer": "2번 (철로 만들어진 클립과 나사)",
+      "explanation": "자석은 반짝이는 모든 금속을 끌어당기는 것이 아니라 오직 '철'로 된 물체에만 반응합니다. 알루미늄 호일은 금속이지만 철이 아니어서 붙지 않고, 플라스틱과 나무도 철이 아니므로 붙지 않아요."
+    },
+    {
+      "question": "두꺼운 도화지 위에 철 클립을 올려놓고, 도화지 아래에서 막대자석을 움직이면 어떤 일이 벌어질까요?",
+      "context": "서윤이가 도화지 위에 클립을 올려두고 아래쪽에서 막대자석을 천천히 움직이자, 코미가 자석의 힘이 가진 특별한 성질을 알려주었죠!",
+      "options": [
+        "종이가 막고 있어서 클립이 전혀 움직이지 않는다.",
+        "클립이 종이 위에서 자석을 따라 움직인다.",
+        "클립이 종이 밖으로 튕겨 나간다.",
+        "자석의 힘이 완전히 사라진다."
+      ],
+      "answer": "2번 (클립이 종이 위에서 자석을 따라 움직인다)",
+      "explanation": "자석과 철로 된 물체 사이에는 서로 떨어져 있어도 끌어당기는 힘(자기력)이 작용합니다. 종이·유리·플라스틱처럼 얇은 물체가 사이에 가로막고 있어도 자석의 힘은 거뜬히 통과해 클립을 움직여요."
+    },
+    {
+      "question": "하루가 사물함 밑 좁은 틈에 빠진 물건 중 자석으로 꺼낼 수 '없는' 것은 무엇일까요?",
+      "context": "사물함 밑 어두운 틈새에서 하루는 자석으로 열쇠고리를 멋지게 구출했지만, 마지막 남은 한 가지 물건은 서윤이가 긴 자로 밀어 꺼내야 했어요.",
+      "options": [
+        "철로 만든 사물함 열쇠고리",
+        "쇠로 만든 나사못",
+        "철제 집게 클립",
+        "구리와 니켈로 만든 100원 동전"
+      ],
+      "answer": "4번 (구리와 니켈로 만든 100원 동전)",
+      "explanation": "우리나라 100원 동전은 구리와 니켈을 섞어 만든 금속이라 '철'이 들어 있지 않습니다. 그래서 자석을 아무리 가까이 대도 붙지 않아요. (열쇠고리·나사못·집게 클립은 철이라 자석에 촥 붙습니다!)"
+    }
+  ]
+}

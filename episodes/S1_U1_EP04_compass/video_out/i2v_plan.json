@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U1_EP04",
+  "title": "길을 잃었어! 나침반과 생활 속 자석 발명",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP04_compass\\raw_panels\\panel_01.png",
+      "motion_prompt": "Smooth high-budget 2D feature anime motion. On the sunlit Korean science lab desk, a half-red half-blue bar magnet resting on a small floating white foam disc inside a clear glass bowl of water gently spins and gradually slows down, coming to a steady stop pointing in one fixed direction as delicate shimmering water ripples expand; Haru leans closer with wide amazed eyes and Seoyun smiles thoughtfully.",
+      "narration_ko": "물에 띄운 막대자석을 아무리 빙글빙글 돌려도, 멈출 때마다 신기하게 똑같은 방향을 가리키네요!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP04_compass\\raw_panels\\panel_03.png",
+      "motion_prompt": "Smooth high-budget 2D theatrical anime hologram animation. Floating robot Komi projects a majestic luminous glowing hologram of planet Earth slowly rotating above the open textbook with shimmering cyan-and-gold magnetic field lines curving smoothly around the globe and a glowing compass needle locking steadily northward while Haru and Seoyun gaze in awe.",
+      "narration_ko": "사실 나침반 바늘도 자유롭게 도는 작은 자석이고, 우리 지구 자체가 거대한 자석처럼 작용해 늘 북쪽과 남쪽을 알려 준답니다!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP04_compass\\raw_panels\\panel_05.png",
+      "motion_prompt": "Smooth high-budget 2D anime close-up science animation. Seoyun slowly brings the blue end of a bar magnet closer to a pocket compass on the sunlit wooden table; the red tip of the compass needle smoothly swings and locks directly toward the blue end with soft warm golden attraction sparkles while Haru leans in nodding with sparkling eyes.",
+      "narration_ko": "나침반 바늘도 자석이기 때문에, 가까이 막대자석을 대면 서로 다른 극끼리 끌어당겨 바늘 방향이 돌아가게 된답니다!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U1_EP04_compass\\raw_panels\\panel_09.png",
+      "motion_prompt": "Smooth high-budget 2D anime triumph animation. Haru lifts his handmade magnetic fishing rod upward as silver steel paperclips leap and snap cleanly onto the dangling bar magnet with sparkling cyan magnetic swirls; Seoyun claps beaming beside the shimmering mini compass and floating Komi twirls joyfully in warm golden classroom sunlight.",
+      "narration_ko": "자석의 성질을 응용해 만든 발명품으로 틈새 준비물도 쏙쏙 건지고, 간이 나침반으로 방향까지 완벽하게 찾았어요!",
+      "duration": 5,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

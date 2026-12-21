@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U2_EP06",
+  "title": "냉동실 페트병 폭발 사건! 얼 때와 녹을 때",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP06_freeze_melt\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime motion with locked camera. On the sunlit wooden science lab desk, delicate frosty mist swirls gently around the capped, visibly bulged frozen plastic water bottle sparkling with cold ice crystals; Haru blinks wide-eyed in comedic amazement while Seoyun smiles thoughtfully observing it. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "물을 가득 채워 얼린 페트병이 빵빵하게 부풀어 올랐어요! 정말 물이 얼면 부피도 커지고 무게도 무거워질까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP06_freeze_melt\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime hologram animation with locked camera. Floating robot Komi hovers beaming above the open textbook projecting two glowing cyan-and-gold holograms: on the left, icy crystals shimmer smoothly rising slightly above the red marker band in a glowing test tube; on the right, the golden balance scale with a water bottle and frozen bottle remains rock-steady and perfectly horizontal gleaming with golden sparkles while Haru and Seoyun watch amazed. Crisp 2D anime style, no text.",
+      "narration_ko": "물이 얼어 얼음이 되면 부피는 늘어나지만, 물의 양 자체는 그대로이기 때문에 무게는 전혀 변하지 않아요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP06_freeze_melt\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime motion with locked camera. On the sunlit wooden desk, the brass two-pan balance scale holding the liquid water bottle on the left pan and the frosty frozen ice bottle on the right pan settles gently and locks completely horizontal and perfectly balanced with soft golden sparkles at the center pivot; Haru blinks wide-eyed amazed and Seoyun smiles warmly. Crisp 2D anime style, no text.",
+      "narration_ko": "부피는 커졌지만 양팔저울은 완벽한 수평! 얼음이 되어도 안에 들어 있는 물의 양은 그대로라 무게는 변하지 않는답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_08",
+      "panel_no": 8,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP06_freeze_melt\\raw_panels\\panel_08.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime hologram animation with locked camera. Above the open textbook, Komi's two frosty cyan-blue holographic winter scenes shimmer softly with falling tiny snowflakes and glinting ice crystals inside the winter water pipe and cracked mountain rock while Haru and Seoyun gaze wide-eyed in wonder. Crisp 2D anime style, no text.",
+      "narration_ko": "물이 얼 때 부피가 늘어나는 힘은 정말 강해서, 겨울철 수도관을 터뜨리거나 단단한 바위까지 갈라놓을 수 있답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "episode_id": "S1_U2_EP05",
+  "slug": "S1_U2_EP05_water_states",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 물의 상태 변화",
+  "title": "얼음·물·수증기! 물방울의 3단 변신",
+  "subtitle": "딱딱한 얼음, 출렁이는 물, 투명한 수증기 — 모두 같은 '물'이라고?!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "물은 온도에 따라 고체(얼음), 액체(물), 기체(수증기)의 세 가지 상태로 변한다",
+    "고체는 모양과 부피가 일정하고, 액체는 그릇에 따라 모양이 변하며 흐르고, 기체는 모양이 없이 퍼져 나간다",
+    "기체 상태의 수증기는 눈에 보이지 않으며, 주전자에서 보이는 하얀 김은 수증기가 식어 생긴 작은 물방울(액체)이다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Hot Kettle & Ice Discovery Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "과학실 실험대 위! 반짝이는 투명 얼음 조각, 출렁이는 물 컵, 그리고 보글보글 끓는 유리 주전자 주둥이에서 피어오르는 하얀 김을 보며 하루가 신기해한다.",
+      "caption": "2단원 첫 탐험! | 물은 변신의 천재?!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 주전자에서 하얀 수증기가 뭉게뭉게 나오고 있어!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "보글보글!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Warm sunlit 2D anime science lab opening shot across the wooden experiment desk. On the desk sit three clean stations: sparkling crystal-clear ice cubes in a small dish, a clear beaker of rippling liquid water, and a safe glass science kettle gently steaming with a small clear invisible gap right at the spout followed by a puffy white mist cloud! Haru (left) points excitedly at the white steam cloud with wide bright eyes while Seoyun (right) looks thoughtfully at the spout.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D anime science scene. On the sunlit lab table, sparkling ice cubes glisten, water ripples gently in a clear beaker, and delicate white steam curls gracefully upward from a glass kettle spout leaving a clear transparent gap right at the nozzle tip; Haru points excitedly while Seoyun observes closely.",
+      "narration_ko": "얼음, 물, 그리고 주전자에서 피어오르는 하얀 김! 잠깐, 저 하얀 김이 정말 기체 수증기일까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Misconception Alert Shot",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "서윤이가 주전자 주둥이 바로 앞의 투명한 빈 공간을 가리키며 '잠깐! 저 하얀 건 수증기가 아니라 아주 작은 물방울(김)이래!'라고 짚어 준다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "잠깐! 진짜 기체 수증기는 투명해서 우리 눈에 아예 안 보인대!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "에엑?! 그럼 저 하얀 구름 같은 건 수증기가 아니란 말이야?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "깜짝!!", "position": "bottom-left", "angle": -10 },
+      "image_prompt": "Expressive sunlit medium shot in the Korean science lab. Seoyun (right) points carefully toward the clear transparent space right next to the kettle spout while Haru (left) blinks in comical jaw-dropped surprise staring at the puff of white mist floating slightly farther out from the spout.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "3-State Water Hologram Showcase",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교과서 위에서 반짝 등장! 얼음 결정(고체) → 출렁이는 물방울(액체) → 빛나는 투명 수증기 입자(기체)로 이어지는 화려한 '물의 3단 변신 홀로그램'을 띄운다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "빙고! 물은 온도에 따라 고체 얼음, 액체 물, 기체 수증기로 3단 변신해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝!!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy sunlit 2D anime science showcase in the Korean science lab starring Haru (left), Seoyun (right), and floating mascot robot Komi (upper-right-center) above an open textbook. Hovering majestically across the center is a crystal-clear glowing three-stage water transformation hologram: on the left a geometric shimmering cyan ice cube crystal (solid), in the middle a glistening rippling blue water sphere (liquid), and on the right airy floating glowing translucent mist-like tiny water-vapor sparkles rising freely (gas), connected by graceful luminous transformation arcs! Haru and Seoyun gaze in sparkling wonder.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D feature anime hologram animation. Floating robot Komi projects a dazzling three-stage water hologram above the open textbook: shimmering crystal ice smoothly flows into a rippling glossy water drop and rises into airy glowing translucent vapor sparkles floating upward while Haru and Seoyun watch with starry eyes.",
+      "narration_ko": "물은 온도에 따라 단단한 고체 얼음, 흐르는 액체 물, 그리고 눈에 보이지 않는 기체 수증기로 자유롭게 변신한답니다!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Solid Ice Observation Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "먼저 고체 탐구! 하루가 네모난 얼음 조각을 둥근 접시와 길쭉한 컵에 옮겨 담아 보지만, 얼음은 그릇이 바뀌어도 원래 네모난 모양 그대로 단단히 유지된다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "고체 얼음은 둥근 그릇에 넣어도 네모 모양 그대로네! 흐르지도 않아!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Crisp sunlit tabletop experiment shot in the Korean science lab. Haru (left) uses wooden tongs to place a crisp cube-shaped crystal ice block into a round glass dish and sees its sharp square cube shape stays completely firm and unchanged, while Seoyun (right) smiles nodding beside a tall glass beaker.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Liquid Water Pouring Shot",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "다음은 액체 탐구! 서윤이가 맑은 물을 삼각 플라스크와 넓은 접시에 부어 보여 주자, 물이 주르륵 흐르며 담는 그릇 모양에 따라 자유롭게 모양이 바뀐다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "액체 물은 주르륵 흐르고, 담는 그릇에 따라 모양이 쏙쏙 바뀌어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "주르륵~", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Luminous sunlit 2D anime close-up science experiment shot. Seoyun (right) neatly pours sparkling clear blue-tinted water from a round beaker into a triangular glass flask on the wooden desk; shimmering sunlit water arcs cleanly and takes the exact triangular shape of the flask while Haru (left) leans in watching intently.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D anime liquid animation. Sparkling sunlit water pours smoothly in a clear glistening stream from Seoyun's glass beaker into a triangular Erlenmeyer flask, rising gently and filling the triangular walls with lively ripples while Haru watches fascinated.",
+      "narration_ko": "액체 상태의 물은 고체 얼음과 달리 스스로 흐르며, 어떤 그릇에 담느냐에 따라 모양이 자유롭게 변해요."
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Micro-Scan Steam vs Vapor Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 주전자 주둥이에 과학 스캔 렌즈를 비춘다! 주둥이 바로 앞 투명한 공간엔 눈에 안 보이는 기체 수증기 입자가 날아가고, 조금 멀리 식은 곳에 작은 액체 물방울(하얀 김)이 뭉쳐 보이는 원리가 한눈에!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "스캔 완료! 주둥이 앞 투명한 곳이 진짜 수증기, 하얀 김은 식은 작은 물방울이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "스캔!!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Clever sunlit 2D anime science scan shot in the Korean lab. Komi hovers upper-right shining a translucent glowing cyan magnifying scan beam onto the glass kettle spout: right next to the spout tip in the clear invisible gap, faint glowing sparkling blue gas dots symbolize invisible water vapor, while slightly farther out the white puffy cloud zooms into tiny glistening liquid droplets! Haru (left) gasps 'Aha!' and Seoyun (right) smiles brightly.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Nature Panorama Hologram Wide Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교실 한가운데 웅장한 자연 파노라마 홀로그램을 펼친다! 만년설·빙하(고체), 푸른 강과 바다(액체), 그리고 하늘의 공기 속 수증기(기체)가 한 화면에 펼쳐진다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "자연 속에서도 물은 빙하와 눈(고체), 강과 바다(액체), 공기 중 수증기(기체)로 존재해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "와아~!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Breathtaking cinematic wide 2D anime hologram showcase inside the sunlit Korean science lab. Floating robot Komi projects a sweeping glowing panoramic holographic landscape across the center of the classroom: snowy glacier peaks (solid ice), a sparkling turquoise river flowing into the ocean (liquid water), and sunlit glowing rising vapor sparkles drifting into a bright sky with fluffy clouds! Haru (lower-left) and Seoyun (lower-right) gaze up in breathless awe.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D feature anime hologram panorama. Inside the sunlit classroom, a luminous holographic landscape glows in mid-air with sparkling snow peaks, gently flowing turquoise river currents, and shimmering translucent vapor sparkles drifting upward into sunny clouds while Haru, Seoyun, and Komi watch in wonder.",
+      "narration_ko": "자연 속 눈과 빙하, 흐르는 강과 바다, 그리고 우리 주변 공기 속 보이지 않는 수증기까지 모두 물의 세 가지 모습이랍니다!"
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Playful Cloud Quiz Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루가 창밖 뭉게구름을 가리키며 '그럼 하늘에 떠 있는 하얀 구름은 기체일까?' 묻자, 서윤이가 '함정 조심! 눈에 하얗게 보이니까 작은 물방울(액체)과 얼음 알갱이(고체)야!'라고 콕 짚어 준다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "그럼 하늘에 둥실 떠 있는 하얀 구름은 기체 수증기지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "땡! 눈에 하얗게 보이잖아! 구름은 작은 물방울이나 얼음 알갱이야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Cheerful sunlit classroom window shot. Haru (left) points eagerly out the tall classroom window toward big fluffy white clouds in the bright blue sky, while Seoyun (right) playfully makes a cute X-sign with her fingers smiling knowingly as she corrects his misconception.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Classroom State Sorting Game Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "세 친구가 책상 위에 고체·액체·기체 분류 카드를 착착 정리한다! 고드름·눈(고체), 빗물·강물·이슬(액체), 공기 속 수증기(기체)까지 완벽 분류!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "이제 안 헷갈려! 눈·얼음은 고체, 빗물·이슬은 액체, 투명한 수증기는 기체!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "척척!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Energetic sunlit tabletop sorting game shot in the Korean science lab. Haru (left) enthusiastically places illustrated picture cards (snowflake, raindrop, shimmering wind-vapor icon — no text) into three neat color-coded columns on the wooden desk while Seoyun (right) and floating Komi cheer approvingly.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Breath Fog Fun Moment",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "하루가 차가운 유리 거울에 '하~' 하고 입김을 불자 투명했던 숨 속 수증기가 차가운 거울에 닿아 뿌연 작은 물방울로 변하는 걸 보며 깔깔 웃는다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "내 숨 속 투명한 수증기가 차가운 거울에 닿으니까 뿌옇게 변했어!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "하아~!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Charming sunlit close-up in the Korean science lab. Haru (left) happily puffs gentle warm breath onto a small shiny handheld glass mirror, creating a cute circular fogged patch of tiny misty droplets on the glass, while Seoyun (right) laughs softly and Komi sparkles with delight.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Luminous 3-Concept Summary Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 빛나는 홀로그램 보드에 ① 고체 얼음(모양 일정), ② 액체 물(흐름·모양 변화), ③ 기체 수증기(투명·퍼짐) 3종 아이콘을 띄워 깔끔하게 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "완벽 정리! 물은 얼음(고체), 물(액체), 투명한 수증기(기체)로 변신해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Clean luminous sunlit science summary illustration inside the Korean science lab starring Komi floating cheerfully in upper-center (with plenty of headroom), Haru (bottom-left) and Seoyun (bottom-right) giving cheerful thumbs-up. Floating across the center in a crisp glowing cyan holographic display are THREE clear visual icons side by side: (1) a sparkling blue square ice cube, (2) a glistening blue water droplet inside a small beaker, and (3) airy shimmering translucent rising vapor sparkles.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunset Freeze-Bottle Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛 과학실 냉동고 앞! 하루가 물을 가득 채워 얼려 둔 페트병이 뚱뚱하게 볼록 부풀어 오른 걸 발견하고 깜짝 놀라며 다음 화 예고!",
+      "caption": "다음 화 예고: 냉동실 페트병 폭발 사건! 얼 때와 녹을 때",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어억?! 물 가득 채워 얼려 둔 페트병이 왜 이렇게 빵빵하게 부풀었지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후! 다음 화엔 물이 얼고 녹을 때 부피와 무게의 비밀을 파헤쳐 보자!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "image_prompt": "Warm golden-hour sunset cinematic 2D anime ending shot inside the Korean science lab near a small white lab mini-freezer. Haru (left) holds up a clear plastic water bottle filled with frozen solid icy water whose sides and bottom have visibly bulged outward slightly with sparkling frost; Haru looks hilariously shocked while Seoyun (right with sky-blue notebook) smiles knowingly and Komi (center-right) winks mysteriously in warm sunset window glow.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "물은 온도에 따라 고체(얼음), 액체(물), 기체(수증기)의 세 가지 상태로 존재하며 서로 변할 수 있습니다.",
+    "고체 얼음은 모양이 일정하고, 액체 물은 담는 그릇에 따라 모양이 변하며 흐르고, 기체 수증기는 공기 중으로 자유롭게 퍼져 나갑니다.",
+    "기체 상태인 수증기는 눈에 보이지 않으며, 주전자에서 보이는 하얀 김이나 하늘의 구름은 수증기가 식어 생긴 작은 물방울(액체)입니다."
+  ],
+  "quiz": [
+    {
+      "question": "다음 중 물의 세 가지 상태(고체, 액체, 기체)를 바르게 짝지은 것은 어느 것인가요?",
+      "context": "코미가 교과서 위에서 보여 준 '물방울의 3단 변신' 홀로그램을 떠올려 보세요!",
+      "options": [
+        "고체: 물 / 액체: 얼음 / 기체: 수증기",
+        "고체: 얼음 / 액체: 물 / 기체: 수증기",
+        "고체: 수증기 / 액체: 얼음 / 기체: 물",
+        "고체: 구름 / 액체: 수증기 / 기체: 얼음"
+      ],
+      "answer": "2번 (고체: 얼음 / 액체: 물 / 기체: 수증기)",
+      "explanation": "물은 단단하고 모양이 일정한 고체 '얼음', 그릇에 따라 모양이 변하며 흐르는 액체 '물', 그리고 눈에 보이지 않고 공기 중으로 퍼지는 기체 '수증기'의 세 가지 상태로 존재합니다."
+    },
+    {
+      "question": "물이 끓는 주전자 주둥이에서 피어오르는 '하얀 김'의 정체로 가장 알맞은 설명은 무엇인가요?",
+      "context": "하루가 하얀 김을 수증기라고 착각했을 때, 코미가 스캔 렌즈로 주둥이 앞을 확대해 보여 주었어요!",
+      "options": [
+        "하얀 김은 기체 상태의 수증기가 눈에 보이는 것이다",
+        "하얀 김은 주전자에서 빠져나온 공기 방울이다",
+        "기체 수증기는 투명해서 안 보이고, 하얀 김은 수증기가 식어 생긴 아주 작은 물방울(액체)이다",
+        "하얀 김은 물이 얼어서 생긴 작은 눈송이이다"
+      ],
+      "answer": "3번 (기체 수증기는 투명해서 안 보이고, 하얀 김은 수증기가 식어 생긴 아주 작은 물방울(액체)이다)",
+      "explanation": "진짜 기체 수증기는 투명해서 우리 눈에 보이지 않습니다. 주전자 주둥이에서 조금 떨어진 곳에 보이는 하얀 김은 뜨거운 수증기가 차가운 공기를 만나 식으면서 생긴 아주 작은 액체 물방울이에요."
+    },
+    {
+      "question": "액체 상태의 물이 고체 상태의 얼음과 다른 특징으로 바르게 설명한 것은 무엇인가요?",
+      "context": "하루가 네모난 얼음을 둥근 접시에 담았을 때와 서윤이가 물을 삼각 플라스크에 부었을 때를 비교해 보세요!",
+      "options": [
+        "담는 그릇의 모양에 따라 모양이 자유롭게 변하고 흐른다",
+        "어느 그릇에 담아도 언제나 네모난 모양을 그대로 유지한다",
+        "눈에 전혀 보이지 않아 색깔이나 형태를 볼 수 없다",
+        "손으로 만지면 돌처럼 단단해서 잡을 수 있다"
+      ],
+      "answer": "1번 (담는 그릇의 모양에 따라 모양이 자유롭게 변하고 흐른다)",
+      "explanation": "고체(얼음)는 그릇이 바뀌어도 모양이 일정하지만, 액체(물)는 흐르는 성질이 있어서 둥근 컵이나 삼각 플라스크처럼 담는 그릇에 따라 모양이 자유롭게 변합니다."
+    }
+  ]
+}

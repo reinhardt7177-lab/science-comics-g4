@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U2_EP08",
+  "title": "무인도에서 물 만들기! 응결과 물의 소중함",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP08_condensation\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit outdoor terrace table, fresh crystal-clear dew droplets glisten and shimmer softly on the cold outside surface of the tall iced glass cup as warm sunbeams sparkle gently through green leaves behind them; Haru blinks puzzled looking closely at the wet glass while Seoyun smiles knowingly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "닦아도 닦아도 차가운 얼음 컵 바깥에 송글송글 맺히는 물방울! 정말 컵에 구멍이 나서 물이 새는 걸까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP08_condensation\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime beach fantasy motion with locked camera. On the sunlit tropical emerald island beach, turquoise ocean waves shimmer gently and palm fronds sway softly in the sea breeze; hovering above the white sand, Komi's glowing cyan condensation hologram sparkles as airy translucent vapor wisps gather onto the cool crystal surface forming gleaming sapphire water droplets while Haru and Seoyun watch in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "눈에 보이지 않던 공기 속 기체 수증기가 차가운 물체 표면을 만나면 다시 액체 물방울로 변하는 '응결'이 일어나요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_08",
+      "panel_no": 8,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP08_condensation\\raw_panels\\panel_08.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime science magic motion with locked camera. Inside the sunlit beach solar still basin, delicate shimmering golden vapor sparkles drift gently upward from the blue seawater onto the dipped underside of the clear plastic wrap beneath the small center pebble, where crystal-clear fresh water droplets gather and drip smoothly one by one into the center clean glass cup with tiny glistening ripples! Haru, Seoyun, and hovering Komi watch beaming with amazed starry eyes. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "바닷물이 햇볕에 증발해 소금을 남기고, 비닐 안쪽에서 응결해 맑은 물방울이 되어 가운데 컵으로 똑똑 모였어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U2_EP08_condensation\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime beach celebration motion with locked camera. On the sunlit tropical island beach under gently swaying palm leaves and shimmering turquoise waves, Haru holds up his sparkling glass of pure fresh water beaming happily, Seoyun claps joyfully with her hair fluttering softly in the sea breeze, and hovering Komi bobs cheering with twinkling golden and sky-blue star sparkles! Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "증발과 응결의 원리로 소금기를 빼고 깨끗한 마실 물을 만들어 냈어요! 이제 물의 소중함도 꼭 기억해야겠죠?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

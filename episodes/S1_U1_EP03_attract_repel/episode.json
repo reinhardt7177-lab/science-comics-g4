@@ -1,0 +1,299 @@
+{
+  "episode_id": "S1_U1_EP03",
+  "slug": "S1_U1_EP03_attract_repel",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "1단원. 자석의 이용",
+  "title": "밀고 당기는 마법! N극과 S극 대결",
+  "subtitle": "같은 극은 왜 밀어내고, 다른 극은 왜 촥 끌어당길까?",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "자석의 같은 극(N극과 N극, S극과 S극)끼리 가까이 대면 서로 밀어낸다(척력)",
+    "자석의 다른 극(N극과 S극)끼리 가까이 대면 서로 끌어당긴다(인력)",
+    "같은 극끼리 밀어내는 힘을 이용해 고리자석 공중부양과 자기부상열차를 만든다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Dynamic Desk Action Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "과학실 책상 위, 하루가 막대자석을 붙인 미니 장난감 자동차 뒤에 또 다른 막대자석의 빨간 끝(같은 극)을 가까이 대자, 자동차가 손도 안 댔는데 슝! 하고 앞으로 밀려 달아난다.",
+      "caption": "4학년 2반 과학실 | 손 안 대고 달리는 차?!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 손도 안 댔는데 자석 자동차가 슝 하고 도망가!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "슝~!!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Dynamic sunlit 2D anime action shot across a wooden Korean elementary science lab table. Haru leans forward amazed holding a red-and-blue bar magnet with its RED end pointing toward the RED back end of a second red-and-blue bar magnet mounted on top of a cute little wooden toy car; bright glowing translucent cyan repulsion shockwave rings push the little toy car zooming forward across the desk without touching! Seoyun watches smiling beside him.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D anime motion. Haru pushes the red end of his bar magnet closer toward the facing red end of the magnet on top of the little wooden toy car; glowing cyan repulsion waves pulse between the two red ends and propel the toy car rolling swiftly forward across the sunlit wooden desk without touching, Haru beaming with wide amazed eyes.",
+      "narration_ko": "손도 대지 않았는데 자석 자동차가 혼자 슝 달아났어요! 대체 무슨 힘이 밀어낸 걸까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Comedic Reversal Medium Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "서윤이가 하루 손의 막대자석을 파란 끝이 앞을 보도록 반대로 돌려 대자, 이번엔 장난감 차의 빨간 끝과 서로 끌어당겨 찰칵! 하고 달려와 딱 붙는다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "이번엔 자석을 반대로 돌려 대봐! 파란 끝이 빨간 끝을 보게!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "어억?! 이번엔 반대로 달려와서 찰칵 달라붙었어!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "찰칵!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Lively comedic sunlit medium shot in the Korean science lab. Haru flips his bar magnet around so its BLUE end faces the RED end of the bar magnet on the little wooden toy car; warm golden-cyan attraction energy arcs pull the toy car zooming right back and snapping cleanly onto Haru's magnet! Haru blinks in funny surprise while Seoyun smiles proudly on the right.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Hologram Dual-Force Showcase",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교과서 위에서 반짝 등장해 위쪽에는 '빨강-빨강(같은 극) 밀어냄(척력)', 아래쪽에는 '빨강-파랑(다른 극) 끌어당김(인력)'을 한눈에 보여주는 홀로그램을 띄운다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "같은 극끼리는 밀어내고, 다른 극끼리는 촥 끌어당기는 게 자석의 법칙이야!",
+          "position": "top-center",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "짜잔!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking sunlit 2D anime science hologram shot in the Korean science lab starring Haru, Seoyun, and floating mascot robot Komi in the center above an open textbook. Komi projects a crystal-clear two-tier glowing hologram: on the upper row two bar magnets with RED facing RED push apart with electric cyan repulsion waves; on the lower row two bar magnets with RED facing BLUE pull tightly together with warm golden attraction sparkles! Haru and Seoyun watch with wide sparkling eyes.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D anime science hologram animation. Floating robot Komi projects a luminous two-row hologram above the open textbook: in the top row two bar magnets with matching red ends push outward with pulsing cyan repulsion arcs; in the bottom row two bar magnets with red and blue ends snap together with warm golden attraction sparkles while Haru and Seoyun gaze in wonder.",
+      "narration_ko": "자석의 같은 극끼리는 서로 밀어내고, 다른 극끼리는 서로 세게 끌어당기는 성질이 있답니다!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Tabletop Precision Observation Shot",
+      "characters": ["서윤"],
+      "scene_summary_ko": "서윤이가 파란 끝과 파란 끝(S극-S극)도 똑같이 밀어내는지 확인하며 관찰 수첩에 4가지 조합 결과를 차곡차곡 기록한다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "파란 끝끼리 대도 밀어내네! 빨-빨, 파-파는 밀고, 빨-파는 당겨!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Clean sunlit side-angle science lab experiment shot starring Seoyun sitting at the wooden lab table carefully testing two bar magnets with their BLUE ends facing each other; subtle glowing cyan repulsion waves separate the two blue ends while her open sky-blue science notebook and pencil sit beside her.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Playful Misconception Close-Up",
+      "characters": ["하루", "코미"],
+      "scene_summary_ko": "하루가 나무 연필을 세우고 도넛 모양 고리자석 4개를 하나씩 끼우며 '햄버거처럼 찰싹 쌓아 볼까?' 하고 장난스럽게 도전한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "이번엔 고리자석 4개를 연필에 끼워서 햄버거 탑을 쌓아 볼까?",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후, 같은 극끼리 마주 보게 끼우면 엄청 신기한 일이 벌어질걸?",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Cheerful sunlit close-up in the Korean science lab starring Haru and floating Komi. Haru grins playfully sliding donut-shaped ring magnets down onto a vertical wooden pencil standing upright in a small clay stand on the desk, while Komi hovers on the right winking mischievously.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Magical Levitation Macro Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "연필 기둥에 끼운 고리자석 4개가 서로 같은 극끼리 밀어내며 공중에 둥둥 간격을 두고 떠 있는 '마법의 공중부양 탑'이 완성됐다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와아!! 고리자석들이 서로 밀어내서 공중에 둥둥 떠 있어!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "둥둥~!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Magical sunlit macro-focused cinematic 2D anime shot in the Korean science lab. Standing upright on the wooden desk in the foreground, a wooden pencil holds four dark-grey donut ring magnets floating dramatically in mid-air with clear glowing cyan air gaps separating every single ring magnet from the next (magnetic levitation tower)! Haru, Seoyun, and Komi peer closely around the floating ring tower with awe-struck sparkling eyes bathed in warm golden afternoon light.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D feature anime motion. Four ring magnets stacked on the upright wooden pencil float and gently bob up and down in mid-air with clear luminous cyan repulsion rings shimmering in the air gaps between them; Haru, Seoyun, and Komi watch with wide amazed eyes in warm afternoon sunbeams.",
+      "narration_ko": "같은 극끼리 마주 보게 끼우니 고리자석들이 서로 밀어내며 공중에 둥둥 떠 있는 마법의 탑이 완성됐어요!"
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Interactive Spring Experiment Close-Up",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "서윤이가 맨 위 공중부양 고리자석을 손가락으로 꾹 눌렀다가 놓자, 보이지 않는 투명 스프링처럼 통통! 하고 다시 원래 높이로 튀어 오른다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "손가락으로 꾹 눌렀다 놓아도 투명 스프링처럼 다시 통통 튀어 올라!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "통통!", "position": "mid-left", "angle": -12 },
+      "image_prompt": "Crisp sunlit close-up in the Korean science lab. Seoyun gently presses down with one fingertip on the top floating ring magnet on the upright pencil; glowing cyan bouncy repulsion arcs compress and spring back upward like an invisible cushion while Haru watches grinning closely beside her.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Futuristic Maglev Hologram Wide Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교실 공중에 미래형 '자기부상열차' 홀로그램을 크게 펼쳐 보여준다! 열차가 레일 위를 살짝 떠서 푸른 빛을 내며 슝— 달리는 환상적인 장면!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "바로 이 밀어내는 힘으로 레일 위를 떠서 달리는 게 '자기부상열차'야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "슈우웅!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Breathtaking cinematic 2D anime hologram showcase inside the sunlit Korean science lab. Floating robot Komi projects a dazzling translucent glowing cyan hologram stretching across the middle of the classroom: a sleek futuristic white-and-blue Maglev bullet train hovering visibly above a glowing magnetic track with shimmering cyan magnetic lift waves underneath! Haru and Seoyun gaze upward in breathless wonder bathed in blue hologram glow and warm sunset window light.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth high-budget 2D feature anime hologram animation. A sleek futuristic Maglev bullet train glides smoothly forward hovering above a glowing translucent cyan holographic track in the middle of the sunlit science lab, shimmering blue magnetic lift waves rippling underneath while Haru, Seoyun, and Komi look on with sparkling eyes.",
+      "narration_ko": "바로 이 자석의 밀어내는 힘을 크게 응용하면, 레일 위를 살짝 떠서 빠르고 조용하게 달리는 자기부상열차가 탄생해요!"
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Excited Race Prep Medium Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루와 서윤이가 종이 트랙 위에 자석 미니카 2대를 나란히 세우고, 손에 든 막대자석의 '같은 극'을 차 뒤쪽에 겨누며 무접촉 레이싱 대결을 준비한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "좋았어! 손 안 대고 자석 밀어내는 힘으로 달리는 레이싱 대결이다!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "극 방향 헷갈리면 거꾸로 붙어 버리니까 조심해, 준비~ 출발!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Fun sunlit medium shot in the Korean science lab. Haru (left) and Seoyun (right) crouch eagerly at the starting line of a hand-drawn race track on the long wooden lab table, each aiming a bar magnet behind their own mini wooden magnet-car ready for a no-touch magnetic repulsion race.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Dynamic Tabletop Finish-Line Action",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "두 대의 미니카가 푸른 척력 빛을 뿜으며 종이 트랙을 질주해 결승선을 동시에 통과! 코미가 체크무늬 깃발을 흔들며 환호한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "간다 간다!! 투명한 힘으로 풀스피드 돌파!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "골인!!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Dynamic energetic sunlit 2D anime race finish shot along the wooden lab table track. Two cute mini magnet-cars zoom side by side pushed by glowing cyan repulsion arcs from Haru and Seoyun's handheld bar magnets behind them, bursting across a paper finish ribbon while tiny floating Komi waves a checkered mini flag cheering joyfully above.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Luminous 3-Concept Summary Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 빛나는 홀로그램 보드에 ① 같은 극 밀어냄(척력), ② 다른 극 끌어당김(인력), ③ 자기부상 공중부양을 깔끔하게 띄워 정리하고 하루·서윤이 엄지척!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "완벽 정리! 같은 극은 척력(밀기), 다른 극은 인력(당기기) 잊지 마!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Clean luminous sunlit science summary illustration inside the Korean science lab starring Komi floating in the center with Haru (bottom-left) and Seoyun (bottom-right) giving cheerful thumbs-up. In front of Komi floats a crisp glowing cyan holographic display neatly showing three visual icons side by side: (1) two bar magnets RED-facing-RED pushing apart, (2) two bar magnets RED-facing-BLUE snapping together, and (3) floating ring magnets levitating on a tiny vertical rod.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunset Mystery Ending",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛 창가, 하루가 실에 묶어 매단 막대자석이 빙글빙글 돌다가 멈추더니 자꾸만 똑같은 방향을 가리키는 신기한 현상을 발견! 다음 화(나침반)로 연결!",
+      "caption": "다음 화 예고: 길을 잃었어! 나침반과 생활 속 자석 발명",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어? 실에 매단 막대자석이 돌다가 왜 자꾸 같은 방향만 가리키지?",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "빙고! 다음 화엔 지구와 나침반에 숨은 자석의 비밀을 파헤쳐 보자!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "image_prompt": "Warm golden-hour sunset cinematic 2D anime ending shot by the large Korean science lab window overlooking a glowing orange-gold evening sky. A classic red-and-blue bar magnet hangs horizontally suspended from a thin string tied to a wooden stand on the table, gently aligning in one steady direction with a soft golden compass-like shimmer; Haru (left), Seoyun (right with sky-blue notebook), and Komi (center smiling mysteriously) watch fascinated in golden sunset rim light.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "자석의 같은 극끼리(N극-N극, S극-S극) 가까이 대면 서로 밀어내는 힘(척력)이 작용합니다.",
+    "자석의 다른 극끼리(N극-S극) 가까이 대면 서로 끌어당기는 힘(인력)이 작용합니다.",
+    "같은 극끼리 밀어내는 힘을 이용하면 고리자석 공중부양 탑이나 레일 위를 떠서 달리는 자기부상열차를 만들 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "막대자석 두 개의 같은 극끼리(예: 빨간색 N극과 빨간색 N극) 가까이 대면 어떤 일이 일어날까요?",
+      "context": "하루가 자석 자동차 뒤쪽에 같은 색깔 극을 가까이 들이밀자, 손도 대지 않았는데 자동차가 깜짝 놀랄 움직임을 보였어요!",
+      "options": [
+        "서로 강하게 끌어당겨 찰칵 달라붙는다",
+        "서로 밀어내어 멀어진다",
+        "아무 힘도 작용하지 않고 가만히 있다",
+        "자석의 힘이 즉시 사라진다"
+      ],
+      "answer": "2번 (서로 밀어내어 멀어진다)",
+      "explanation": "자석은 같은 극끼리(N극과 N극, S극과 S극) 마주 보면 서로 밀어내는 힘(척력)이 작용해 밀려납니다. 반대로 다른 극끼리(N극과 S극) 마주 보면 서로 끌어당겨 찰칵 붙어요."
+    },
+    {
+      "question": "연필에 고리자석 4개를 끼웠을 때, 자석들이 서로 붙지 않고 공중에 둥둥 뜨게 하려면 어떻게 끼워야 할까요?",
+      "context": "하루와 서윤이가 연필 기둥에 고리자석을 끼워 투명 스프링처럼 통통 튀는 마법의 공중부양 탑을 만들었던 장면을 떠올려 보세요!",
+      "options": [
+        "마주 보는 면이 서로 다른 극이 되도록 끼운다",
+        "마주 보는 면이 서로 같은 극이 되도록 끼운다",
+        "고리자석 사이에 두꺼운 종이를 끼운다",
+        "고리자석 한 개만 연필에 끼운다"
+      ],
+      "answer": "2번 (마주 보는 면이 서로 같은 극이 되도록 끼운다)",
+      "explanation": "고리자석의 마주 보는 면을 같은 극(N-N 또는 S-S)이 되도록 끼우면 서로 밀어내는 힘(척력)이 중력을 이겨 내어 공중에 둥둥 뜨게 됩니다."
+    },
+    {
+      "question": "코미가 홀로그램으로 보여 준 '자기부상열차'가 레일에 닿지 않고 살짝 떠서 달릴 수 있는 과학 원리는 무엇인가요?",
+      "context": "교실 한가운데 펼쳐진 미래형 자기부상열차는 바퀴 마찰 없이 레일 위를 붕 떠서 빠르고 조용하게 달렸어요.",
+      "options": [
+        "열차 아래에 커다란 풍선을 달았기 때문에",
+        "자석의 같은 극끼리 밀어내는 힘(척력)을 이용했기 때문에",
+        "철이 아닌 플라스틱으로만 레일을 만들었기 때문에",
+        "열차 무게가 종이처럼 가볍기 때문에"
+      ],
+      "answer": "2번 (자석의 같은 극끼리 밀어내는 힘(척력)을 이용했기 때문에)",
+      "explanation": "자기부상열차는 자석의 같은 극끼리 밀어내는 힘(척력) 또는 자석의 힘을 정밀하게 제어해 열차를 레일 위로 띄워 마찰을 줄임으로써 빠르고 조용하게 달릴 수 있답니다."
+    }
+  ]
+}

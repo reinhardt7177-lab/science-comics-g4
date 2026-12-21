@@ -1,0 +1,306 @@
+{
+  "episode_id": "S1_U2_EP06",
+  "slug": "S1_U2_EP06_freeze_melt",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 물의 상태 변화",
+  "title": "냉동실 페트병 폭발 사건! 얼 때와 녹을 때",
+  "subtitle": "물이 얼면 왜 빵빵하게 커질까? 그럼 무게도 더 무거워질까?",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "물이 얼어 얼음이 되면 부피는 늘어나지만, 무게는 변하지 않는다",
+    "얼음이 녹아 물이 되면 부피는 줄어들지만, 무게는 변하지 않는다",
+    "겨울철 수도관이 터지거나 냉동실 물병이 부푸는 까닭은 물이 얼 때 부피가 늘어나기 때문이다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Frozen Bottle Shock Opening",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "과학실 미니 냉동고에서 어제 물을 가득 채워 넣어 둔 투명 페트병을 꺼낸 하루! 페트병이 뚱뚱하게 볼록 부풀어 올라 깜짝 놀라며 '얼음이 물을 먹어서 더 무거워진 거 아냐?!'라고 외친다.",
+      "caption": "4학년 2반 과학실 | 냉동실 대소동!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 페트병이 빵빵하게 부풀었어! 얼면 더 커지고 무거워지나 봐!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "빵빵!!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Dynamic sunlit 2D anime science discovery shot at the wooden Korean elementary science lab desk. Haru (left) leans back with wide-eyed comedic shock staring at a capped clear plastic PET bottle sitting in the center foreground, frozen solid with pale-blue ice and noticeably bulged outward around its sides and bottom with sparkling cold frost wisps! Seoyun (right) smiles thoughtfully holding a yellow ruler beside the swollen bottle.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime motion with locked camera. On the sunlit wooden science lab desk, delicate frosty mist swirls gently around the capped, visibly bulged frozen plastic water bottle sparkling with cold ice crystals; Haru blinks wide-eyed in comedic amazement while Seoyun smiles thoughtfully observing it. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "물을 가득 채워 얼린 페트병이 빵빵하게 부풀어 올랐어요! 정말 물이 얼면 부피도 커지고 무게도 무거워질까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Height Mark Experiment Setup",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "서윤이가 투명 플라스틱 시험관에 물을 반쯤 붓고 빨간 고무줄(표시선)로 물의 처음 높이를 딱 표시한 뒤, 양팔저울로 무게까지 미리 확인하자고 제안한다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "직접 재 보면 알지! 시험관 물 높이에 빨간 띠를 감고 얼려 보자!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "좋아! 얼리면 높이도 올라가고 무게도 엄청 무거워질 걸!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Crisp sunlit tabletop experiment setup in the Korean science lab. Seoyun (right, focused smile) neatly wraps a bright red rubber band around a clear vertical plastic test tube standing in a wooden rack to mark the exact water level inside, while Haru (left) grins confidently beside a classic brass two-pan balance scale on the table.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Dual Volume-Weight Hologram Showcase",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교과서 위에서 반짝 등장! 물이 얼며 부피가 쑥 올라가는 시험관 홀로그램과, 얼기 전후가 수평으로 완벽히 똑같은 황금 양팔저울 홀로그램을 한눈에 보여 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "정답 스캔! 물이 얼면 부피는 늘어나지만, 무게는 1그램도 안 변해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝!!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy sunlit 2D anime science showcase inside the Korean science lab starring Haru (left), Seoyun (right), and floating mascot robot Komi (upper-right-center) above an open textbook. Hovering majestically across the center is a crystal-clear glowing cyan-and-gold holographic showcase: on the LEFT side a glowing test tube where shimmering blue ice rises clearly ABOVE the red water-level band (volume expansion!); on the RIGHT side a luminous golden two-pan balance scale resting PERFECTLY LEVEL with a liquid water bottle on one pan and a frozen ice bottle on the other (equal weight!). Haru and Seoyun gaze in starry-eyed awe!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime hologram animation with locked camera. Floating robot Komi hovers beaming above the open textbook projecting two glowing cyan-and-gold holograms: on the left, icy crystals shimmer smoothly rising slightly above the red marker band in a glowing test tube; on the right, the golden balance scale with a water bottle and frozen bottle remains rock-steady and perfectly horizontal gleaming with golden sparkles while Haru and Seoyun watch amazed. Crisp 2D anime style, no text.",
+      "narration_ko": "물이 얼어 얼음이 되면 부피는 늘어나지만, 물의 양 자체는 그대로이기 때문에 무게는 전혀 변하지 않아요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Volume Rise Close-Up Verification",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "얼린 시험관을 꺼내 확인! 정말로 얼음의 맨 윗부분이 처음에 감아 둔 빨간 고무줄 표시선보다 위로 쑥 올라와 있다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 얼음이 처음 빨간 띠보다 위로 쑥 올라왔어! 부피가 늘어났네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "쑤욱~!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Crisp sunlit close-up observation shot in the Korean science lab. In the center foreground stands the clear plastic test tube in a wooden holder; the solid pale-blue sparkling ice column inside rises unmistakably HIGHER above the bright red rubber band marker wrapped around the tube, highlighted with subtle glowing cyan upward shimmer! Haru (left) points amazed and Seoyun (right) smiles nodding with her sky-blue science notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Level Balance Scale Surprise Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "이제 무게 대결! 똑같은 물병 두 개 중 하나만 얼려 양팔저울 양쪽에 올리자, 저울이 어느 쪽으로도 기울지 않고 완벽한 수평을 이룬다! 하루가 깜짝 놀란다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "에엑?! 부피는 커졌는데 양팔저울이 딱 수평이야! 무게가 똑같아?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "당연하지! 물이 얼음으로 모습만 바뀐 거지, 물의 양은 그대로니까!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "딱! 수평!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Lively sunlit medium shot in the Korean science lab. Centered on the wooden desk stands a classic shiny brass two-pan balance scale resting PERFECTLY HORIZONTAL AND LEVEL with a soft golden balance glow at its center pointer: the left pan holds a capped clear bottle of liquid water and the right pan holds an identical capped clear bottle frozen solid with slightly bulged pale-blue frosty ice! Haru (left) blinks wide-eyed in surprised amazement while Seoyun (right) smiles proudly.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime motion with locked camera. On the sunlit wooden desk, the brass two-pan balance scale holding the liquid water bottle on the left pan and the frosty frozen ice bottle on the right pan settles gently and locks completely horizontal and perfectly balanced with soft golden sparkles at the center pivot; Haru blinks wide-eyed amazed and Seoyun smiles warmly. Crisp 2D anime style, no text.",
+      "narration_ko": "부피는 커졌지만 양팔저울은 완벽한 수평! 얼음이 되어도 안에 들어 있는 물의 양은 그대로라 무게는 변하지 않는답니다!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Micro-Structure Crystal Spacing Scan",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "왜 얼면 부피만 커질까? 코미가 확대 스캔 홀로그램으로 물일 땐 알갱이들이 옹기종기 붙어 있다가, 얼음이 되면 육각형 빈 공간 구조를 만들며 자리를 넓게 차지하는 원리를 쉽게 보여 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "비밀은 배열! 얼음이 되면 알갱이들이 육각형 빈 공간을 만들며 넓어져!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "스캔!!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Clever sunlit 2D anime science hologram scan shot in the Korean lab starring Haru (left), Seoyun (right), and floating Komi (upper-right-center). Komi projects TWO crystal-clear glowing translucent cyan circular zoom bubbles side by side: (LEFT zoom bubble) cute glossy tiny blue water spheres packed closely together in a compact cluster (liquid water), and (RIGHT zoom bubble) the EXACT same number of sparkling pale-blue spheres arranged neatly in an open hexagonal snowflake ring lattice with empty space inside taking up more room (solid ice)! Haru and Seoyun gasp 'Aha!!' with bright sparkling eyes.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Melting Test Tube Reversal Shot",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "이번엔 거꾸로 얼음이 녹을 때 실험! 따뜻한 물이 담긴 비커에 얼음 시험관을 담가 녹이자, 얼음이 물로 변하면서 높이가 처음 빨간 띠 위치까지 쏙 내려간다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "얼음이 다 녹아 물이 되니까 높이가 처음 빨간 띠까지 쏙 내려왔어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "사르륵~", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Luminous sunlit tabletop science experiment shot in the Korean science lab. Standing inside a clear warm-water beaker on the desk, the clear test tube's ice has melted back into clear liquid water whose surface aligns EXACTLY flat at the bright red rubber band marker (showing volume shrunk back to original level!), with gentle golden sunlight sparkles; Seoyun (right) points neatly with a happy smile while Haru (left) watches closely impressed.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Winter Real-Life Phenomena Hologram",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 겨울철 생활 속 현상 홀로그램을 펼친다! 겨울에 얼어붙어 금이 간 수도관(동파)과, 바위 틈 물이 얼어 쩍 갈라진 겨울 바위를 보여 주며 얼음 팽창의 엄청난 힘을 알려 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "겨울철 수도관이 얼어 터지거나 바위가 갈라지는 것도 이 부피 팽창 때문이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "우지끈!", "position": "bottom-left", "angle": -10 },
+      "image_prompt": "Breathtaking cinematic sunlit 2D anime hologram showcase inside the Korean science lab starring Haru (left), Seoyun (right), and floating Komi (upper-right-center) above the open textbook. Komi projects two dramatic frosty-blue translucent holographic winter scenes side by side: (LEFT hologram) a snowy winter outdoor metal water pipe cracked slightly by expanding blue crystal ice inside, and (RIGHT hologram) a frosty mountain boulder split cleanly along a crack filled with shimmering blue winter ice! Haru and Seoyun look wide-eyed amazed at the mighty power of freezing water.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime hologram animation with locked camera. Above the open textbook, Komi's two frosty cyan-blue holographic winter scenes shimmer softly with falling tiny snowflakes and glinting ice crystals inside the winter water pipe and cracked mountain rock while Haru and Seoyun gaze wide-eyed in wonder. Crisp 2D anime style, no text.",
+      "narration_ko": "물이 얼 때 부피가 늘어나는 힘은 정말 강해서, 겨울철 수도관을 터뜨리거나 단단한 바위까지 갈라놓을 수 있답니다!"
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Smart Freezer Life-Hack Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루가 깨달음을 얻고 새 물병에 물을 80%만 채우고 위쪽에 여유 공간을 남긴다! '이제 냉동실에 얼릴 땐 부피가 커질 자리를 꼭 남겨 둬야지!'",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "이제 알았어! 냉동실에 얼릴 땐 물병을 가득 채우지 않고 빈 공간을 남겨야 해!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "완벽해! 겨울철 수도관에 보온재 감아 두는 것도 같은 지혜야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Cheerful sunlit medium shot at the wooden science lab desk. Haru (left, proud beaming grin) holds up a clear plastic water bottle filled smartly about three-quarters full with clear water, leaving a clear empty air space at the top under the cap, while Seoyun (right) smiles approvingly giving a neat thumbs-up!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Melting Ice-Cream Weight Riddle Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "보너스 퀴즈 타임! 하루가 '그럼 컵 속 얼음이 다 녹아 물이 되면 무게가 가벼워질까?' 묻자, 코미와 서윤이가 '땡! 녹을 때도 부피만 줄고 무게는 그대로!' 하며 웃는다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "얼음이 녹아 부피가 줄어도, 컵째로 재면 무게는 변함없이 똑같겠지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "정답 100점!! 얼 때도 녹을 때도 무게는 절대 변하지 않아!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "딩동댕!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Warm joyful sunlit scene in the Korean science lab. On the table sits the brass balance scale staying perfectly level between a sealed cup of solid ice cubes and a sealed cup of melted water; Haru (left) grins triumphantly raising one hand, Seoyun (right) claps warmly, and floating Komi sparkles happily with glowing golden stars!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Luminous 3-Concept Summary Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 빛나는 홀로그램 보드에 ① 얼 때: 부피↑·무게 그대로, ② 녹을 때: 부피↓·무게 그대로, ③ 생활 지혜(물병 빈 공간·수도관 보온)를 깔끔하게 정리하고 하루·서윤이 엄지척!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "핵심 정리! 얼면 부피 UP, 녹으면 부피 DOWN! 무게는 언제나 그대로!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Clean luminous sunlit science summary illustration inside the Korean science lab starring Komi floating cheerfully in upper-center (with plenty of headroom), Haru (bottom-left) and Seoyun (bottom-right) giving cheerful thumbs-up. Floating across the center in a crisp glowing cyan holographic display are THREE clear visual icons side by side: (1) a test tube with sparkling ice rising above its red band (volume up), (2) a perfectly horizontal golden balance scale with a water bottle and ice bottle (weight unchanged), and (3) a water bottle smartly filled 3/4 full leaving top air space.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunset Evaporating Puddle Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛 창밖 운동장! 낮에 비가 와서 생겼던 물웅덩이가 해 질 녘 되니 흔적도 없이 감쪽같이 사라졌다! 다음 화(증발 vs 끓음)로 자연스럽게 연결!",
+      "caption": "다음 화 예고: 사라진 웅덩이의 비밀! 증발 vs 끓음",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 낮에 운동장에 가득하던 물웅덩이가 불도 안 땠는데 다 사라졌어!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후! 다음 화엔 물이 조용히 사라지는 '증발'과 '끓음'의 차이를 파헤쳐 보자!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "image_prompt": "Warm golden-hour sunset cinematic 2D anime ending shot by the tall Korean science lab windows overlooking the sunlit school playground outside where a drying damp ring shows a puddle has almost completely vanished into shimmering warm evening air; on the classroom windowsill sits a shallow glass dish with just a tiny remaining glistening drop of water! Haru (left) peers out the window curiously, Seoyun (right with sky-blue notebook) smiles warmly, and floating Komi winks playfully bathed in orange-gold sunset rim light.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "물이 얼어 얼음이 되면 부피는 늘어나지만(약 10% 팽창), 물의 양은 그대로이므로 무게는 변하지 않습니다.",
+    "얼음이 녹아 물이 되면 부피는 원래대로 줄어들지만, 역시 무게는 변하지 않습니다.",
+    "물이 얼 때 부피가 늘어나는 성질 때문에 겨울철 수도관이 동파될 수 있으며, 냉동실에 물병을 얼릴 때는 위쪽에 빈 공간을 남겨 두어야 합니다."
+  ],
+  "quiz": [
+    {
+      "question": "투명한 시험관에 물을 담아 높이를 표시한 뒤 꽁꽁 얼렸을 때, 부피와 무게의 변화로 바른 것은 무엇인가요?",
+      "context": "하루와 서윤이가 시험관에 빨간 고무줄을 감아 얼리고, 양팔저울로 무게를 직접 비교해 본 실험을 떠올려 보세요!",
+      "options": [
+        "부피는 늘어나고, 무게도 더 무거워진다",
+        "부피는 늘어나지만, 무게는 변하지 않는다",
+        "부피는 줄어들고, 무게는 더 가벼워진다",
+        "부피와 무게 모두 전혀 변하지 않는다"
+      ],
+      "answer": "2번 (부피는 늘어나지만, 무게는 변하지 않는다)",
+      "explanation": "물이 얼어 얼음이 되면 알갱이들이 빈 공간이 있는 육각형 구조를 이루며 부피가 늘어나지만, 안에 들어 있는 물의 양은 그대로이므로 무게는 변하지 않습니다."
+    },
+    {
+      "question": "꽁꽁 언 얼음물이 담긴 밀폐된 컵을 따뜻한 방에 두어 모두 녹여 물로 만들었을 때 일어나는 변화는 무엇인가요?",
+      "context": "얼음이 녹아 다시 액체 물이 되었을 때 시험관 높이와 양팔저울이 어떻게 되었는지 생각해 보세요!",
+      "options": [
+        "부피는 줄어들고, 무게는 변하지 않는다",
+        "부피는 더 늘어나고, 무게는 가벼워진다",
+        "부피는 그대로이고, 무게만 줄어든다",
+        "부피와 무게가 모두 2배로 커진다"
+      ],
+      "answer": "1번 (부피는 줄어들고, 무게는 변하지 않는다)",
+      "explanation": "얼음이 녹아 물이 되면 얼 때 늘어났던 부피가 원래대로 줄어듭니다. 상태만 고체에서 액체로 바뀌었을 뿐 물의 양은 그대로이므로 무게는 변하지 않아요."
+    },
+    {
+      "question": "물을 가득 채운 플라스틱 페트병을 냉동실에 넣어 두었을 때 병이 빵빵하게 부풀거나 터질 수 있는 까닭은 무엇인가요?",
+      "context": "겨울철 야외 수도관이 얼어 터지는 동파 사고와도 똑같은 과학 원리랍니다!",
+      "options": [
+        "냉동실 속 공기가 페트병 안으로 억지로 들어가기 때문에",
+        "물이 얼어 얼음이 되면서 부피가 늘어나기 때문에",
+        "차가운 플라스틱 병이 스스로 녹아서 작아지기 때문에",
+        "물이 얼면서 무게가 2배로 무거워지기 때문에"
+      ],
+      "answer": "2번 (물이 얼어 얼음이 되면서 부피가 늘어나기 때문에)",
+      "explanation": "물이 얼어 얼음이 되면 부피가 약 10% 정도 늘어나며 바깥쪽으로 강한 힘을 냅니다. 그래서 페트병을 냉동실에 얼릴 때는 위쪽에 여유 공간을 남겨 두어야 안전해요."
+    }
+  ]
+}

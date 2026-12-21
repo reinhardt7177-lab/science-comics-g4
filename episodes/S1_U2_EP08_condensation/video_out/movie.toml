@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S1_U2_EP08 (무인도에서 물 만들기! 응결과 물의 소중함)
+schema_version = 1
+title = "S1_U2_EP08 - 무인도에서 물 만들기! 응결과 물의 소중함"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai sunlit atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Warm golden afternoon sunlight with luminous cyan science effect ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic warm rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit outdoor terrace table, fresh crystal-clear dew droplets glisten and shimmer softly on the cold outside surface of the tall iced glass cup as warm sunbeams sparkle gently through green leaves behind them; Haru blinks puzzled looking closely at the wet glass while Seoyun smiles knowingly. Crisp 2D anime style, no extra objects, no text."
+framing = "Sunny Outdoor Cafe Table Cold-Cup Close-Up"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime beach fantasy motion with locked camera. On the sunlit tropical emerald island beach, turquoise ocean waves shimmer gently and palm fronds sway softly in the sea breeze; hovering above the white sand, Komi's glowing cyan condensation hologram sparkles as airy translucent vapor wisps gather onto the cool crystal surface forming gleaming sapphire water droplets while Haru and Seoyun watch in breathless awe. Crisp 2D anime style, no text."
+framing = "Tropical Deserted Island Portal Hero Cover Shot"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_08"
+action = "Calm, minimal, physically rock-steady 2D feature anime science magic motion with locked camera. Inside the sunlit beach solar still basin, delicate shimmering golden vapor sparkles drift gently upward from the blue seawater onto the dipped underside of the clear plastic wrap beneath the small center pebble, where crystal-clear fresh water droplets gather and drip smoothly one by one into the center clean glass cup with tiny glistening ripples! Haru, Seoyun, and hovering Komi watch beaming with amazed starry eyes. Crisp 2D anime style, no extra objects, no text."
+framing = "Solar Still Evaporation-to-Condensation Macro Magic"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_04_panel_09"
+action = "Calm, minimal, physically rock-steady 2D feature anime beach celebration motion with locked camera. On the sunlit tropical island beach under gently swaying palm leaves and shimmering turquoise waves, Haru holds up his sparkling glass of pure fresh water beaming happily, Seoyun claps joyfully with her hair fluttering softly in the sea breeze, and hovering Komi bobs cheering with twinkling golden and sky-blue star sparkles! Crisp 2D anime style, no extra objects, no text."
+framing = "Pure Fresh Water Victory Taste on Sunny Beach"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun", "Komi"]

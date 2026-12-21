@@ -1,0 +1,320 @@
+{
+  "series_title": "교과서 코믹스: 초등 4학년 과학 탐험대",
+  "curriculum": "2022 개정 초등학교 과학과 교육과정 (3~4학년군 / 4학년)",
+  "total_episodes": 34,
+  "seasons": [
+    {
+      "season": 1,
+      "semester": "4학년 1학기",
+      "units": [
+        {
+          "unit_no": 1,
+          "unit_title": "자석의 이용",
+          "domain": "운동과 에너지",
+          "episodes": [
+            {
+              "id": "S1_U1_EP01",
+              "slug": "S1_U1_EP01_magnet",
+              "title": "철만 쏙쏙! 보이지 않는 자석의 손",
+              "key_concepts": ["자석에 붙는 물체(철)", "자석에 붙지 않는 물체(구리·알루미늄·플라스틱·나무)", "떨어져 있어도 작용하는 자기력"],
+              "status": "completed"
+            },
+            {
+              "id": "S1_U1_EP02",
+              "slug": "S1_U1_EP02_poles",
+              "title": "가장 센 힘은 끝부분! 자석의 극 비밀",
+              "key_concepts": ["자석의 극(N극, S극)", "양 끝에서 철을 당기는 힘이 가장 셈", "자석의 모양과 극의 위치"],
+              "status": "completed"
+            },
+            {
+              "id": "S1_U1_EP03",
+              "slug": "S1_U1_EP03_attract_repel",
+              "title": "밀고 당기는 마법! N극과 S극 대결",
+              "key_concepts": ["같은 극끼리 밀어냄(척력)", "다른 극끼리 끌어당김(인력)", "자기부상 원리"],
+              "status": "completed"
+            },
+            {
+              "id": "S1_U1_EP04",
+              "slug": "S1_U1_EP04_compass",
+              "title": "길을 잃었어! 나침반과 생활 속 자석 발명",
+              "key_concepts": ["나침반 바늘이 북쪽과 남쪽을 가리키는 이유", "자석이 나침반에 미치는 영향", "생활 속 자석 활용 장치 설계"],
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "unit_no": 2,
+          "unit_title": "물의 상태 변화",
+          "domain": "물질",
+          "episodes": [
+            {
+              "id": "S1_U2_EP05",
+              "slug": "S1_U2_EP05_water_states",
+              "title": "얼음·물·수증기! 물방울의 3단 변신",
+              "key_concepts": ["고체·액체·기체", "물의 세 가지 상태", "자연 속 물의 존재 형태"],
+              "status": "completed"
+            },
+            {
+              "id": "S1_U2_EP06",
+              "slug": "S1_U2_EP06_freeze_melt",
+              "title": "냉동실 페트병 폭발 사건! 얼 때와 녹을 때",
+              "key_concepts": ["물이 얼 때 부피 증가·무게 불변", "얼음이 녹을 때 부피 감소·무게 불변"],
+              "status": "completed"
+            },
+            {
+              "id": "S1_U2_EP07",
+              "slug": "S1_U2_EP07_evaporate_boil",
+              "title": "사라진 웅덩이의 비밀! 증발 vs 끓음",
+              "key_concepts": ["증발(물 표면에서 천천히 기체화)", "끓음(물 속과 표면에서 빠르게 기체화)", "공통점과 차이점"],
+              "status": "completed"
+            },
+            {
+              "id": "S1_U2_EP08",
+              "slug": "S1_U2_EP08_condensation",
+              "title": "무인도에서 물 만들기! 응결과 물의 소중함",
+              "key_concepts": ["수증기의 응결", "물 부족 현상", "상태 변화를 이용해 물 얻는 장치"],
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "unit_no": 3,
+          "unit_title": "땅의 변화",
+          "domain": "지구와 우주",
+          "episodes": [
+            {
+              "id": "S1_U3_EP09",
+              "slug": "S1_U3_EP09_river_landforms",
+              "title": "강물이 조각한 지구! 침식·운반·퇴적",
+              "key_concepts": ["흐르는 물의 작용(침식·운반·퇴적)", "강 상류와 하류의 지형 특징"],
+              "status": "planned"
+            },
+            {
+              "id": "S1_U3_EP10",
+              "slug": "S1_U3_EP10_volcano",
+              "title": "부글부글 마그마 대폭발! 화산과 화성암",
+              "key_concepts": ["화산 활동 분출물(용암·화산재·화산가스·화산암석)", "화강암과 현무암 특징 비교"],
+              "status": "planned"
+            },
+            {
+              "id": "S1_U3_EP11",
+              "slug": "S1_U3_EP11_earthquake",
+              "title": "땅이 흔들린다! 지진의 원리와 안전 대피",
+              "key_concepts": ["지진 발생 원리", "지진 피해 사례", "상황별 올바른 지진 대피 요령"],
+              "status": "planned"
+            },
+            {
+              "id": "S1_U3_EP12",
+              "slug": "S1_U3_EP12_living_with_earth",
+              "title": "위험하지만 고마운 땅! 화산·지진과 공존하기",
+              "key_concepts": ["화산 활동의 이로움(온천·비옥한 토양·관광)", "재난 대비와 과학 기술"],
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "unit_no": 4,
+          "unit_title": "다양한 생물과 우리 생활",
+          "domain": "생명",
+          "episodes": [
+            {
+              "id": "S1_U4_EP13",
+              "slug": "S1_U4_EP13_fungi",
+              "title": "식물이 아니라고? 버섯과 곰팡이의 정체",
+              "key_concepts": ["균류(버섯·곰팡이)의 특징과 사는 환경", "식물과의 차이점"],
+              "status": "planned"
+            },
+            {
+              "id": "S1_U4_EP14",
+              "slug": "S1_U4_EP14_protists",
+              "title": "물방울 속 작은 우주! 해캄과 짚신벌레",
+              "key_concepts": ["현미경 사용법", "원생생물(해캄·짚신벌레)의 생김새와 특징"],
+              "status": "planned"
+            },
+            {
+              "id": "S1_U4_EP15",
+              "slug": "S1_U4_EP15_bacteria",
+              "title": "눈에 안 보이는 초능력자! 세균의 두 얼굴",
+              "key_concepts": ["세균의 크기와 모양", "이로운 세균(발효·분해)과 해로운 세균(질병)"],
+              "status": "planned"
+            },
+            {
+              "id": "S1_U4_EP16",
+              "slug": "S1_U4_EP16_biotech",
+              "title": "미생물이 만드는 미래! 첨단 생명과학",
+              "key_concepts": ["생물 다양성의 가치", "생명과학 기술의 우리 생활 활용"],
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "semester": "4학년 2학기",
+      "units": [
+        {
+          "unit_no": 1,
+          "unit_title": "밤하늘 관찰",
+          "domain": "지구와 우주",
+          "episodes": [
+            {
+              "id": "S2_U1_EP17",
+              "slug": "S2_U1_EP17_moon_phases",
+              "title": "달토끼는 어디에? 달의 표면과 모양 변화",
+              "key_concepts": ["달 표면(운석 구덩이·달의 바다)", "초승달·상현달·보름달·하현달·그믐달"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U1_EP18",
+              "slug": "S2_U1_EP18_solar_system",
+              "title": "태양계 행성 대탐험! 수금지화목토천해",
+              "key_concepts": ["태양의 역할", "태양계 8개 행성의 크기·거리·특징 비교"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U1_EP19",
+              "slug": "S2_U1_EP19_constellations",
+              "title": "별을 이으면 이야기가! 별과 별자리",
+              "key_concepts": ["스스로 빛나는 별과 반사하는 행성", "별자리의 유래와 관찰"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U1_EP20",
+              "slug": "S2_U1_EP20_polaris",
+              "title": "밤하늘의 나침반! 북극성 찾기 대작전",
+              "key_concepts": ["북두칠성과 카시오페이아자리", "북극성을 이용해 북쪽 방향 찾기"],
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "unit_no": 2,
+          "unit_title": "생물과 환경",
+          "domain": "생명",
+          "episodes": [
+            {
+              "id": "S2_U2_EP21",
+              "slug": "S2_U2_EP21_ecosystem",
+              "title": "숲속은 거대한 팀워크! 생태계 구성 요소",
+              "key_concepts": ["생물 요소(생산자·소비자·분해자)", "비생물 요소(햇빛·물·온도·공기·흙)"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U2_EP22",
+              "slug": "S2_U2_EP22_food_web",
+              "title": "먹고 먹히는 연결망! 먹이사슬과 먹이그물",
+              "key_concepts": ["먹이사슬과 먹이그물", "생태계 평형의 원리"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U2_EP23",
+              "slug": "S2_U2_EP23_adaptation",
+              "title": "사막 여우와 북극 여우! 환경과 생물의 적응",
+              "key_concepts": ["환경 요인이 생물에 미치는 영향", "환경에 적응한 동식물의 특징"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U2_EP24",
+              "slug": "S2_U2_EP24_conservation",
+              "title": "생태계 SOS! 환경 오염과 생물 보전",
+              "key_concepts": ["인간 활동과 환경 오염", "생태계 보전을 위한 실천 방법"],
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "unit_no": 3,
+          "unit_title": "여러 가지 기체",
+          "domain": "물질",
+          "episodes": [
+            {
+              "id": "S2_U3_EP25",
+              "slug": "S2_U3_EP25_o2_co2",
+              "title": "불을 키우는 산소 vs 불을 끄는 이산화탄소",
+              "key_concepts": ["산소의 발생과 성질", "이산화탄소의 발생과 성질(석회수 반응)"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U3_EP26",
+              "slug": "S2_U3_EP26_gas_temperature",
+              "title": "찌그러진 탁구공 부활! 온도와 기체 부피",
+              "key_concepts": ["온도가 높아지면 기체 부피 증가", "온도가 낮아지면 기체 부피 감소"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U3_EP27",
+              "slug": "S2_U3_EP27_gas_pressure",
+              "title": "주사기 속 투명 스프링! 압력과 기체 부피",
+              "key_concepts": ["압력이 커지면 기체 부피 감소", "압력이 작아지면 기체 부피 증가"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U3_EP28",
+              "slug": "S2_U3_EP28_gases_in_life",
+              "title": "공기 속 숨은 히어로들! 생활 속 기체 활용",
+              "key_concepts": ["질소·헬륨·산소·이산화탄소의 생활 속 이용"],
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "unit_no": 4,
+          "unit_title": "기후변화와 우리 생활",
+          "domain": "과학과 사회",
+          "episodes": [
+            {
+              "id": "S2_U4_EP29",
+              "slug": "S2_U4_EP29_melting_ice",
+              "title": "녹아내리는 빙하! 북극곰의 구조 신호",
+              "key_concepts": ["기후변화 현상(폭염·폭우·빙하 감소)", "지구온난화의 의미"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U4_EP30",
+              "slug": "S2_U4_EP30_greenhouse",
+              "title": "지구를 덮은 이불! 인간 활동과 온실가스",
+              "key_concepts": ["화석연료 사용과 온실가스 증가", "인간 활동과 기후변화의 관계"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U4_EP31",
+              "slug": "S2_U4_EP31_sea_level",
+              "title": "바다가 높아진다! 해수면 상승과 우리 생활",
+              "key_concepts": ["해수면 상승 원인(빙하 융해·해수 열팽창)", "기후변화가 생태계와 인류에 미치는 영향"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_U4_EP32",
+              "slug": "S2_U4_EP32_carbon_neutral",
+              "title": "푸른지구 지킴이 출동! 탄소 중립 실천 미션",
+              "key_concepts": ["기후변화 대응(완화와 적응)", "재생에너지와 일상 속 탄소 중립 실천"],
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "unit_no": 5,
+          "unit_title": "[보완] 감염병과 건강한 생활",
+          "domain": "과학과 사회",
+          "episodes": [
+            {
+              "id": "S2_SP01",
+              "slug": "S2_SP01_infectious_disease",
+              "title": "침입자 경보! 감염병은 어떻게 퍼질까?",
+              "key_concepts": ["감염병의 뜻과 전파 경로", "바이러스·세균과 면역"],
+              "status": "planned"
+            },
+            {
+              "id": "S2_SP02",
+              "slug": "S2_SP02_healthy_habits",
+              "title": "철벽 방어 작전! 손 씻기와 건강한 습관",
+              "key_concepts": ["감염병 예방 수칙", "건강한 생활 습관 실천"],
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

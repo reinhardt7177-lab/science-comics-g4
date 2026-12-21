@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S1_U1_EP03 (밀고 당기는 마법! N극과 S극 대결)
+schema_version = 1
+title = "S1_U1_EP03 - 밀고 당기는 마법! N극과 S극 대결"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai sunlit atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Warm golden afternoon sunlight with luminous cyan science effect ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic warm rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Smooth high-budget 2D anime motion. Haru pushes the red end of his bar magnet closer toward the facing red end of the magnet on top of the little wooden toy car; glowing cyan repulsion waves pulse between the two red ends and propel the toy car rolling swiftly forward across the sunlit wooden desk without touching, Haru beaming with wide amazed eyes."
+framing = "Dynamic Desk Action Shot"
+aspect = "16:9"
+duration = 5
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Smooth high-budget 2D anime science hologram animation. Floating robot Komi projects a luminous two-row hologram above the open textbook: in the top row two bar magnets with matching red ends push outward with pulsing cyan repulsion arcs; in the bottom row two bar magnets with red and blue ends snap together with warm golden attraction sparkles while Haru and Seoyun gaze in wonder."
+framing = "Hologram Dual-Force Showcase"
+aspect = "16:9"
+duration = 5
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_06"
+action = "Smooth high-budget 2D feature anime motion. Four ring magnets stacked on the upright wooden pencil float and gently bob up and down in mid-air with clear luminous cyan repulsion rings shimmering in the air gaps between them; Haru, Seoyun, and Komi watch with wide amazed eyes in warm afternoon sunbeams."
+framing = "Magical Levitation Macro Shot"
+aspect = "16:9"
+duration = 5
+model = "omni-1.2"
+characters = ["Haru", "Seoyun", "Komi"]
+
+[[scenes]]
+id = "scene_04_panel_08"
+action = "Smooth high-budget 2D feature anime hologram animation. A sleek futuristic Maglev bullet train glides smoothly forward hovering above a glowing translucent cyan holographic track in the middle of the sunlit science lab, shimmering blue magnetic lift waves rippling underneath while Haru, Seoyun, and Komi look on with sparkling eyes."
+framing = "Futuristic Maglev Hologram Wide Shot"
+aspect = "16:9"
+duration = 5
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]

@@ -1,0 +1,306 @@
+{
+  "episode_id": "S1_U1_EP02",
+  "slug": "S1_U1_EP02_poles",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "1단원. 자석의 이용",
+  "title": "가장 센 힘은 끝부분! 자석의 극 비밀",
+  "subtitle": "왜 자석 가운데는 비어 있고 양 끝에만 클립이 바글바글 붙을까?",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "자석에서 철로 된 물체를 끌어당기는 힘이 가장 센 두 부분을 '자석의 극'이라고 한다",
+    "막대자석, 말굽자석, 고리자석 등 모양이 달라도 모든 자석에는 N극과 S극 두 극이 있다",
+    "자석의 가운데 부분은 양 끝(극)보다 철을 끌어당기는 힘이 매우 약하다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Dynamic Desk Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "과학실 책상 위, 하루가 클립 한 통을 쏟은 접시에 막대자석을 푹 넣었다가 들어 올리자, 클립들이 자석 양 끝에만 포도송이처럼 주렁주렁 매달리고 가운데는 텅 비어 있다.",
+      "caption": "4학년 2반 과학실 | 자석의 극 대탐험!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 가운데는 텅 비었는데 양 끝에만 클립이 포도송이처럼 붙었어!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "주렁주렁!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Dynamic sunlit close-up inside a Korean elementary school science lab. Haru lifts a classic red-and-blue bar magnet straight up from a shallow tray full of shiny steel paperclips; thick grape-like clusters of steel paperclips dangle heavily from BOTH outer ends of the bar magnet while the middle section of the magnet is completely bare. Haru leans in wide-eyed with amazement, Seoyun observing beside him with her sky-blue notebook.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth 2D feature anime motion. Haru lifts the red-and-blue bar magnet slowly upward out of the tray of steel paperclips; heavy clusters of paperclips cling and sway gently at both ends of the bar magnet while the middle remains bare, golden sunlit dust motes floating softly.",
+      "narration_ko": "클립이 가득한 접시에 막대자석을 넣었다 빼 보니, 신기하게도 양 끝에만 클립이 주렁주렁 매달렸어요!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Comedic Misconception Medium Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루가 '이 자석 불량품인가 봐! 가운데 페인트가 덜 칠해져서 힘이 빠진 거 아냐?' 하고 엉뚱한 추측을 던지고, 서윤이가 어이없다는 듯 웃는다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "이 자석 불량품인가 봐! 가운데만 자석 힘이 고장 났나?",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "에이, 설마! 다른 자석들도 똑같은지 확인해 보면 알잖아.",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Cheerful comedic sunlit medium two-shot in a Korean elementary science lab. On the left, Haru squints skeptically inspecting the middle of the red-and-blue bar magnet up close as if looking for a crack; on the right, Seoyun smiles knowingly pointing toward a wooden science tray holding a U-shaped horseshoe magnet and a round ring magnet.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Magical Pop-Up Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 띠링! 하며 나타나 자석의 양 끝에서 푸른색·붉은색 에너지가 가장 강하게 뿜어져 나오는 홀로그램을 띄워 '자석의 극' 개념을 소개한다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "불량품 아니야! 철을 가장 세게 당기는 두 끝부분을 '자석의 극'이라고 해!",
+          "position": "top-center",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "띠링~!", "position": "mid-right", "angle": 10 },
+      "image_prompt": "Bright cinematic 2D anime shot in the sunlit science lab. Komi hovers excitedly in the center projecting a glowing translucent holographic aura over a red-and-blue bar magnet: intense radiant energy waves concentrate brightly at both ends while the center stays calm and dim. Haru and Seoyun watch with illuminated amazed faces.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth 2D feature anime science visualization. Komi floats happily projecting a glowing holographic field around the bar magnet; bright energy rings pulse intensely at both ends of the magnet while the center glows faintly, Haru and Seoyun watching in awe.",
+      "narration_ko": "불량품이 아니에요! 자석에서 철을 끌어당기는 힘이 가장 센 두 부분을 바로 자석의 극이라고 한답니다."
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Overhead Experiment Grid Shot",
+      "characters": ["서윤"],
+      "scene_summary_ko": "서윤이가 막대자석의 5개 지점(왼쪽 끝, 왼쪽 중간, 정가운데, 오른쪽 중간, 오른쪽 끝)에 클립을 하나씩 매달아 길이를 비교하는 정밀 실험을 한다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "부분별로 클립이 몇 개나 이어 붙는지 직접 세어 보자!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Clean cinematic side-angle science experiment shot on a sunlit wooden lab table. Seoyun carefully holds a red-and-blue bar magnet horizontally while hanging vertical chains of steel paperclips along five points of the magnet: long chains of 5-6 paperclips hang from the far left and far right ends, short chains of 1-2 hang near the inner spots, and zero paperclips hang from the very center.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Dramatic Close-Up Reveal",
+      "characters": ["하루", "코미"],
+      "scene_summary_ko": "하루가 말굽자석을 클립 접시에 넣어 보자 역시 U자 양 끝에만 클립이 바글바글 붙는다! '말굽자석도 끝부분 두 군데네!'",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "오!! 말굽자석도 휘어진 가운데 말고 양 끝 두 군데에만 몰려 붙네!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "촥촥!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Energetic sunlit close-up in the science lab. Haru lifts a classic U-shaped red-and-blue horseshoe magnet from a dish of steel paperclips; thick bundles of paperclips cling to both tips of the U-shape while the curved arch remains completely bare, glowing subtle cyan energy arcs sparkling at both tips, tiny Komi cheering beside Haru.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth 2D feature anime close-up. Haru lifts the red-and-blue horseshoe magnet upward; steel paperclips leap and cluster onto both U-shaped tips with tiny cyan energy sparkles while the curved arch stays bare, Komi bobbing excitedly beside Haru.",
+      "narration_ko": "말굽자석도 마찬가지예요! 둥글게 휘어진 가운데가 아니라 양쪽 끝부분 두 곳에 클립이 잔뜩 붙었네요."
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Curious Puzzle Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하루가 동그란 도넛 모양 '고리자석'을 집어 들며 헷갈려 한다. '잠깐, 동그란 고리자석은 끝부분이 없는데 극이 어디 있어?!'",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "잠깐! 이 동그란 고리자석은 끝이 없는데... 극이 어디에 있어?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "좋은 질문이야! 고리자석도 클립에 대보면 바로 답이 나올걸?",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Engaging sunlit two-shot in the science lab. Haru holds up a round donut-shaped ring magnet peering through its center hole with comical puzzlement, while Seoyun smiles encouragingly pointing down toward the tray of steel paperclips on the table.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Macro Discovery Shot",
+      "characters": ["하루", "코미"],
+      "scene_summary_ko": "고리자석을 클립 접시에 굴려 보니, 둥근 옆면이 아니라 평평한 '윗면과 아랫면'에 클립이 잔뜩 붙었다! 코미가 위·아래 두 면을 반짝 표시해 준다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "정답! 고리자석은 평평한 윗면과 아랫면이 바로 두 개의 극이야!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "반짝!", "position": "mid-left", "angle": -12 },
+      "image_prompt": "Macro cinematic 2D anime close-up of a round donut-shaped ring magnet held sideways in Haru's fingers: steel paperclips cling thickly to the flat top face and flat bottom face of the ring magnet with soft glowing cyan highlights, while the rounded outer rim has almost no clips. Komi hovers proudly next to it pointing with its little robot arm.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Comic Shock Reaction",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "하루가 '그럼 막대자석을 반으로 똑 부러뜨리면 N극만 있는 자석이 생기나?' 하고 묻자, 코미가 홀로그램으로 자석을 반 쪼개도 즉시 새 N극·S극이 생기는 마법을 보여준다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "그럼 자석을 반으로 쪼개면 빨간 극만 따로 떼어낼 수 있겠다!",
+          "position": "top-left",
+          "tail": "down-left"
+        },
+        {
+          "speaker": "코미",
+          "text": "땡! 아무리 잘게 쪼개도 각각의 조각에 다시 두 극이 생겨나!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "뿅뿅!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Magical science hologram shot in the sunlit science lab. Komi projects a glowing translucent hologram in mid-air showing one red-and-blue bar magnet splitting cleanly into two smaller bar magnets, and BOTH smaller pieces instantly glowing half-red and half-blue with two poles each. Haru stares in wide-eyed comedic shock on the left while Seoyun takes notes happily.",
+      "video_scene": true,
+      "video_duration": 5,
+      "motion_prompt": "Smooth 2D feature anime hologram animation. Komi projects a glowing translucent hologram of a red-and-blue bar magnet splitting in half; instantly both halves illuminate into complete red-and-blue mini magnets with sparkling energy rings, while Haru reacts with wide amazed eyes.",
+      "narration_ko": "자석을 반으로 쪼개도 한쪽 극만 남지 않아요! 조각마다 다시 두 개의 극이 새로 생긴답니다."
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Classroom Mission Action Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "과학실 정리 시간! 바닥에 흩어진 철 클립 50개를 10초 안에 누가 더 많이 줍나 대결이 벌어졌다. 하루가 막대자석 가운데로 쓸다 실패하고, 곧장 자석의 '극' 전략을 떠올린다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "10초 클립 쓸어 담기 대결! 막대자석 양 끝 극으로 싹쓸이해 주지!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "휘리릭!", "position": "bottom-right", "angle": -12 },
+      "image_prompt": "Dynamic energetic action shot across a sunlit wooden science lab table covered in dozens of scattered steel paperclips. Haru swoops a red-and-blue bar magnet tilted cleverly so its strong pole tip sweeps up a huge sparkling trail of paperclips into a glass jar, while Seoyun races alongside with a horseshoe magnet laughing competitively.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Victory Comedic Two-Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "서윤이가 말굽자석의 두 극을 한꺼번에 대서 2배 속도로 클립을 싹쓸이해 승리! 하루가 말굽자석의 두 극 시너지에 감탄하며 웃는다.",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "말굽자석은 두 극이 나란히 모여 있어서 한 번에 두 배로 붙지롱!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와, 말굽자석 모양에 그런 비밀이 있었구나!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "대승리!", "position": "mid-left", "angle": -8 },
+      "image_prompt": "Joyful comedic sunlit medium shot in the science lab. Seoyun holds up her red-and-blue horseshoe magnet loaded with a huge double cluster of paperclips smiling triumphantly on the left, Haru applauds amazed holding his bar magnet on the right, and Komi floats cheering with glowing crescent eyes between them.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Warm Summary Chalkboard Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 막대·말굽·고리자석 3종을 나란히 띄워 각 자석의 극 위치가 빛나는 정리 장면을 보여준다.",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "기억해! 모양이 달라도 모든 자석에는 힘이 가장 센 '두 개의 극'이 있어!",
+          "position": "top-center",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Clean luminous sunlit science illustration shot inside the classroom. Komi floats cheerfully in the center displaying three magnets neatly in mid-air hologram light — a bar magnet, a U-shaped horseshoe magnet, and a round ring magnet — with soft glowing cyan stars highlighting the two pole regions on each magnet, Haru and Seoyun giving happy thumbs-up below.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Sunset Cliffhanger Ending Shot",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을빛 과학실 창가, 하루가 막대자석 두 개를 빨간색 끝끼리 가까이 대자 자석이 '홱!' 하고 서로 밀어내며 책상 위를 미끄러진다! 다음 화 예고 연결.",
+      "caption": "다음 화 예고: 밀고 당기는 마법! N극과 S극 대결",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어억?! 자석 두 개를 가까이 댔는데 왜 서로 밀어내고 도망가?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후, 다음 화엔 같은 극과 다른 극의 밀고 당기는 대결을 펼쳐 보자!",
+          "position": "top-right",
+          "tail": "down-left"
+        }
+      ],
+      "sfx": { "text": "홱~!", "position": "mid-left", "angle": -14 },
+      "image_prompt": "Warm golden-hour sunset cinematic anime ending shot by the large science lab window. Haru pushes the red end of one bar magnet toward the red end of a second bar magnet on the sunlit table, and bright glowing cyan repulsion shockwaves push the second magnet sliding backward away across the desk! Haru jumps back in comical surprise while Seoyun laughs and Komi winks excitedly in golden sunset rim light.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "자석에서 철로 된 물체를 끌어당기는 힘이 가장 센 두 부분을 '자석의 극(N극, S극)'이라고 합니다.",
+    "막대자석과 말굽자석은 양 끝부분이 극이고, 고리자석은 평평한 윗면과 아랫면이 극입니다.",
+    "자석은 모양이 달라도, 심지어 반으로 쪼개져도 언제나 두 개의 극을 가집니다."
+  ],
+  "quiz": [
+    {
+      "question": "막대자석을 철 클립이 가득한 접시에 넣었다가 들어 올렸을 때, 클립이 가장 많이 붙는 곳은 어디인가요?",
+      "context": "과학실에서 하루가 막대자석을 들어 올리자 클립이 포도송이처럼 주렁주렁 매달렸고, 서윤이가 5군데 지점별로 클립 길이를 직접 비교해 보았어요.",
+      "options": [
+        "막대자석의 정가운데 부분",
+        "막대자석의 양 끝부분(자석의 극)",
+        "막대자석 전체에 똑같은 개수로 붙는다",
+        "빨간색 쪽에만 붙고 파란색 쪽에는 안 붙는다"
+      ],
+      "answer": "2번 (막대자석의 양 끝부분(자석의 극))",
+      "explanation": "자석에서 철을 끌어당기는 힘이 가장 센 두 부분을 '자석의 극(N극, S극)'이라고 합니다. 막대자석은 양 끝부분이 극이라 클립이 가장 많이 붙고, 가운데 부분은 힘이 매우 약해 거의 붙지 않아요."
+    },
+    {
+      "question": "둥근 도넛 모양의 고리자석에서 자석의 극(힘이 가장 센 두 곳)은 어디에 있나요?",
+      "context": "하루는 동그란 고리자석 구멍을 눈앞에 대고 '끝부분이 없는데 극이 어디 있지?' 하고 고민했지만, 클립 접시에 굴려 보니 정답이 딱 나타났어요!",
+      "options": [
+        "고리자석은 동그래서 극이 없다",
+        "둥근 바깥쪽 옆면 한 군데에만 있다",
+        "평평한 윗면과 아랫면에 각각 하나씩 있다",
+        "가운데 뚫린 구멍 안에만 있다"
+      ],
+      "answer": "3번 (평평한 윗면과 아랫면에 각각 하나씩 있다)",
+      "explanation": "자석은 모양이 달라도 언제나 N극과 S극 두 개의 극을 가집니다. 도넛 모양의 고리자석은 둥근 옆면이 아니라 납작하고 평평한 윗면과 아랫면이 각각 자석의 극이에요."
+    },
+    {
+      "question": "서윤이가 10초 클립 줍기 대결에서 말굽자석으로 빠르게 많은 클립을 주울 수 있었던 까닭은 무엇인가요?",
+      "context": "10초 동안 책상 위 클립을 누가 더 많이 줍나 대결했을 때, 막대자석을 쓴 하루보다 말굽자석을 쓴 서윤이가 훨씬 빠르게 클립을 쓸어 담았어요.",
+      "options": [
+        "말굽자석은 두 개의 극이 나란히 가까이 모여 있어 함께 끌어당기기 때문에",
+        "말굽자석에는 극이 4개나 있기 때문에",
+        "말굽자석은 둥근 가운데 부분의 힘이 제일 세기 때문에",
+        "말굽자석은 플라스틱까지 다 붙기 때문에"
+      ],
+      "answer": "1번 (말굽자석은 두 개의 극이 나란히 가까이 모여 있어 함께 끌어당기기 때문에)",
+      "explanation": "말굽자석은 막대자석을 U자 모양으로 구부려 놓은 자석이에요. 힘이 가장 센 두 개의 극(N극과 S극)이 한쪽 방향으로 나란히 모여 있어서, 물체를 두 배로 힘차게 끌어당길 수 있답니다."
+    }
+  ]
+}

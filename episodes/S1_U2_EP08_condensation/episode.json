@@ -1,0 +1,305 @@
+{
+  "episode_id": "S1_U2_EP08",
+  "slug": "S1_U2_EP08_condensation",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 물의 상태 변화",
+  "title": "무인도에서 물 만들기! 응결과 물의 소중함",
+  "subtitle": "차가운 컵 밖 물방울의 정체는? 바닷물로 마실 물 만드는 생존 과학!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "응결은 공기 중 기체 상태의 수증기가 차가운 물체 표면을 만나 액체 상태의 물방울로 변하는 현상이다",
+    "차가운 컵 바깥에 맺히는 물방울, 목욕탕 거울 김 서림, 풀잎의 새벽 이슬, 안개는 모두 응결 현상이다",
+    "물의 증발과 응결 원리를 이용하면 바닷물에서 깨끗한 마실 물을 얻을 수 있으며, 소중한 물을 아껴 써야 한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny Outdoor Cafe Table Cold-Cup Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 따스한 공원 야외 테라스 테이블! 하루가 차가운 얼음물 컵 바깥에 송글송글 맺힌 물방울을 휴지로 닦아 보지만 금방 또 맺히자 '어?! 컵에 눈에 안 보이는 구멍이 뚫렸나?!' 놀란다.",
+      "caption": "화창한 야외 테라스 | 컵이 새는 걸까?!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 닦아도 닦아도 얼음 컵 바깥에 물방울이 또 생겨! 컵이 새나 봐!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "송글송글~", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Vibrant sunlit OUTDOOR cafe terrace wooden table close-up under a striped pastel awning and green park trees! Sitting in the foreground is a tall clear glass cup packed with sparkling ice cubes and chilled water, its cold outer glass surface glistening with crystal-clear beaded dew water droplets catching bright afternoon sunbeams! Haru (left) leans close wiping a droplet with a tissue in funny wide-eyed confusion, while Seoyun (right) smiles knowingly resting her chin on her hand.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor motion with locked camera. On the sunlit outdoor terrace table, fresh crystal-clear dew droplets glisten and shimmer softly on the cold outside surface of the tall iced glass cup as warm sunbeams sparkle gently through green leaves behind them; Haru blinks puzzled looking closely at the wet glass while Seoyun smiles knowingly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "닦아도 닦아도 차가운 얼음 컵 바깥에 송글송글 맺히는 물방울! 정말 컵에 구멍이 나서 물이 새는 걸까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Red Berry-Juice Proof Outdoor Camping Table",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "서윤이가 빨간 딸기 주스(빨간 색소 얼음물)를 투명 컵에 담아 확인! 컵 안은 빨간데 컵 바깥에 맺힌 물방울은 100% 투명한 맑은 물! 컵이 새는 게 아니라 공기 중 수증기가 변한 증거다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "봐! 안에 빨간 주스를 넣었는데 바깥 물방울은 투명해! 컵이 새는 게 아니야!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와!! 진짜 투명한 물이네?! 그럼 이 물방울은 대체 어디서 온 거야?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "깜짝!!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Crisp sunlit OUTDOOR picnic camping table medium close-up beneath sunny green garden pergola! In the center foreground sits a tall clear glass cup filled with vibrant bright RED strawberry juice and clinking ice cubes; on the cold OUTSIDE surface of the glass, crystal-clear COLORLESS transparent water droplets bead up brightly (clearly clear white/transparent droplets, NOT red!). Seoyun (right) gently touches a clear droplet on her fingertip holding it up smiling proudly, while Haru (left) stares wide-eyed amazed!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Tropical Deserted Island Portal Hero Cover Shot",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 야외에서 빛나는 포털을 열어 하루·서윤이를 에메랄드빛 무인도 해변으로 워프시킨다! 하늘 위로 공기 중 투명 수증기가 차가운 표면과 만나 물방울로 변하는 '응결' 원리 홀로그램이 환상적으로 펼쳐진다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "공기 속 투명 수증기가 차가운 곳을 만나 물방울로 변하는 게 바로 '응결'이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "워프!!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli TROPICAL DESERTED ISLAND BEACH wide shot! Standing barefoot/in sneakers on sparkling white coral sand beside crystal turquoise ocean waves, swaying palm trees, and a vast vivid summer blue sky with towering white clouds, Haru (bottom-left, amazed excited pose), Seoyun (bottom-right, sparkling eyes), and hovering robot mascot Komi (upper-right-center) gaze at a dazzling luminous circular cyan science hologram hovering above the sunny beach: faint glowing airy vapor sparkles drift inward toward a cool shimmering blue crystal surface and condense magically into big gleaming glossy sapphire water droplets! Open blue sky at top-left.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime beach fantasy motion with locked camera. On the sunlit tropical emerald island beach, turquoise ocean waves shimmer gently and palm fronds sway softly in the sea breeze; hovering above the white sand, Komi's glowing cyan condensation hologram sparkles as airy translucent vapor wisps gather onto the cool crystal surface forming gleaming sapphire water droplets while Haru and Seoyun watch in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "눈에 보이지 않던 공기 속 기체 수증기가 차가운 물체 표면을 만나면 다시 액체 물방울로 변하는 '응결'이 일어나요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Morning Dewy Forest Meadow Macro-Depth Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "이른 아침 햇살이 쏟아지는 초록 숲속 풀밭! 하루와 서윤이가 풀잎 끝마다 보석처럼 송글송글 맺힌 새벽 이슬을 가까이 들여다보며 자연 속 응결의 아름다움에 감탄한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 풀잎마다 다이아몬드처럼 반짝이는 아침 이슬도 '응결'이었구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Magical sunlit EARLY MORNING FOREST MEADOW low-angle macro-depth shot with golden sunrise god-rays streaming through lush emerald forest trees! In the lush green foreground grass blades, giant crystal-clear shimmering morning dewdrops sparkle like diamonds catching the golden sunrise light! Crouching side by side in the dewy meadow, Haru (left) peers closely at a giant dewdrop on a leaf with starry-eyed wonder while Seoyun (right) smiles warmly sketching in her notebook!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Misty Mountain Overlook & Bathroom Mirror Split",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "안개가 신비롭게 피어오르는 아침 산길 전망대! 코미가 산속 안개와 따뜻한 목욕탕 거울에 뿌옇게 서리는 김 모두 수증기가 식어 변한 '응결'이라는 걸 한눈에 보여 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "아침 산속 안개랑 따뜻한 목욕탕 거울에 뿌옇게 서리는 김도 모두 응결이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Dreamy atmospheric MORNING MOUNTAIN OVERLOOK wooden deck shot high above lush green pine mountain valleys blanketed in soft flowing ribbons of pearly white morning mist under a cool pale-blue sunrise sky! Leaning joyfully along the wooden overlook rail, Haru (left) and Seoyun (right) marvel at the misty valley while hovering Komi (upper-right) projects a small crisp glowing cyan bubble showing a cute foggy bathroom mirror with a happy smiley face drawn on the condensed droplets!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Deserted Island Salty Sea Survival Challenge",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "다시 눈부신 무인도 해변! 목이 마른 하루가 '바닷물은 너무 짜서 못 마시는데 무인도에서 어떻게 깨끗한 물을 만들지?!' 고민하자, 서윤이가 '증발과 응결을 합치면 돼!' 반짝 아이디어를 낸다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "앗, 목말라! 사방이 바닷물뿐인데 무인도에서 마실 물을 어떻게 만들지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "걱정 마! 방금 배운 '증발'과 '응결'을 합치면 바닷물로 깨끗한 물을 만들 수 있어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "반짝!!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "Lively sunlit TROPICAL BEACH wide side-angle shot with sparkling turquoise ocean surf crashing gently on white sand behind them! Haru (left) wipes his forehead with a funny dramatic thirsty expression holding an empty canteen looking out at the salty blue sea, while Seoyun (right) raises one finger with a brilliant confident 'Eureka!' smile and Komi floats excitedly with a glowing lightbulb above its head!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "High-Angle Beach Solar Still Construction",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "무인도 모래사장 위 생존 발명 타임! 큰 투명 대야에 바닷물을 붓고 한가운데 깨끗한 빈 컵을 놓은 뒤, 위를 투명 비닐 랩으로 덮고 정가운데 작은 조약돌을 살짝 올려 오목하게 만든다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "바닷물 대야 가운데 빈 컵을 놓고 비닐을 덮은 뒤, 가운데 조약돌을 살짝 올려!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "오목하게 내려오게 만드는 거구나! 좋아, 조약돌 세팅 완료!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Fresh elevated HIGH-ANGLE shot looking down onto bright white tropical beach sand under sunny palm shadows! Kneeling around a wide clear glass basin filled with shallow blue seawater (with a clean empty small glass cup standing dry right in the center of the seawater), Seoyun (right) stretches clear transparent plastic wrap tightly across the top rim of the wide basin while Haru (left) carefully places ONE small smooth grey beach pebble right in the exact center of the plastic wrap directly over the empty cup so the wrap dips gently inward like a shallow funnel!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Solar Still Evaporation-to-Condensation Macro Magic",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "뜨거운 태양 아래 기적이 일어난다!! 대야 속 바닷물에서 소금은 남고 순수한 물만 수증기로 증발 → 비닐 안쪽에 닿아 맑은 물방울로 응결 → 오목한 조약돌 아래로 모여 가운데 컵으로 똑똑 떨어진다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "바닷물만 증발해 비닐에 응결된 뒤, 맑은 물방울이 똑똑 컵으로 모이고 있어!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "똑똑~!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "Magical sunlit MACRO-FOCUSED side-view cut-away clarity shot on the sunny beach! Filling the bright foreground is the clear basin solar still under warm golden tropical sunlight: shimmering golden evaporation sparkles rise upward from the blue seawater at the bottom, condense into dozens of glistening crystal-clear water droplets clinging to the underside of the inward-sloping plastic wrap beneath the small center pebble, and roll down to drip cleanly drop-by-drop ('plip!') straight into the center clean glass cup now half-full of pure sparkling fresh water! Haru (left), Seoyun (right), and Komi (upper-right) peer closely around the solar still cheering with starry eyes!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime science magic motion with locked camera. Inside the sunlit beach solar still basin, delicate shimmering golden vapor sparkles drift gently upward from the blue seawater onto the dipped underside of the clear plastic wrap beneath the small center pebble, where crystal-clear fresh water droplets gather and drip smoothly one by one into the center clean glass cup with tiny glistening ripples! Haru, Seoyun, and hovering Komi watch beaming with amazed starry eyes. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "바닷물이 햇볕에 증발해 소금을 남기고, 비닐 안쪽에서 응결해 맑은 물방울이 되어 가운데 컵으로 똑똑 모였어요!"
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Pure Fresh Water Victory Taste on Sunny Beach",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "하루가 컵에 모인 맑은 물을 한 모금 마셔 보고 '우와!! 전혀 안 짜고 엄청 시원하고 깨끗한 물이야!! 과학 대성공!!' 외치며 서윤·코미와 환호한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 전혀 안 짜고 엄청 깨끗한 물이야!! 증발과 응결로 생존 대성공!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "꿀꺽! 만세!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "Joyful sunlit TROPICAL BEACH triumph shot under swaying palm trees and sparkling turquoise sea! Haru (left) holds up the sparkling clear glass cup of pure fresh water beaming with ecstatic starry eyes after taking a refreshing sip, Seoyun (right) claps joyfully grinning beside him, and hovering Komi zooms happily presenting two glowing sky-blue crystal water-drop explorer star badges surrounded by sparkling ocean sunbeams!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime beach celebration motion with locked camera. On the sunlit tropical island beach under gently swaying palm leaves and shimmering turquoise waves, Haru holds up his sparkling glass of pure fresh water beaming happily, Seoyun claps joyfully with her hair fluttering softly in the sea breeze, and hovering Komi bobs cheering with twinkling golden and sky-blue star sparkles! Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "증발과 응결의 원리로 소금기를 빼고 깨끗한 마실 물을 만들어 냈어요! 이제 물의 소중함도 꼭 기억해야겠죠?"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Water Conservation Heartwarming Park Fountain Shot",
+      "characters": ["서윤", "하루", "코미"],
+      "scene_summary_ko": "다시 돌아온 학교 앞 깨끗한 식수대! 하루가 양치 컵을 사용하고 수도꼭지를 꼭 잠그며 '깨끗한 물 한 방울 만드는 게 이렇게 귀한 줄 몰랐어! 물 아껴 쓸게!' 다짐한다.",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "맑은 물 한 컵이 얼마나 귀한지 알았어! 이제 수도꼭지도 꼭꼭 잠그고 아껴 쓸래!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "멋지다 하루야! 우리 모두의 지구를 위해 소중한 물을 아끼는 과학 탐험대가 되자!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "Warm heartwarming sunlit OUTDOOR SCHOOL GARDEN DRINKING FOUNTAIN / washstand shot surrounded by blooming flowerbeds and green trees! Haru (left) smiles proudly as he turns off a shiny silver faucet firmly so not a single extra drop wastes, holding a cute reusable blue cup in his other hand, while Seoyun (right) smiles warmly giving a thumbs-up and Komi floats happily beside a glistening sparkling water droplet heart shimmer!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Oceanfront Wooden Pier Summary Terrace",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "시원한 바다가 펼쳐진 나무 부두 전망대! 코미가 2단원 완결 3대 핵심 아이콘(① 차가운 컵 응결, ② 태양열 증발+응결 물 만들기, ③ 물 아껴 쓰기)을 띄우고 하루·서윤이 엄지척!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "2단원 완전 정복! 수증기가 물방울이 되는 '응결'과 소중한 물 아끼기 잊지 마!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR OCEANFRONT WOODEN PIER OVERLOOK summary illustration overlooking a sparkling sapphire ocean, distant sunlit island, and vivid blue summer sky with puffy white clouds (NO indoor classroom!). Floating Komi hovers cheerfully in upper-center (with plenty of sky headroom!), while Haru (bottom-left) and Seoyun (bottom-right) smile brightly giving big thumbs-up! Floating across the lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear visual icons side by side: (1) a frosty iced glass cup with sparkling outside condensation dewdrops, (2) the beach solar still basin dripping pure water into a center cup, and (3) a sparkling blue water drop cradled gently above a closed faucet representing water conservation!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunset Canyon River Valley Unit-3 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "주황빛 노을이 장엄하게 물든 강가 협곡 절벽 전망대! 굽이쳐 흐르는 강물이 깎아 놓은 멋진 지층과 둥글둥글한 자갈밭을 바라보며 3단원 '땅의 변화(EP09 침식·운반·퇴적)'를 힘차게 예고한다!",
+      "caption": "다음 3단원 예고: 강물이 조각한 지구! 침식·운반·퇴적",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 저 강물 옆에 깎인 절벽이랑 둥글둥글한 자갈밭은 어떻게 만들어진 거지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후! 다음 3단원에선 흐르는 강물과 화산·지진이 빚은 '땅의 변화'를 탐험하자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking cinematic Makoto Shinkai golden-hour sunset OUTDOOR RIVER CANYON OVERLOOK wide shot! Standing along a scenic wooden cliffside trail overlooking a majestic winding golden-lit river carving through dramatic layered rocky canyon cliffs and smooth pebble riverbanks glowing orange-gold in the setting sun: Haru (left) leans forward peering down at the dramatic canyon river fascinated, Seoyun (right) holds her sky-blue science notebook smiling excitedly, and floating Komi hovers right beside them winking mysteriously bathed in epic sunset sky clouds!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "응결은 공기 중 기체 상태의 수증기가 차가운 물체의 표면을 만나 액체 상태의 물방울로 변하는 현상입니다.",
+    "차가운 컵 바깥에 맺히는 물방울, 목욕탕 거울의 김 서림, 새벽 풀잎의 이슬, 안개는 모두 응결 현상의 예입니다.",
+    "증발과 응결의 원리를 이용하면 바닷물에서 깨끗한 마실 물을 얻을 수 있으며, 소중한 물을 아껴 쓰는 습관이 중요합니다."
+  ],
+  "quiz": [
+    {
+      "question": "빨간 딸기 주스와 얼음을 담은 투명한 유리컵 바깥에 '투명한 물방울'이 송글송글 맺혔습니다. 이 물방울은 어디에서 온 것일까요?",
+      "context": "서윤이가 빨간 주스 컵으로 보여 준 결정적 증거 실험을 떠올려 보세요!",
+      "options": [
+        "컵 안의 빨간 주스가 유리를 뚫고 새어 나온 것이다",
+        "공기 중의 기체 수증기가 차가운 컵 표면을 만나 식어 액체 물방울로 변한(응결) 것이다",
+        "얼음이 컵 바깥으로 순간 이동한 것이다",
+        "유리컵 자체가 햇볕에 녹아서 물이 된 것이다"
+      ],
+      "answer": "2번 (공기 중의 기체 수증기가 차가운 컵 표면을 만나 식어 액체 물방울로 변한(응결) 것이다)",
+      "explanation": "만약 컵이 샜다면 바깥 물방울도 빨간색이어야 하지만 투명한 물이 맺힙니다. 이는 눈에 보이지 않던 공기 속 수증기가 차가운 컵 표면을 만나 '응결'해 물방울이 되었기 때문이에요."
+    },
+    {
+      "question": "다음 중 기체 수증기가 액체 물방울로 변하는 '응결' 현상의 예가 아닌 것은 무엇인가요?",
+      "context": "새벽 풀밭, 아침 산길, 목욕탕 거울, 그리고 앞 화에서 배운 젖은 빨래를 비교해 보세요!",
+      "options": [
+        "이른 아침 풀잎 끝에 보석처럼 맺힌 이슬",
+        "따뜻한 물로 샤워할 때 차가운 목욕탕 거울에 뿌옇게 서리는 김",
+        "차가운 음료수 캔 바깥에 송글송글 맺히는 물방울",
+        "햇볕과 바람이 잘 드는 곳에 널어 둔 젖은 빨래가 마르는 현상"
+      ],
+      "answer": "4번 (햇볕과 바람이 잘 드는 곳에 널어 둔 젖은 빨래가 마르는 현상)",
+      "explanation": "이슬, 거울 김 서림, 차가운 캔의 물방울은 모두 수증기가 식어 물방울이 되는 '응결'이고, 젖은 빨래가 마르는 것은 물이 수증기로 날아가는 '증발'입니다."
+    },
+    {
+      "question": "하루와 서윤이가 무인도 해변에서 바닷물 대야에 비닐을 덮고 가운데 조약돌을 올려 깨끗한 마실 물을 얻었을 때, 이용한 두 가지 상태 변화는 무엇인가요?",
+      "context": "햇볕을 받아 바닷물이 위로 올라간 뒤, 비닐 안쪽에 닿아 맑은 물방울이 되어 컵으로 똑똑 떨어졌어요!",
+      "options": [
+        "증발과 응결",
+        "얼음과 녹음",
+        "자석의 척력과 인력",
+        "끓음과 폭발"
+      ],
+      "answer": "1번 (증발과 응결)",
+      "explanation": "태양열로 바닷물 속 순수한 물만 수증기로 '증발'해 올라간 뒤(소금은 아래에 남음), 비닐 안쪽에 닿아 식으면서 '응결'해 맑은 물방울이 되어 가운데 컵으로 모이는 원리입니다!"
+    }
+  ]
+}

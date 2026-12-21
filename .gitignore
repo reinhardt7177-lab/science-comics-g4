@@ -1,0 +1,12 @@
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Duplicate / raw production intermediates (kept locally, excluded from Git & web deploy)
+episodes/*/raw_panels/
+episodes/*/comic_out/*_webtoon.png
+episodes/*/video_out/*.mp4
+dist/
+.wrangler/
