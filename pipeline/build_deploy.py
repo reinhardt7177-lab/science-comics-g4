@@ -12,8 +12,8 @@ def build_dist() -> None:
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True, exist_ok=True)
 
-    # Root hub HTML (index.html + library.html so both / and /library.html work seamlessly)
-    for name in ("library.html", "index.html"):
+    # Root hub HTML & OG cover (index.html + library.html + og-cover.webp)
+    for name in ("library.html", "index.html", "og-cover.webp"):
         src = ROOT / name
         if src.exists():
             shutil.copy2(src, DIST / name)
