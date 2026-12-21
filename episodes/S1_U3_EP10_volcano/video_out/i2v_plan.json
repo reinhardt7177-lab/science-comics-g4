@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U3_EP10",
+  "title": "부글부글 마그마 대폭발! 화산과 화성암",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP10_volcano\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime coastal motion with locked camera. On the sunlit volcanic seashore, sparkling cobalt-blue ocean waves ripple gently beside dark basalt boulders as warm sea breeze moves Haru's and Seoyun's hair softly; Haru turns the porous dark basalt stone looking amazed while Seoyun smiles knowingly holding her magnifying glass. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "구멍이 뽕뽕 뚫린 검은 화산섬 돌, 현무암! 대체 어떤 뜨거운 사건이 이 돌을 만들었을까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP10_volcano\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime volcanic adventure motion with locked camera. On the sunlit volcano ridge overlook, golden steam drifts lazily from the distant peak crater and tall mountain grass sways in the breeze; hovering Komi's glowing cyan-amber volcano cross-section hologram shimmers softly with gently rising ember sparkles while Haru and Seoyun look on in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "땅속의 뜨거운 마그마가 지표를 뚫고 나오면 용암, 화산재, 화산가스, 화산암석으로 분출해요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP10_volcano\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime volcano vista motion with locked camera. From the safe distant wooden observatory deck, golden-lit billowing ash and steam clouds curl slowly upward from the far volcano peak while bright glowing orange lava ribbons shimmer gently on the dark distant slope; Haru adjusts his binoculars amazed, Seoyun watches smiling, and Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "멀리 안전한 전망대에서 보니 용암, 화산재, 화산가스, 화산암석이 하늘과 산비탈을 따라 분출하는 모습이 한눈에 보이네요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP10_volcano\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime island village motion with locked camera. Along the sunlit Jeju tangerine grove lane lined with dark porous basalt stone walls, bright green leaves sway gently and soft golden wind sparkles drift smoothly through the gaps of the sturdy stone wall; Haru smiles admiring the wall, Seoyun holds a bright orange tangerine beaming happily, and hovering Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "구멍이 많은 현무암으로 쌓은 돌담은 거센 바닷바람이 틈으로 빠져나가 태풍에도 쉽게 무너지지 않아요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

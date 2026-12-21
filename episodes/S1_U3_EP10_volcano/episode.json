@@ -1,0 +1,307 @@
+{
+  "episode_id": "S1_U3_EP10",
+  "slug": "S1_U3_EP10_volcano",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 땅의 변화",
+  "title": "부글부글 마그마 대폭발! 화산과 화성암",
+  "subtitle": "땅속 불덩이가 만든 검은 돌과 밝은 돌! 화산 분출물과 현무암·화강암의 비밀!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "화산이 분출할 때는 용암, 화산재, 화산가스, 화산암석 등이 나온다",
+    "현무암은 마그마(용암)가 지표면 밖에서 빠르게 식어 어둡고 알갱이가 작으며 구멍이 많다",
+    "화강암은 마그마가 땅속 깊은 곳에서 천천히 식어 밝고 알갱이가 크며 단단하다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny Jeju Black-Basalt Seashore Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "푸른 바다가 출렁이는 제주 검은 현무암 바닷가! 하루가 구멍이 뽕뽕 뚫린 검은 돌을 들어 보이며 '이 돌엔 왜 치즈처럼 구멍이 많지?' 놀란다.",
+      "caption": "푸른 화산섬 바닷가 | 구멍 뚫린 돌의 비밀!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 이 검은 돌엔 왜 치즈처럼 구멍이 뽕뽕 뚫려 있지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "뽕뽕~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT JEJU VOLCANIC SEASHORE LOCATION, LOW-ANGLE CLOSE-UP — DO NOT draw a classroom, riverbank, or forest! Sparkling cobalt-blue ocean waves crash gently beside dark charcoal volcanic basalt shoreline boulders under bright morning sun and distant rolling green coastal hills. Haru (left, crouching curiously) holds up a porous dark grey-black vesicular basalt rock with clearly visible tiny gas-bubble pores examining it wide-eyed, while Seoyun (right, crouching beside him holding her blue field notebook) smiles knowingly holding a small magnifying glass.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime coastal motion with locked camera. On the sunlit volcanic seashore, sparkling cobalt-blue ocean waves ripple gently beside dark basalt boulders as warm sea breeze moves Haru's and Seoyun's hair softly; Haru turns the porous dark basalt stone looking amazed while Seoyun smiles knowingly holding her magnifying glass. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "구멍이 뽕뽕 뚫린 검은 화산섬 돌, 현무암! 대체 어떤 뜨거운 사건이 이 돌을 만들었을까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Outdoor Park Baking-Soda Volcano Model High-Angle",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 좋은 야외 공원 나무 테이블! 서윤이가 찰흙 화산 모형 분화구에 식초를 붓자 붉은 거품 '용암'이 보글보글 흘러내리며 재미있는 화산 모형 실험 성공!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "가스가 밀어 올리면 용암이 나와!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "진짜 화산 폭발 같아!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "부글부글!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR PARK PICNIC TABLE LOCATION, ELEVATED HIGH-ANGLE SHOT — DO NOT draw a classroom or beach! Under sunny green park trees, a detailed clay volcano diorama model sits inside a wide stainless steel tray on a wooden picnic table; bright orange-red fizzy baking-soda foam erupts smoothly out of the crater and trickles down the clay slopes like mini lava! Seoyun (right) smiles holding a small clear beaker pouring vinegar gently, while Haru (left) leans forward beaming amazed with his hands clasped!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Volcanic Island Caldera Ridge Portal Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 야외에서 교과서 포털을 열어 거대한 활화산 분화구가 한눈에 펼쳐지는 웅장한 칼데라 능선 전망대로 워프! 마그마 방에서 용암·화산재·화산가스·화산암석까지 빛나는 홀로그램이 펼쳐진다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "땅속 '마그마'가 밖으로 터져 나오면 용암·화산재·화산가스·암석이 돼!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "우르르~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli MAJESTIC VOLCANIC CALDERA RIDGE OVERLOOK wide hero shot — COMPLETELY NEW OUTDOOR VOLCANO LOCATION, NO classroom! Standing on a sunlit breezy grassy crater overlook high above a dramatic soaring volcanic cone glowing softly at its summit crater amidst drifting golden-lit steam clouds and sweeping emerald volcanic ridges under a vivid cobalt-blue sky with towering sunlit clouds: Haru (bottom-left, amazed adventurous pose), Seoyun (bottom-right, sparkling eyes), and hovering cute robot mascot Komi (upper-right) gaze at a dazzling glowing translucent cyan-and-amber volcano cutaway hologram rising from an open textbook on the mossy ledge showing a deep glowing magma chamber rising upward through a conduit erupting glowing lava, swirling ash plumes, gas puffs, and flying rocks! Generous clear sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime volcanic adventure motion with locked camera. On the sunlit volcano ridge overlook, golden steam drifts lazily from the distant peak crater and tall mountain grass sways in the breeze; hovering Komi's glowing cyan-amber volcano cross-section hologram shimmers softly with gently rising ember sparkles while Haru and Seoyun look on in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "땅속의 뜨거운 마그마가 지표를 뚫고 나오면 용암, 화산재, 화산가스, 화산암석으로 분출해요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Underground Glowing Magma Chamber Bubble Cutaway",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 특수 내열 투명 버블을 타고 땅속 깊은 곳으로 쏙! 암석이 녹은 뜨거운 '마그마'가 지하 동굴 방에 모여 부글거리다 틈을 따라 위로 올라가는 장엄한 장면!",
+      "caption": "지하 깊은 곳 | 마그마 방 탐험!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "땅속에선 '마그마', 밖으로 흘러나오면 '용암'이라고 부르는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "꿀렁꿀렁!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW DRAMATIC UNDERGROUND MAGMA CHAMBER FANTASY CUTAWAY — DO NOT draw an outdoor scene, ocean, or classroom! Deep beneath layered dark rocky earth strata, a breathtaking glowing subterranean cavern glows vividly with swirling bright amber-orange molten magma pooling inside a vast magma chamber and pushing upward through a narrow glowing central rock fissure with golden heat sparkles! Floating safely high in the upper-left inside a shimmering cool sky-blue transparent thermal-shield observation bubble, Haru and Seoyun marvel wide-eyed while cute Komi hovers right beside them pointing downward at the rising molten magma.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Safe Distance Observatory Volcano Eruption Panorama",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "안전한 멀리 하늘 전망 데크에서 망원경으로 바라본 웅장한 화산 분출! 하늘 높이 솟는 화산재·화산가스 구름, 붉게 흐르는 용암 줄기, 날아오르는 화산암석까지 한눈에 포착!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "봐! 화산재·화산가스·붉은 용암·화산암석까지 모두 화산 분출물이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "쿠르르쾅!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "COMPLETELY NEW DISTANT SAFE MOUNTAIN OBSERVATORY DECK PANORAMA — DO NOT draw an underground cave or classroom! Viewed safely from far away across a wide deep turquoise crater valley behind a sturdy timber-and-glass viewing deck, a towering majestic stratovolcano erupts dramatically against a vivid golden-blue afternoon sky: a tall billowing sunlit ash-and-gas cloud rises gracefully upward, bright glowing ribbons of molten red-orange lava wind down the dark slopes, and a few glowing rock sparks arc near the distant summit! Haru (bottom-left) peers amazed holding binoculars, Seoyun (bottom-right) sketches excitedly in her blue notebook, and hovering Komi gestures proudly toward the distant volcano!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime volcano vista motion with locked camera. From the safe distant wooden observatory deck, golden-lit billowing ash and steam clouds curl slowly upward from the far volcano peak while bright glowing orange lava ribbons shimmer gently on the dark distant slope; Haru adjusts his binoculars amazed, Seoyun watches smiling, and Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "멀리 안전한 전망대에서 보니 용암, 화산재, 화산가스, 화산암석이 하늘과 산비탈을 따라 분출하는 모습이 한눈에 보이네요!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Dramatic Hexagonal Black Basalt Sea-Cliff Columns",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "바다와 맞닿은 웅장한 육각형 검은 현무암 절벽(주상절리)! 지표면 밖에서 빠르게 식으면서 가스가 빠져나간 구멍이 뽕뽕 생기고 어두운 색이 되었다!",
+      "caption": "현무암 | 지표에서 빠르게 식은 돌",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "밖에서 빠르게 식으니까 알갱이가 작고, 가스가 빠져 구멍이 생겨!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "짜잔~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW DRAMATIC HEXAGONAL BLACK BASALT COLUMN SEA CLIFFS LOCATION, LOW-ANGLE WIDE SHOT — DO NOT draw a wooden deck, volcano peak, or classroom! Towering geometric charcoal-black hexagonal basalt lava columns plunge dramatically into sparkling emerald ocean surf beneath a crisp bright blue afternoon sky with white seagulls! Standing safely along a paved coastal boardwalk lookout, Seoyun (right) points upward at the towering dark rock columns explaining clearly while Haru (left) nods brightly holding a tiny porous dark basalt sample stone in his hand.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Bright Sunlit Alpine Granite Mountain Trail Wide Shot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "눈부신 햇살이 쏟아지는 밝고 웅장한 화강암 바위산 등산로! 땅속 깊은 곳에서 천천히 식어 밝은 색에 반짝이는 굵은 알갱이가 가득한 화강암 절벽을 발견한다!",
+      "caption": "화강암 | 땅속에서 천천히 식은 돌",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "와!! 여긴 바위가 엄청 하얗고 밝아! 반짝이는 알갱이도 큼직하네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "번쩍번쩍!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT KOREAN GRANITE MOUNTAIN PEAK TRAIL (like Bukhansan/Seoraksan), BRIGHT WIDE SHOT — DO NOT draw black basalt sea cliffs, ocean, or classroom! Massive majestic pale-white and light-grey sparkling granite cliffs and huge smooth pale boulders tower among vivid emerald Korean red pines under a luminous crystal-blue mountain sky! Standing happily on a clean sunlit stone hiking trail, Haru (left) touches a large sparkling pale-white granite boulder amazed by its big speckled crystals, while Seoyun (right) smiles warmly checking her trail guide.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sunlit Park Stone Bench Magnifying-Glass Rock Comparison",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 따스한 공원 돌 벤치 위 돋보기 클로즈업 비교! 어둡고 구멍 많은 현무암(빠르게 식음) vs 밝고 알갱이 굵은 화강암(천천히 식음)을 한눈에 딱 비교!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "현무암은 어둡고 구멍·작은 알갱이! 화강암은 밝고 굵은 알갱이!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "식는 속도가 색깔이랑 알갱이 크기를 결정하는 거구나!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "확대!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT BOTANICAL PARK STONE BENCH, CLEAR CLOSE-UP COMPARISON SHOT — DO NOT draw a hiking mountain trail, sea cliff, or classroom! Sun-dappled green garden bushes shimmer out of focus behind a clean pale stone park table where TWO distinct volcanic rock specimens sit neatly side by side: LEFT rock is dark charcoal-black porous vesicular BASALT with fine tiny texture and visible round gas holes; RIGHT rock is bright pale cream-white speckled GRANITE with visibly large glittering quartz/feldspar/black-mica crystals! Seoyun (right) holds a big crystal magnifying glass above the bright granite crystal speckles smiling proudly, while Haru (left) points excitedly comparing the two rocks.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Cozy Jeju Basalt Stone-Wall Tangerine Village Vista",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "주황빛 감귤이 탐스럽게 열린 제주 돌담 마을! 구멍 뚫린 검은 현무암 돌담이 거센 바닷바람은 통과시키고 돌담은 무너지지 않게 지켜 주는 멋진 생활 속 과학!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "구멍 뚫린 현무암 돌담은 강한 바닷바람을 통과시켜 쉽게 안 무너져!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "솔솔~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT JEJU TANGERINE ORCHARD & BLACK BASALT STONE-WALL VILLAGE LANE — DO NOT draw a park bench or classroom! Winding beside lush glossy green tangerine trees bursting with bright glowing orange Jeju tangerines under a clear sunny sky, traditional low rustic walls stacked from dark porous black basalt stones line a cozy coastal village lane overlooking distant blue ocean and green hills! Haru (left) grins admiring the airy stacked basalt stone wall, Seoyun (right) smiles holding a bright orange tangerine in delight, and hovering Komi floats cheerfully radiating tiny golden wind-flow sparkles gently slipping right through the stone wall gaps!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime island village motion with locked camera. Along the sunlit Jeju tangerine grove lane lined with dark porous basalt stone walls, bright green leaves sway gently and soft golden wind sparkles drift smoothly through the gaps of the sturdy stone wall; Haru smiles admiring the wall, Seoyun holds a bright orange tangerine beaming happily, and hovering Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "구멍이 많은 현무암으로 쌓은 돌담은 거센 바닷바람이 틈으로 빠져나가 태풍에도 쉽게 무너지지 않아요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Bright Granite Korean Palace Courtyard Stone Bridge",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "웅장하고 단단한 화강암 돌다리와 석등이 놓인 아름다운 고궁 연못! 쉽게 닳지 않고 단단한 화강암 덕분에 수백 년 동안 멋진 건물과 다리가 그대로 남아 있다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "화강암은 엄청 단단해서 멋진 궁궐 돌다리랑 석등에 딱이구나!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "서윤",
+          "text": "맞아! 오래오래 튼튼하게 남아 있는 비밀이 바로 화강암이야!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT TRADITIONAL KOREAN PALACE LOTUS POND & GRANITE STONE BRIDGE COURTYARD — DO NOT draw Jeju tangerine orchards, basalt walls, or classroom! Gleaming pale-white carved granite arch bridge, ornate pale granite stone lantern, and bright grand granite terrace walls rise beside a serene mirror-like lotus pond surrounded by graceful curved-tile traditional palace roofs and sunny blue sky! Standing proudly on the pale carved granite bridge walkway, Haru (left) touches the smooth sturdy pale granite railing impressed, while Seoyun (right) smiles warmly taking notes in her blue notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Volcano Geopark Sky-Terrace Summary Hologram",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "화산섬 전경이 펼쳐지는 지질 박물관 하늘 테라스! 코미가 오늘의 3대 핵심 아이콘(① 화산 분출물 4종, ② 빠르게 식은 현무암, ③ 천천히 식은 화강암) 홀로그램을 깔끔하게 정리한다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "화산 4대 분출물과, 빠르게 식은 현무암·천천히 식은 화강암 완벽 정리!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR VOLCANIC GEOPARK SKY-TERRACE SUMMARY ILLUSTRATION overlooking a majestic green volcanic cone, sparkling cobalt ocean, and sunlit puffy blue sky (NO indoor classroom!). Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving big enthusiastic thumbs-up along a sleek glass-and-wood terrace rail, while hovering Komi floats cheerfully in upper-center with generous clear blue sky headroom in top 25%! Floating cleanly across the lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text): (1) a mini erupting volcano cone with lava, ash, gas & rock, (2) a dark porous black basalt stone, and (3) a bright speckled pale granite crystal stone!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Starlit City Park Hill Earthquake Alert Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "초저녁 불빛이 반짝이는 도시 언덕 공원! 갑자기 발밑 땅이 '우르르!' 흔들리며 가로등이 흔들리고, 코미가 땅속 거대한 바위층이 엇갈려 부딪치는 단층 홀로그램을 띄우며 EP11(지진의 원리와 대피)을 예고한다!",
+      "caption": "다음 화 예고: 땅이 흔들린다! 지진의 원리와 안전 대피",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 갑자기 발밑 땅이 흔들려!! 이건 화산이 아닌데 왜 흔들리지?!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "코미",
+          "text": "삐빅! 다음 화엔 땅이 갈라져 흔들리는 '지진'과 안전 대피법을 배우자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Dramatic cinematic Makoto Shinkai twilight blue-hour CITY OVERLOOK PARK HILL teaser wide shot — COMPLETELY NEW EVENING URBAN HILL LOCATION, NO volcano or classroom! Glittering warm city skyline lights glow far below a breezy grassy hilltop park trail as subtle concentric golden seismic shockwave rings shimmer beneath the ground beside a slightly vibrating park lamp post! Haru (left) braces his knees startled looking down at the rumbling ground, Seoyun (right) steadies herself holding her blue notebook wide-eyed, and hovering Komi flashes a small glowing cyan hologram showing two cracked underground rock plates colliding! Generous deep indigo-violet starry sky headroom in top 25%.",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "화산이 분출할 때는 액체 용암, 고체 화산재와 화산암석, 기체 화산가스 등 다양한 물질이 나옵니다.",
+    "현무암은 마그마(용암)가 지표면 밖에서 빠르게 식어 만들어지며 어두운 색, 작은 알갱이, 많은 구멍이 특징입니다.",
+    "화강암은 마그마가 땅속 깊은 곳에서 천천히 식어 만들어지며 밝은 색, 굵은 알갱이, 매우 단단한 성질이 특징입니다."
+  ],
+  "quiz": [
+    {
+      "question": "다음 중 화산이 분출할 때 나오는 물질로 짝지어지지 않은 것은 무엇인가요?",
+      "context": "원거리 안전 전망대에서 코미와 함께 관찰했던 4대 분출물을 떠올려 보세요!",
+      "options": [
+        "용암과 화산가스",
+        "화산재와 화산암석",
+        "땅속의 뜨거운 마그마가 식은 화산 분출물",
+        "얼음 송이와 서리"
+      ],
+      "answer": "4번 (얼음 송이와 서리)",
+      "explanation": "화산 분출물에는 액체 상태의 용암, 기체 상태의 화산가스, 고체 상태의 화산재와 화산암석이 있습니다. 얼음 송이와 서리는 화산과 관계없는 물의 상태 변화 현상이에요."
+    },
+    {
+      "question": "어두운 색을 띠고 알갱이가 작으며 구멍이 뽕뽕 뚫려 있는 '현무암'은 어떻게 만들어진 돌일까요?",
+      "context": "제주 바닷가와 주상절리 절벽에서 살펴본 현무암의 특징을 기억해 보세요!",
+      "options": [
+        "강 하류에 고운 모래가 쌓여 굳어서",
+        "용암(마그마)이 지표면 밖에서 빠르게 식고 가스가 빠져나가서",
+        "마그마가 땅속 아주 깊은 곳에서 천천히 식어서",
+        "나무가 물속에 오래 잠겨서"
+      ],
+      "answer": "2번 (용암(마그마)이 지표면 밖에서 빠르게 식고 가스가 빠져나가서)",
+      "explanation": "현무암은 지표면 밖에서 빠르게 식어 결정(알갱이)이 작고 어두우며, 식을 때 화산가스가 빠져나간 자리가 구멍으로 남습니다."
+    },
+    {
+      "question": "밝은 색을 띠고 알갱이가 굵으며 매우 단단해서 궁궐의 돌다리나 석등, 건물에 많이 쓰이는 돌은 무엇인가요?",
+      "context": "공원 돌 벤치에서 돋보기로 굵은 알갱이를 관찰했던 밝은 돌을 떠올려 보세요!",
+      "options": [
+        "현무암",
+        "화강암",
+        "사암",
+        "석회암"
+      ],
+      "answer": "2번 (화강암)",
+      "explanation": "화강암은 땅속 깊은 곳에서 마그마가 천천히 식어 만들어져 밝고 알갱이가 크며 아주 단단하기 때문에 오래가는 건축물과 다리에 널리 쓰입니다."
+    }
+  ]
+}

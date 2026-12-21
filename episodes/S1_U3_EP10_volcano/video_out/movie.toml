@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S1_U3_EP10 (부글부글 마그마 대폭발! 화산과 화성암)
+schema_version = 1
+title = "S1_U3_EP10 - 부글부글 마그마 대폭발! 화산과 화성암"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai sunlit atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Warm golden afternoon sunlight with luminous cyan science effect ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic warm rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Calm, minimal, physically rock-steady 2D feature anime coastal motion with locked camera. On the sunlit volcanic seashore, sparkling cobalt-blue ocean waves ripple gently beside dark basalt boulders as warm sea breeze moves Haru's and Seoyun's hair softly; Haru turns the porous dark basalt stone looking amazed while Seoyun smiles knowingly holding her magnifying glass. Crisp 2D anime style, no extra objects, no text."
+framing = "Sunny Jeju Black-Basalt Seashore Close-Up"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime volcanic adventure motion with locked camera. On the sunlit volcano ridge overlook, golden steam drifts lazily from the distant peak crater and tall mountain grass sways in the breeze; hovering Komi's glowing cyan-amber volcano cross-section hologram shimmers softly with gently rising ember sparkles while Haru and Seoyun look on in breathless awe. Crisp 2D anime style, no text."
+framing = "Epic Volcanic Island Caldera Ridge Portal Hero Cover"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_05"
+action = "Calm, minimal, physically rock-steady 2D feature anime volcano vista motion with locked camera. From the safe distant wooden observatory deck, golden-lit billowing ash and steam clouds curl slowly upward from the far volcano peak while bright glowing orange lava ribbons shimmer gently on the dark distant slope; Haru adjusts his binoculars amazed, Seoyun watches smiling, and Komi bobs gently. Crisp 2D anime style, no extra objects, no text."
+framing = "Safe Distance Observatory Volcano Eruption Panorama"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_04_panel_09"
+action = "Calm, minimal, physically rock-steady 2D feature anime island village motion with locked camera. Along the sunlit Jeju tangerine grove lane lined with dark porous basalt stone walls, bright green leaves sway gently and soft golden wind sparkles drift smoothly through the gaps of the sturdy stone wall; Haru smiles admiring the wall, Seoyun holds a bright orange tangerine beaming happily, and hovering Komi bobs gently. Crisp 2D anime style, no extra objects, no text."
+framing = "Cozy Jeju Basalt Stone-Wall Tangerine Village Vista"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
