@@ -119,9 +119,11 @@
     background: rgba(16, 132, 181, 0.35); border: 1px solid #82dcff; color: #d8f4ff;
   }
   .mini-link {
-    font-size: 11px; font-weight: 800; color: #ffe08a; text-decoration: none;
+    font-family: inherit; font-size: 11px; font-weight: 800; color: #ffe08a;
+    border: 1px solid rgba(255,224,138,0.28); cursor: pointer;
     padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,0.1);
   }
+  .mini-link:hover { background: rgba(255,224,138,0.22); }
 </style>
 </head>
 <body>
@@ -161,7 +163,7 @@
                           <div class="book-title">철만 쏙쏙! 보이지 않는 자석의 손</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 5편</span>
-                            <a class="mini-link" href="episodes/S1_U1_EP01_magnet/comic_out/S1_U1_EP01_magnet_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U1_EP01_magnet/comic_out/S1_U1_EP01_magnet_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         
@@ -175,7 +177,7 @@
                           <div class="book-title">가장 센 힘은 끝부분! 자석의 극 비밀</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U1_EP02_poles/comic_out/S1_U1_EP02_poles_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U1_EP02_poles/comic_out/S1_U1_EP02_poles_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         
@@ -189,7 +191,7 @@
                           <div class="book-title">밀고 당기는 마법! N극과 S극 대결</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U1_EP03_attract_repel/comic_out/S1_U1_EP03_attract_repel_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U1_EP03_attract_repel/comic_out/S1_U1_EP03_attract_repel_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         
@@ -203,7 +205,7 @@
                           <div class="book-title">길을 잃었어! 나침반과 생활 속 자석 발명</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U1_EP04_compass/comic_out/S1_U1_EP04_compass_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U1_EP04_compass/comic_out/S1_U1_EP04_compass_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         </div>
@@ -226,7 +228,7 @@
                           <div class="book-title">얼음·물·수증기! 물방울의 3단 변신</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U2_EP05_water_states/comic_out/S1_U2_EP05_water_states_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U2_EP05_water_states/comic_out/S1_U2_EP05_water_states_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         
@@ -240,7 +242,7 @@
                           <div class="book-title">냉동실 페트병 폭발 사건! 얼 때와 녹을 때</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U2_EP06_freeze_melt/comic_out/S1_U2_EP06_freeze_melt_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U2_EP06_freeze_melt/comic_out/S1_U2_EP06_freeze_melt_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         
@@ -254,7 +256,7 @@
                           <div class="book-title">사라진 웅덩이의 비밀! 증발 vs 끓음</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U2_EP07_evaporate_boil/comic_out/S1_U2_EP07_evaporate_boil_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U2_EP07_evaporate_boil/comic_out/S1_U2_EP07_evaporate_boil_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         
@@ -268,7 +270,7 @@
                           <div class="book-title">무인도에서 물 만들기! 응결과 물의 소중함</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U2_EP08_condensation/comic_out/S1_U2_EP08_condensation_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U2_EP08_condensation/comic_out/S1_U2_EP08_condensation_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         </div>
@@ -291,7 +293,7 @@
                           <div class="book-title">강물이 조각한 지구! 침식·운반·퇴적</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
-                            <a class="mini-link" href="episodes/S1_U3_EP09_river_landforms/comic_out/S1_U3_EP09_river_landforms_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S1_U3_EP09_river_landforms/comic_out/S1_U3_EP09_river_landforms_print.html','_blank','noopener')">🖨️ A4</button>
                           </div>
                         </a>
                         

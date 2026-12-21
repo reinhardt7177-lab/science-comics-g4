@@ -70,7 +70,7 @@ def main() -> None:
                     )
                     vid_pill = f'<span class="vid-pill">🎬 라이브 컷 {vid_count}편</span>' if vid_count else ""
                     print_link = (
-                        f'<a class="mini-link" href="episodes/{esc(slug)}/comic_out/{esc(slug)}_print.html" target="_blank" onclick="event.stopPropagation()">🖨️ A4</a>'
+                        f'<button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open(\'episodes/{esc(slug)}/comic_out/{esc(slug)}_print.html\',\'_blank\',\'noopener\')">🖨️ A4</button>'
                         if print_file.exists()
                         else ""
                     )
@@ -257,9 +257,11 @@ def main() -> None:
     background: rgba(16, 132, 181, 0.35); border: 1px solid #82dcff; color: #d8f4ff;
   }}
   .mini-link {{
-    font-size: 11px; font-weight: 800; color: #ffe08a; text-decoration: none;
+    font-family: inherit; font-size: 11px; font-weight: 800; color: #ffe08a;
+    border: 1px solid rgba(255,224,138,0.28); cursor: pointer;
     padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,0.1);
   }}
+  .mini-link:hover {{ background: rgba(255,224,138,0.22); }}
 </style>
 </head>
 <body>
