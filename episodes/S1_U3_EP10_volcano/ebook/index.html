@@ -20,8 +20,9 @@
     --ink-soft: #5c4f45;
     --accent-cyan: #1084b5;
     --ribbon: #b92836;
-    /* Full-screen grand hardcover sizing */
+    /* Full-screen grand hardcover sizing (dvh keeps mobile browser bars safe) */
     --page-h: calc(100vh - 94px);
+    --page-h: calc(100dvh - 94px);
     --page-w: min(calc((100vw - 40px) / 2), calc(var(--page-h) * 0.80));
   }
 
@@ -49,14 +50,19 @@
   }
   .brand-pill {
     display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 13.5px;
+    min-width: 0; overflow: hidden;
+  }
+  .brand-title-text {
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
   .brand-emblem {
     font-family: "Jua", "Noto Sans KR", sans-serif;
     background: linear-gradient(135deg, var(--gold-bright), #c89438);
     color: #1c130b; padding: 3px 11px; border-radius: 999px; font-size: 13px; letter-spacing: 0.02em;
     box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    white-space: nowrap; flex-shrink: 0;
   }
-  .top-actions { display: flex; align-items: center; gap: 7px; }
+  .top-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
   .tool-btn {
     background: rgba(255, 248, 236, 0.12);
     border: 1px solid rgba(230, 190, 106, 0.34);
@@ -64,6 +70,7 @@
     font-size: 12px; font-weight: 700; cursor: pointer;
     backdrop-filter: blur(8px); transition: all 0.16s ease;
     text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    white-space: nowrap; flex-shrink: 0;
   }
   .tool-btn:hover {
     background: rgba(230, 190, 106, 0.28); border-color: var(--gold-bright); transform: translateY(-1px);
@@ -452,6 +459,7 @@
     display: flex; align-items: center; justify-content: center; font-size: 14px;
     transition: transform 0.15s ease, background 0.15s ease;
     box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    flex-shrink: 0; white-space: nowrap;
   }
   .zoom-btn:hover { transform: scale(1.1); background: #fff; }
 
@@ -463,6 +471,7 @@
     cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
     box-shadow: 0 4px 14px rgba(13, 137, 189, 0.5);
     transition: transform 0.16s ease, filter 0.16s ease;
+    white-space: nowrap; flex-shrink: 0; line-height: 1.1;
   }
   .live-toggle-btn:hover { transform: translateY(-1px) scale(1.04); filter: brightness(1.08); }
   .live-dot {
@@ -664,6 +673,7 @@
     border: 1px solid rgba(230, 190, 106, 0.35);
     padding: 5px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
     cursor: pointer; transition: all 0.15s ease;
+    white-space: nowrap; flex-shrink: 0;
   }
   .nav-btn:hover:not(:disabled) { background: var(--gold); color: #1b140d; }
   .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
@@ -731,9 +741,154 @@
   }
   .shelf-ep.current .shelf-ep-badge { background: var(--gold); color: #1b140d; }
 
+  /* Portrait Mobile Vertical Comic Reader (hidden on desktop/landscape) */
+  .mobile-reader { display: none; }
+
   @media (max-width: 900px) {
     .char-portrait { width: 78px; }
     .quiz-opts { grid-template-columns: 1fr; }
+  }
+
+  /* Landscape Phone Optimization: ultra-slim chrome + crisp non-overlapping controls */
+  @media (max-height: 540px) and (orientation: landscape) {
+    :root {
+      --page-h: calc(100dvh - 76px);
+      --page-w: min(calc((100vw - 24px) / 2), calc(var(--page-h) * 0.88));
+    }
+    .topbar { height: 34px; padding: 0 10px; background: rgba(14, 9, 6, 0.9); }
+    .brand-pill { gap: 6px; font-size: 11.5px; }
+    .brand-emblem { font-size: 11px; padding: 2px 8px; }
+    .tool-btn { padding: 3px 8px; font-size: 11px; border-radius: 7px; }
+    .tool-btn .btn-txt { display: none; }
+    .stage { padding: 36px 10px 38px; }
+    .page-inner { padding: 7px 10px 5px; }
+    .running-header {
+      font-size: 9px; padding-bottom: 3px; margin-bottom: 4px;
+      white-space: nowrap; overflow: hidden; gap: 6px;
+    }
+    .rh-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .comic-page .two-panel-stack { gap: 4px; }
+    .panel-frame { width: auto; height: 100%; max-width: 100%; aspect-ratio: 4 / 3; }
+    .panel-img, .panel-video { object-fit: contain; }
+    .panel-num-chip { left: 4px; bottom: 4px; font-size: 9px; padding: 1px 5px; }
+    .zoom-btn { right: 4px; bottom: 4px; width: 22px; height: 22px; font-size: 11px; border-radius: 6px; }
+    .live-toggle-btn {
+      right: 30px; bottom: 4px; padding: 2px 7px; height: 22px;
+      font-size: 9.5px; gap: 4px; border-width: 1px;
+    }
+    .live-dot { width: 5px; height: 5px; }
+    .page-folio { font-size: 8.5px; margin-top: 2px; }
+    .bottombar {
+      bottom: 3px; padding: 3px 10px; gap: 8px; max-width: calc(100vw - 16px);
+    }
+    .nav-btn { padding: 3px 9px; font-size: 11px; }
+    .page-indicator { font-size: 10.5px; min-width: auto; white-space: nowrap; }
+    .spread-dots { gap: 4px; }
+    .dot { width: 6px; height: 6px; }
+    .dot.active { width: 15px; }
+  }
+
+  /* Portrait Phone Optimization: switch to full-width uncropped webtoon reader */
+  @media (max-width: 720px) and (orientation: portrait), (max-width: 540px) {
+    html, body {
+      height: auto; min-height: 100%; overflow-y: auto; overflow-x: hidden;
+      -webkit-overflow-scrolling: touch; user-select: auto;
+    }
+    .topbar {
+      position: sticky; height: 44px; padding: 0 10px;
+      background: rgba(18, 12, 8, 0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(230, 190, 106, 0.25);
+    }
+    .brand-pill { gap: 6px; font-size: 12px; }
+    .brand-emblem { font-size: 11.5px; padding: 3px 8px; }
+    .brand-title-text { font-size: 12px; }
+    .top-actions { gap: 5px; }
+    .tool-btn { padding: 5px 8px; font-size: 12px; border-radius: 8px; }
+    .tool-btn .btn-txt { display: none; }
+    .stage, .bottombar { display: none !important; }
+
+    .mobile-reader {
+      display: flex; flex-direction: column; gap: 16px;
+      max-width: 600px; margin: 0 auto; padding: 14px 12px 44px;
+    }
+    .m-cover-card {
+      background: linear-gradient(155deg, var(--cover-navy-1), var(--cover-navy-2));
+      border: 2px solid var(--gold); border-radius: 16px; padding: 16px; color: #fff;
+      box-shadow: 0 12px 26px rgba(0,0,0,0.45);
+    }
+    .m-cover-card .cover-title { font-size: 23px; margin: 6px 0 4px; color: #fff; }
+    .m-cover-card .cover-sub { font-size: 13px; color: rgba(255,248,234,0.85); margin: 0 0 12px; line-height: 1.45; }
+    .m-cover-img {
+      width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
+      border: 2px solid rgba(255,224,138,0.75);
+    }
+    .m-cover-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .m-card {
+      background: var(--paper); color: var(--ink); border-radius: 14px;
+      padding: 15px 14px; border: 1.5px solid rgba(230,190,106,0.45);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.28);
+    }
+    .m-card h3 {
+      font-family: "Jua", sans-serif; font-weight: 400; font-size: 18px;
+      margin: 0 0 10px; color: #1d2b49;
+    }
+    .m-panel-card {
+      background: var(--paper); border-radius: 14px; overflow: hidden;
+      border: 1.5px solid rgba(230,190,106,0.5);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.34);
+    }
+    .m-panel-media {
+      position: relative; width: 100%; aspect-ratio: 4 / 3; background: #1b1613;
+    }
+    .m-panel-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .m-panel-video {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+      display: none; background: #000;
+    }
+    .m-panel-media.playing .m-panel-video { display: block; }
+    .m-panel-bar {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 8px 10px; background: #f3ecdc; border-top: 1px solid rgba(38,28,24,0.12);
+    }
+    .m-panel-num {
+      background: #1d2b49; color: #ffe08a; font-size: 12px; font-weight: 900;
+      padding: 3px 9px; border-radius: 6px;
+    }
+    .m-panel-actions { display: flex; gap: 6px; align-items: center; }
+    .m-live-btn {
+      background: linear-gradient(135deg, #0d89bd, #125891);
+      color: #fff; border: 1.5px solid #82dcff; border-radius: 999px;
+      padding: 5px 12px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .m-zoom-btn {
+      background: #fff; color: #1d2b49; border: 1.5px solid rgba(29,43,73,0.28);
+      border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 800;
+      cursor: pointer; white-space: nowrap;
+    }
+    .m-summary-img {
+      width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden;
+      border: 1.5px solid rgba(29,43,73,0.25); margin-bottom: 10px;
+    }
+    .m-summary-img img { width: 100%; height: 100%; object-fit: contain; background: #1d1612; display: block; }
+    .m-summary-item {
+      display: flex; gap: 10px; align-items: center; padding: 9px 10px;
+      background: #fffefb; border-radius: 10px; border-left: 4px solid #1d2b49;
+      margin-bottom: 8px;
+    }
+    .m-summary-item p { margin: 0; font-size: 14px; line-height: 1.48; font-weight: 700; }
+    .m-quiz-card {
+      background: #fffefb; border: 1.5px solid rgba(29,43,73,0.18); border-radius: 12px;
+      padding: 12px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 8px;
+    }
+    .m-quiz-q { font-family: "Jua", sans-serif; font-size: 16.5px; line-height: 1.4; color: #182542; }
+    .m-quiz-opts { display: flex; flex-direction: column; gap: 7px; }
+    .m-quiz-opt { width: 100%; padding: 10px; font-size: 13.5px; }
+    .m-char-list { display: flex; flex-direction: column; gap: 8px; }
+    .m-char-list .char-card { padding: 10px; }
+    .m-char-list .char-portrait { width: 64px; height: 74px; }
+    .m-footer-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .m-footer-actions .back-btn { flex: 1; text-align: center; font-size: 13px; padding: 10px 12px; }
   }
 </style>
 </head>
@@ -742,13 +897,13 @@
 <header class="topbar">
   <div class="brand-pill">
     <span class="brand-emblem">교과서 코믹스</span>
-    <span>초등 4학년 과학 · EP10 부글부글 마그마 대폭발! 화산과 화성암</span>
+    <span class="brand-title-text">EP10 부글부글 마그마 대폭발! 화산과 화성암</span>
   </div>
   <div class="top-actions">
-    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()">🔊 책장 소리 ON</button>
-    <button class="tool-btn" onclick="toggleDrawer()">📚 34화 책장</button>
-    <a class="tool-btn" href="../comic_out/S1_U3_EP10_volcano_print.html" target="_blank">🖨️ A4 인쇄본</a>
-    <button class="tool-btn" onclick="toggleFullscreen()">⛶ 전체화면</button>
+    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()" title="책장 소리">🔊<span class="btn-txt"> 책장 소리 ON</span></button>
+    <button class="tool-btn" onclick="toggleDrawer()" title="34화 책장">📚<span class="btn-txt"> 34화 책장</span></button>
+    <a class="tool-btn" href="../comic_out/S1_U3_EP10_volcano_print.html" target="_blank" title="A4 인쇄본">🖨️<span class="btn-txt"> A4 인쇄본</span></a>
+    <button class="tool-btn" onclick="toggleFullscreen()" title="전체화면">⛶<span class="btn-txt"> 전체화면</span></button>
   </div>
 </header>
 
@@ -1262,6 +1417,300 @@
   </div>
 </main>
 
+<!-- Dedicated Portrait Mobile Vertical Comic Reader -->
+<section class="mobile-reader" aria-label="모바일 세로 읽기 전자책">
+  <div class="m-cover-card">
+    <div class="cover-top-row">
+      <span class="cover-series-tag">3단원. 땅의 변화</span>
+      <span class="cover-vol-tag">EP10</span>
+    </div>
+    <h1 class="cover-title">부글부글 마그마 대폭발! 화산과 화성암</h1>
+    <p class="cover-sub">땅속 불덩이가 만든 검은 돌과 밝은 돌! 화산 분출물과 현무암·화강암의 비밀!</p>
+    <div class="m-cover-img"><img src="assets/cover_art.png" alt="표지 일러스트" /></div>
+  </div>
+
+  <div class="m-card">
+    <h3>🎯 이번 화 과학 핵심</h3>
+    <ul class="goals-list">
+        <li>
+          <span class="goal-num">1</span>
+          <span>화산이 분출할 때는 용암, 화산재, 화산가스, 화산암석 등이 나온다</span>
+        </li>
+        
+        <li>
+          <span class="goal-num">2</span>
+          <span>현무암은 마그마(용암)가 지표면 밖에서 빠르게 식어 어둡고 알갱이가 작으며 구멍이 많다</span>
+        </li>
+        
+        <li>
+          <span class="goal-num">3</span>
+          <span>화강암은 마그마가 땅속 깊은 곳에서 천천히 식어 밝고 알갱이가 크며 단단하다</span>
+        </li>
+        </ul>
+  </div>
+
+  <div class="m-card">
+    <h3>✨ 과학 탐험대 3인방</h3>
+    <div class="m-char-list">
+        <div class="char-card" style="--char-accent:#e09f24; --char-bg:#fff9eb;">
+          <div class="char-portrait"><img src="assets/char_haru_portrait.png" alt="하루" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>하루</strong>
+              <span class="char-role-pill">호기심·행동파 초등 4학년 주인공</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#호기심MAX</span><span class="char-tag">#행동파</span><span class="char-tag">#오개념담당</span></div>
+            <p class="char-desc">에너지 넘치고 호기심이 강해 뭐든 먼저 만져보고 시도하는 밝은 소년. 학생들의 흔한 오개념을 대변해 재미를 만든다.</p>
+            <div class="char-quote">“일단 직접 해보면 알지! 어, 왜 안 붙어?!”</div>
+          </div>
+        </div>
+        
+        <div class="char-card" style="--char-accent:#289270; --char-bg:#eefbf5;">
+          <div class="char-portrait"><img src="assets/char_seoyun_portrait.png" alt="서윤" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>서윤</strong>
+              <span class="char-role-pill">관찰·논리파 초등 4학년 파트너</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#관찰천재</span><span class="char-tag">#실험노트</span><span class="char-tag">#논리왕</span></div>
+            <p class="char-desc">차분하고 관찰력이 뛰어나며 실험 기록을 꼼꼼히 챙기는 똑똑한 소녀. 하루의 엉뚱한 추측을 과학적 근거로 짚어준다.</p>
+            <div class="char-quote">“잠깐! 반짝인다고 다 철은 아니야, 비교해 보자!”</div>
+          </div>
+        </div>
+        
+        <div class="char-card" style="--char-accent:#1387b8; --char-bg:#edf9ff;">
+          <div class="char-portrait"><img src="assets/char_komi_portrait.png" alt="코미" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>코미</strong>
+              <span class="char-role-pill">교과서 속 AI 과학 탐험 마스코트</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#교과서AI</span><span class="char-tag">#홀로그램스캔</span><span class="char-tag">#원리요정</span></div>
+            <p class="char-desc">교과서가 펼쳐지면 빛과 함께 튀어나오는 유쾌한 미니 과학 로봇. 원리를 눈앞에 홀로그램으로 보여주며 아이들을 탐험 세계로 안내한다.</p>
+            <div class="char-quote">“삐빅! 눈에 안 보이는 과학 원리, 바로 스캔해 줄게!”</div>
+          </div>
+        </div>
+        </div>
+  </div>
+
+  
+    <article class="m-panel-card" id="m-panel-card-1">
+      <div class="m-panel-media" id="m-panel-media-1">
+        <img src="assets/panel_01.png" alt="컷 01" loading="lazy" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '푸른 바다가 출렁이는 제주 검은 현무암 바닷가! 하루가 구멍이 뽕뽕 뚫린 검은 돌을 들어 보이며 &#x27;이 돌엔 왜 치즈처럼 구멍이 많지?&#x27; 놀란다.', 'assets/ep10_panel01_i2v.mp4')" />
+        <video class="m-panel-video" id="m-panel-video-1" src="assets/ep10_panel01_i2v.mp4" loop muted playsinline preload="metadata"></video>
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#01</span>
+        <div class="m-panel-actions">
+          <button type="button" class="m-live-btn" onclick="toggleMobileVideo(event, 1)"><span class="live-dot"></span><span class="m-live-label" id="m-live-label-1">🎬 움직여 보기</span></button>
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '푸른 바다가 출렁이는 제주 검은 현무암 바닷가! 하루가 구멍이 뽕뽕 뚫린 검은 돌을 들어 보이며 &#x27;이 돌엔 왜 치즈처럼 구멍이 많지?&#x27; 놀란다.', 'assets/ep10_panel01_i2v.mp4')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-2">
+      <div class="m-panel-media" id="m-panel-media-2">
+        <img src="assets/panel_02.png" alt="컷 02" loading="lazy" onclick="openLightbox(event, 'assets/panel_02.png', '컷 02', '햇살 좋은 야외 공원 나무 테이블! 서윤이가 찰흙 화산 모형 분화구에 식초를 붓자 붉은 거품 &#x27;용암&#x27;이 보글보글 흘러내리며 재미있는 화산 모형 실험 성공!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#02</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_02.png', '컷 02', '햇살 좋은 야외 공원 나무 테이블! 서윤이가 찰흙 화산 모형 분화구에 식초를 붓자 붉은 거품 &#x27;용암&#x27;이 보글보글 흘러내리며 재미있는 화산 모형 실험 성공!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-3">
+      <div class="m-panel-media" id="m-panel-media-3">
+        <img src="assets/panel_03.png" alt="컷 03" loading="lazy" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '코미가 야외에서 교과서 포털을 열어 거대한 활화산 분화구가 한눈에 펼쳐지는 웅장한 칼데라 능선 전망대로 워프! 마그마 방에서 용암·화산재·화산가스·화산암석까지 빛나는 홀로그램이 펼쳐진다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#03</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '코미가 야외에서 교과서 포털을 열어 거대한 활화산 분화구가 한눈에 펼쳐지는 웅장한 칼데라 능선 전망대로 워프! 마그마 방에서 용암·화산재·화산가스·화산암석까지 빛나는 홀로그램이 펼쳐진다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-4">
+      <div class="m-panel-media" id="m-panel-media-4">
+        <img src="assets/panel_04.png" alt="컷 04" loading="lazy" onclick="openLightbox(event, 'assets/panel_04.png', '컷 04', '코미의 특수 내열 투명 버블을 타고 땅속 깊은 곳으로 쏙! 암석이 녹은 뜨거운 &#x27;마그마&#x27;가 지하 동굴 방에 모여 부글거리다 틈을 따라 위로 올라가는 장엄한 장면!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#04</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_04.png', '컷 04', '코미의 특수 내열 투명 버블을 타고 땅속 깊은 곳으로 쏙! 암석이 녹은 뜨거운 &#x27;마그마&#x27;가 지하 동굴 방에 모여 부글거리다 틈을 따라 위로 올라가는 장엄한 장면!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-5">
+      <div class="m-panel-media" id="m-panel-media-5">
+        <img src="assets/panel_05.png" alt="컷 05" loading="lazy" onclick="openLightbox(event, 'assets/panel_05.png', '컷 05', '안전한 멀리 하늘 전망 데크에서 망원경으로 바라본 웅장한 화산 분출! 하늘 높이 솟는 화산재·화산가스 구름, 붉게 흐르는 용암 줄기, 날아오르는 화산암석까지 한눈에 포착!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#05</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_05.png', '컷 05', '안전한 멀리 하늘 전망 데크에서 망원경으로 바라본 웅장한 화산 분출! 하늘 높이 솟는 화산재·화산가스 구름, 붉게 흐르는 용암 줄기, 날아오르는 화산암석까지 한눈에 포착!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-6">
+      <div class="m-panel-media" id="m-panel-media-6">
+        <img src="assets/panel_06.png" alt="컷 06" loading="lazy" onclick="openLightbox(event, 'assets/panel_06.png', '컷 06', '바다와 맞닿은 웅장한 육각형 검은 현무암 절벽(주상절리)! 지표면 밖에서 빠르게 식으면서 가스가 빠져나간 구멍이 뽕뽕 생기고 어두운 색이 되었다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#06</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_06.png', '컷 06', '바다와 맞닿은 웅장한 육각형 검은 현무암 절벽(주상절리)! 지표면 밖에서 빠르게 식으면서 가스가 빠져나간 구멍이 뽕뽕 생기고 어두운 색이 되었다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-7">
+      <div class="m-panel-media" id="m-panel-media-7">
+        <img src="assets/panel_07.png" alt="컷 07" loading="lazy" onclick="openLightbox(event, 'assets/panel_07.png', '컷 07', '눈부신 햇살이 쏟아지는 밝고 웅장한 화강암 바위산 등산로! 땅속 깊은 곳에서 천천히 식어 밝은 색에 반짝이는 굵은 알갱이가 가득한 화강암 절벽을 발견한다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#07</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_07.png', '컷 07', '눈부신 햇살이 쏟아지는 밝고 웅장한 화강암 바위산 등산로! 땅속 깊은 곳에서 천천히 식어 밝은 색에 반짝이는 굵은 알갱이가 가득한 화강암 절벽을 발견한다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-8">
+      <div class="m-panel-media" id="m-panel-media-8">
+        <img src="assets/panel_08.png" alt="컷 08" loading="lazy" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '햇살 따스한 공원 돌 벤치 위 돋보기 클로즈업 비교! 어둡고 구멍 많은 현무암(빠르게 식음) vs 밝고 알갱이 굵은 화강암(천천히 식음)을 한눈에 딱 비교!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#08</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '햇살 따스한 공원 돌 벤치 위 돋보기 클로즈업 비교! 어둡고 구멍 많은 현무암(빠르게 식음) vs 밝고 알갱이 굵은 화강암(천천히 식음)을 한눈에 딱 비교!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-9">
+      <div class="m-panel-media" id="m-panel-media-9">
+        <img src="assets/panel_09.png" alt="컷 09" loading="lazy" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '주황빛 감귤이 탐스럽게 열린 제주 돌담 마을! 구멍 뚫린 검은 현무암 돌담이 거센 바닷바람은 통과시키고 돌담은 무너지지 않게 지켜 주는 멋진 생활 속 과학!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#09</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '주황빛 감귤이 탐스럽게 열린 제주 돌담 마을! 구멍 뚫린 검은 현무암 돌담이 거센 바닷바람은 통과시키고 돌담은 무너지지 않게 지켜 주는 멋진 생활 속 과학!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-10">
+      <div class="m-panel-media" id="m-panel-media-10">
+        <img src="assets/panel_10.png" alt="컷 10" loading="lazy" onclick="openLightbox(event, 'assets/panel_10.png', '컷 10', '웅장하고 단단한 화강암 돌다리와 석등이 놓인 아름다운 고궁 연못! 쉽게 닳지 않고 단단한 화강암 덕분에 수백 년 동안 멋진 건물과 다리가 그대로 남아 있다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#10</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_10.png', '컷 10', '웅장하고 단단한 화강암 돌다리와 석등이 놓인 아름다운 고궁 연못! 쉽게 닳지 않고 단단한 화강암 덕분에 수백 년 동안 멋진 건물과 다리가 그대로 남아 있다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-11">
+      <div class="m-panel-media" id="m-panel-media-11">
+        <img src="assets/panel_11.png" alt="컷 11" loading="lazy" onclick="openLightbox(event, 'assets/panel_11.png', '컷 11', '화산섬 전경이 펼쳐지는 지질 박물관 하늘 테라스! 코미가 오늘의 3대 핵심 아이콘(① 화산 분출물 4종, ② 빠르게 식은 현무암, ③ 천천히 식은 화강암) 홀로그램을 깔끔하게 정리한다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#11</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_11.png', '컷 11', '화산섬 전경이 펼쳐지는 지질 박물관 하늘 테라스! 코미가 오늘의 3대 핵심 아이콘(① 화산 분출물 4종, ② 빠르게 식은 현무암, ③ 천천히 식은 화강암) 홀로그램을 깔끔하게 정리한다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-12">
+      <div class="m-panel-media" id="m-panel-media-12">
+        <img src="assets/panel_12.png" alt="컷 12" loading="lazy" onclick="openLightbox(event, 'assets/panel_12.png', '컷 12', '초저녁 불빛이 반짝이는 도시 언덕 공원! 갑자기 발밑 땅이 &#x27;우르르!&#x27; 흔들리며 가로등이 흔들리고, 코미가 땅속 거대한 바위층이 엇갈려 부딪치는 단층 홀로그램을 띄우며 EP11(지진의 원리와 대피)을 예고한다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#12</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_12.png', '컷 12', '초저녁 불빛이 반짝이는 도시 언덕 공원! 갑자기 발밑 땅이 &#x27;우르르!&#x27; 흔들리며 가로등이 흔들리고, 코미가 땅속 거대한 바위층이 엇갈려 부딪치는 단층 홀로그램을 띄우며 EP11(지진의 원리와 대피)을 예고한다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+
+  <div class="m-card">
+    <h3>🤖 코미의 핵심 3줄 정리</h3>
+    <div class="m-summary-img"><img src="assets/summary_hero.png" alt="핵심 과학 원리" /></div>
+    <div class="m-summary-item"><span class="summary-idx">01</span><p>화산이 분출할 때는 액체 용암, 고체 화산재와 화산암석, 기체 화산가스 등 다양한 물질이 나옵니다.</p></div><div class="m-summary-item"><span class="summary-idx">02</span><p>현무암은 마그마(용암)가 지표면 밖에서 빠르게 식어 만들어지며 어두운 색, 작은 알갱이, 많은 구멍이 특징입니다.</p></div><div class="m-summary-item"><span class="summary-idx">03</span><p>화강암은 마그마가 땅속 깊은 곳에서 천천히 식어 만들어지며 밝은 색, 굵은 알갱이, 매우 단단한 성질이 특징입니다.</p></div>
+  </div>
+
+  <div class="m-card">
+    <h3>📝 콕콕 눌러 푸는 문해력 퀴즈</h3>
+    
+        <div class="m-quiz-card" id="m-quiz-card-0">
+          <div class="m-quiz-q"><span class="q-badge">Q1</span> 다음 중 화산이 분출할 때 나오는 물질로 짝지어지지 않은 것은 무엇인가요?</div>
+          <div class="m-quiz-opts">
+            <button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="0" onclick="answerMobileQuiz(event, 0, 0)"><span class="opt-num">1</span><span>용암과 화산가스</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="1" onclick="answerMobileQuiz(event, 0, 1)"><span class="opt-num">2</span><span>화산재와 화산암석</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="2" onclick="answerMobileQuiz(event, 0, 2)"><span class="opt-num">3</span><span>땅속의 뜨거운 마그마가 식은 화산 분출물</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="3" onclick="answerMobileQuiz(event, 0, 3)"><span class="opt-num">4</span><span>얼음 송이와 서리</span></button>
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-0">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        
+        <div class="m-quiz-card" id="m-quiz-card-1">
+          <div class="m-quiz-q"><span class="q-badge">Q2</span> 어두운 색을 띠고 알갱이가 작으며 구멍이 뽕뽕 뚫려 있는 &#x27;현무암&#x27;은 어떻게 만들어진 돌일까요?</div>
+          <div class="m-quiz-opts">
+            <button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="0" onclick="answerMobileQuiz(event, 1, 0)"><span class="opt-num">1</span><span>강 하류에 고운 모래가 쌓여 굳어서</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="1" onclick="answerMobileQuiz(event, 1, 1)"><span class="opt-num">2</span><span>용암(마그마)이 지표면 밖에서 빠르게 식고 가스가 빠져나가서</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="2" onclick="answerMobileQuiz(event, 1, 2)"><span class="opt-num">3</span><span>마그마가 땅속 아주 깊은 곳에서 천천히 식어서</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="3" onclick="answerMobileQuiz(event, 1, 3)"><span class="opt-num">4</span><span>나무가 물속에 오래 잠겨서</span></button>
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-1">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        
+        <div class="m-quiz-card" id="m-quiz-card-2">
+          <div class="m-quiz-q"><span class="q-badge">Q3</span> 밝은 색을 띠고 알갱이가 굵으며 매우 단단해서 궁궐의 돌다리나 석등, 건물에 많이 쓰이는 돌은 무엇인가요?</div>
+          <div class="m-quiz-opts">
+            <button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="0" onclick="answerMobileQuiz(event, 2, 0)"><span class="opt-num">1</span><span>현무암</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="1" onclick="answerMobileQuiz(event, 2, 1)"><span class="opt-num">2</span><span>화강암</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="2" onclick="answerMobileQuiz(event, 2, 2)"><span class="opt-num">3</span><span>사암</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="3" onclick="answerMobileQuiz(event, 2, 3)"><span class="opt-num">4</span><span>석회암</span></button>
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-2">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        
+    <div class="stamp-banner" id="m-quiz-stamp" data-done="🏆 3문항 모두 정답! 3단원. 땅의 변화 (EP10) 박사 인증 완료!">⬜ 3문항을 모두 맞히면 인증 도장이 쾅! 찍혀요</div>
+  </div>
+
+  <div class="m-cover-card">
+    <span class="next-label">다음 화 예고 · EP11</span>
+    <h3 style="margin:6px 0 4px;font-family:'Jua',sans-serif;font-weight:400;font-size:20px;">땅이 흔들린다! 지진의 원리와 안전 대피</h3>
+    <p style="margin:0;font-size:13px;color:rgba(244,236,222,0.85);">땅의 변화</p>
+    <div class="m-footer-actions">
+      <button type="button" class="back-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위로</button>
+      <button type="button" class="back-btn secondary" onclick="toggleDrawer(event)">📚 34화 책장</button>
+      <a class="back-btn secondary" href="../../../library.html">🏛️ 서재 홈</a>
+    </div>
+  </div>
+</section>
+
 <nav class="bottombar">
   <button class="nav-btn" id="prev-btn" onclick="prevPage()">← 이전</button>
   <div class="spread-dots" id="spread-dots"></div>
@@ -1367,11 +1816,11 @@
                           <span class="shelf-ep-badge">읽는 중</span>
                         </div>
                         
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S1_U3_EP11_earthquake/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP11</span>
                           <span class="shelf-ep-title">땅이 흔들린다! 지진의 원리와 안전 대피</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
                         <div class="shelf-ep planned">
                           <span class="shelf-ep-id">EP12</span>
@@ -1649,6 +2098,63 @@
       const label = frame.querySelector(".live-label");
       if (label) label.textContent = "🎬 움직여 보기";
     });
+    document.querySelectorAll(".m-panel-media.playing").forEach((media) => {
+      const vid = media.querySelector("video");
+      if (vid) vid.pause();
+      media.classList.remove("playing");
+      const pno = media.id.replace("m-panel-media-", "");
+      const label = document.getElementById("m-live-label-" + pno);
+      if (label) label.textContent = "🎬 움직여 보기";
+    });
+  }
+
+  function toggleMobileVideo(e, panelNo) {
+    e.stopPropagation();
+    const media = document.getElementById("m-panel-media-" + panelNo);
+    const video = document.getElementById("m-panel-video-" + panelNo);
+    const label = document.getElementById("m-live-label-" + panelNo);
+    if (!video || !media) return;
+    if (media.classList.contains("playing")) {
+      video.pause();
+      media.classList.remove("playing");
+      if (label) label.textContent = "🎬 움직여 보기";
+    } else {
+      pauseAllInlineVideos();
+      media.classList.add("playing");
+      video.currentTime = 0;
+      video.play();
+      if (label) label.textContent = "🖼️ 만화로 보기";
+    }
+  }
+
+  function answerMobileQuiz(e, qIdx, optIdx) {
+    e.stopPropagation();
+    const q = QUIZ_DATA[qIdx];
+    const ansMatch = String(q.answer).match(/(\d+)/);
+    const correctIndex = ansMatch ? parseInt(ansMatch[1], 10) - 1 : 0;
+    const isCorrect = optIdx === correctIndex;
+    const card = document.getElementById("m-quiz-card-" + qIdx);
+    card.querySelectorAll(".m-quiz-opt").forEach((btn, i) => {
+      btn.classList.remove("correct", "wrong");
+      if (i === correctIndex && isCorrect) btn.classList.add("correct");
+      if (i === optIdx && !isCorrect) btn.classList.add("wrong");
+    });
+    const fb = document.getElementById("m-quiz-fb-" + qIdx);
+    fb.className = "quiz-feedback " + (isCorrect ? "ok" : "no");
+    fb.innerHTML = isCorrect
+      ? "<strong>⭕ 정답입니다!</strong><br/>" + q.explanation
+      : "<strong>❌ 아쉬워요!</strong> 다시 한 번 골라 볼까요?";
+    playChime(isCorrect);
+    if (isCorrect) {
+      solvedSet.add(qIdx);
+      if (solvedSet.size >= QUIZ_DATA.length) {
+        const stamp = document.getElementById("m-quiz-stamp");
+        if (stamp) {
+          stamp.classList.add("show");
+          stamp.textContent = stamp.dataset.done;
+        }
+      }
+    }
   }
 
   function updateBook() {

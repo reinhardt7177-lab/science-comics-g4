@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U3_EP11",
+  "title": "땅이 흔들린다! 지진의 원리와 안전 대피",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP11_earthquake\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime motion with locked camera. Inside the sunlit school library reading table, gentle water ripples wobble slightly inside the small glass cup while a wooden pencil rolls a few centimeters across the desk and Haru and Seoyun blink startled holding the desk edge carefully. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "조용하던 도서관 책상이 갑자기 우르르 흔들렸어요! 단단해 보이던 땅이 왜 갑자기 움직이는 걸까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP11_earthquake\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime twilight adventure motion with locked camera. On the glowing twilight city overlook hill, gentle evening breeze stirs grass and distant city lights twinkle softly; hovering Komi's glowing cyan-gold seismic fault hologram pulses gently as concentric golden wave rings expand smoothly outward above the open textbook while Haru and Seoyun watch in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "지진은 땅속 깊은 곳의 암석 층이 큰 힘을 받아 갑자기 끊어지거나 어긋나며 생긴 흔들림이 사방으로 퍼져 나가는 현상이에요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_06",
+      "panel_no": 6,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP11_earthquake\\raw_panels\\panel_06.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime safety drill motion with locked camera. At floor level under sturdy wooden tables, gentle sunlight dust motes shimmer softly as Haru and Seoyun hold their table legs firmly keeping their heads safely tucked and protected while hovering Komi bobs gently glowing with a green checkmark safety shield. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "실내에서 지진이 나면 떨어지는 물건으로부터 머리와 목을 보호하기 위해 튼튼한 탁자 아래로 들어가 다리를 꼭 잡아요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP11_earthquake\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor celebration motion with locked camera. Across the vast sunlit open school playground safely away from distant buildings, warm breeze flutters Haru's and Seoyun's hair gently as they smile relievedly tapping a cheerful high-five while hovering Komi bobs happily with gentle golden sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "건물 밖으로 나올 때는 엘리베이터 대신 계단을 이용하고, 건물과 전봇대에서 멀리 떨어진 넓은 운동장이나 공원으로 대피해요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "episode_id": "S1_U3_EP11",
+  "slug": "S1_U3_EP11_earthquake",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 땅의 변화",
+  "title": "땅이 흔들린다! 지진의 원리와 안전 대피",
+  "subtitle": "단단한 땅이 왜 갑자기 흔들릴까? 상황별 생존 대피 요령까지 완벽 마스터!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "지진은 땅속 깊은 곳의 암석 층이 큰 힘을 받아 갑자기 끊어지거나 어긋나며 생긴 흔들림이 땅을 따라 퍼져 나가는 현상이다",
+    "지진이 일어나면 건물과 도로·다리 파손, 물건 떨어짐, 산사태, 해일 등 큰 피해가 생길 수 있다",
+    "지진 시 실내에서는 튼튼한 탁자 아래로 들어가 머리와 목을 보호하고, 흔들림이 멈춘 뒤 엘리베이터 대신 계단으로 넓은 운동장·공원에 대피한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny School Library Wobbling Table Moment",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 따스한 도서관 열람실! 책을 읽던 하루와 서윤이 앞에서 갑자기 책상이 '우르르!' 흔들리며 연필이 구르고 책이 들썩이자 깜짝 놀란다!",
+      "caption": "따스한 학교 도서관 | 갑자기 흔들린 책상!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 책상이 갑자기 흔들려! 연필이 굴러떨어지잖아, 지진인가?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "우르르!", "position": "bottom-right", "angle": -10 },
+      "image_prompt": "COMPLETELY NEW SUNLIT COZY KOREAN ELEMENTARY SCHOOL LIBRARY READING AREA — DO NOT draw a park, volcano, beach, or standard desk classroom! Warm sunlit tall wooden bookshelves lined with colorful children's books frame a cozy reading table with a small globe and stacked picture books; subtle curved comic motion-vibration lines show the table slightly shaking as two pencils roll and a teacup ripples gently! Haru (left) grabs the table edge wide-eyed startled, while Seoyun (right) looks alert bracing her glasses and open notebook.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime motion with locked camera. Inside the sunlit school library reading table, gentle water ripples wobble slightly inside the small glass cup while a wooden pencil rolls a few centimeters across the desk and Haru and Seoyun blink startled holding the desk edge carefully. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "조용하던 도서관 책상이 갑자기 우르르 흔들렸어요! 단단해 보이던 땅이 왜 갑자기 움직이는 걸까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Outdoor Park Wooden-Stick Snapping Experiment",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "화창한 공원 벤치 위 원리 실험! 서윤이가 얇은 나무 막대를 휘어 '탁!' 부러뜨리자 손끝을 타고 전해지는 찌릿한 진동에 하루가 '아하! 땅속 바위도 저렇게 끊어지는 거구나!' 깨닫는다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "나무 막대를 휘다 부러뜨리면 손이 찌릿 흔들리지? 땅속 바위도 똑같아!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "오오! 부러지는 순간 진동이 확 퍼져 나가는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "우지끈!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR PARK WOODEN BENCH EXPERIMENT, CLOSE-UP — DO NOT draw a library or indoor classroom! Dappled sunny green park trees shimmer softly behind a clean wooden park bench. Seoyun (right) carefully bends a thin dry wooden craft stick until it snaps cleanly in the middle sending bright subtle golden zig-zag vibration sparks rippling outward toward Haru's surprised smiling hands (left)! Clear empty green sunlit background headroom in top 25%.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Twilight City Hill Seismic Fault Portal Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "도시가 내려다보이는 저녁빛 언덕 공원! 코미가 교과서 포털을 열어 땅속 깊은 두 암석 층이 엇갈려 부딪치며 황금빛 지진파가 동심원으로 퍼져 나가는 3D 홀로그램을 환상적으로 띄운다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "땅속 암석 층이 큰 힘에 끊어져 흔들림이 퍼지는 게 바로 '지진'이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "찌이잉!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli TWILIGHT CITY HILL OVERLOOK wide hero shot — COMPLETELY NEW EVENING PARK OVERLOOK LOCATION, NO classroom! Standing on a breezy scenic hilltop park terrace overlooking a sparkling golden twilight city skyline under a deep glowing indigo-and-peach sky with shimmering clouds: Haru (bottom-left, amazed pose), Seoyun (bottom-right, sparkling eyes), and hovering cute robot mascot Komi (upper-right) gaze at a dazzling glowing translucent cyan-and-gold 3D earth cutaway hologram rising out of an open science textbook showing layered underground rock plates snapping along a glowing fault crack and radiating concentric golden seismic wave rings upward! Generous clear twilight sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime twilight adventure motion with locked camera. On the glowing twilight city overlook hill, gentle evening breeze stirs grass and distant city lights twinkle softly; hovering Komi's glowing cyan-gold seismic fault hologram pulses gently as concentric golden wave rings expand smoothly outward above the open textbook while Haru and Seoyun watch in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "지진은 땅속 깊은 곳의 암석 층이 큰 힘을 받아 갑자기 끊어지거나 어긋나며 생긴 흔들림이 사방으로 퍼져 나가는 현상이에요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Deep Underground Tectonic Fault Observation Bubble",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 튼튼한 투명 보호 버블을 타고 땅속 깊은 단층대로 쏙! 양쪽에서 거대한 힘에 눌리던 거대한 암석 층이 뚝! 어긋나며 빛나는 지진파 파동이 뿜어져 나온다!",
+      "caption": "지하 깊은 단층대 | 암석이 끊어지는 순간!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 거대한 바위층이 힘을 못 이겨 엇갈리면서 진동이 위로 올라가!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "쿠구궁!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW DRAMATIC UNDERGROUND FAULT-LINE FANTASY CUTAWAY — DO NOT draw a twilight hill, volcano lava, or classroom! Deep inside majestic layered earthy-brown and slate-blue subterranean rock strata, two giant opposing rock slabs press together (subtle glowing cyan push arrows on both sides) and suddenly fracture along a dramatic glowing amber-gold fault crack releasing concentric luminous seismic energy rings rising upward! Floating safely in the upper-left inside a shimmering cool blue transparent shield bubble, Haru and Seoyun watch wide-eyed while cute Komi hovers beside them pointing at the cracking fault line.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Earthquake Safety Museum Miniature Damage Diorama",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "깔끔하고 밝은 지진 안전 체험 박물관! 유리 전시관 속 정교한 도시 모형에서 갈라진 도로, 금이 간 건물, 넘어진 책장, 산사태 등 지진 피해 사례를 차분히 살피며 대비의 중요성을 배운다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "도로가 갈라지고 건물·다리가 무너지거나, 물건이 떨어지는 피해가 생겨.",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "해일이나 산사태까지 올 수 있다니... 미리 대피법을 꼭 알아야겠어!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW MODERN BRIGHT EARTHQUAKE SAFETY MUSEUM EXHIBITION HALL — DO NOT draw an underground cave or classroom! Clean sunlit architectural science museum interior displaying a large sleek glass-cased miniature tabletop city diorama clearly showing cracked asphalt road, leaning small bridge model, fallen tiny bookshelf inside a cutaway room, and miniature hillside landslide (educational safe museum display, NO scary gore, NO real injured people). Seoyun (right) points thoughtfully at the museum diorama while Haru (left) nods seriously holding his notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Classroom Table Drop-Cover-Hold Safety Action",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "실전 안전 대피 훈련 1단계! 실내에서 땅이 흔들릴 땐 즉시 튼튼한 책상 아래로 쏙 들어가 두 손으로 책상 다리를 꼭 잡고 머리와 목을 안전하게 보호한다!",
+      "caption": "실내 대피 1단계 | 탁자 아래 머리·목 보호!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "흔들릴 땐 튼튼한 탁자 아래로! 머리·목을 감싸고 다리를 꼭 잡아!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "쏙! 꽉!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW LOW-ANGLE FLOOR-LEVEL SAFETY DRILL ACTION SHOT inside a bright sunlit Korean school room (wooden floor & clean sturdy wooden study tables)! Kneeling safely low underneath sturdy wooden tables, Haru (left, protective yellow cushion tucked near his neck/head) grips the wooden table leg tightly with a determined brave expression, while Seoyun (right) crouches securely beneath her neighboring sturdy table holding her table legs calmly protecting her head! Hovering Komi (upper-right) displays a bright glowing green checkmark shield icon!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime safety drill motion with locked camera. At floor level under sturdy wooden tables, gentle sunlight dust motes shimmer softly as Haru and Seoyun hold their table legs firmly keeping their heads safely tucked and protected while hovering Komi bobs gently glowing with a green checkmark safety shield. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "실내에서 지진이 나면 떨어지는 물건으로부터 머리와 목을 보호하기 위해 튼튼한 탁자 아래로 들어가 다리를 꼭 잡아요!"
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Cozy Home Kitchen Gas-Valve & Door-Open Safety Check",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "집 안에서 흔들림이 멈춘 직후 확인! 탈출 길이 막히지 않게 현관문을 살짝 열어 두고, 화재를 막기 위해 가스 밸브와 전기 스위치를 꼭 잠근 뒤 방석으로 머리를 보호한다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "가스 밸브를 꼭 잠그고, 문이 안 열릴 수 있으니 현관문도 열어 둬!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "화재도 막고 나갈 길도 확보! 진짜 똑똑한 안전 체크네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT COZY MODERN KOREAN HOME HALLWAY & KITCHEN CORNER — DO NOT draw a schoolroom or museum! Sunlight shines through a clean apartment entryway where the front door stands propped slightly ajar for safe exit. On the kitchen side, Seoyun (right) turns off a sleek round yellow kitchen gas shutoff valve calmly checking safety, while Haru (left) holds a soft blue seat cushion securely above his head smiling attentively toward the open exit door!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sunlit Emergency Stairwell — NO Elevator Rule",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "건물 밖으로 대피할 때 절대 지켜야 할 철칙! 멈출 위험이 큰 엘리베이터는 절대 타지 않고(빨간 X!), 질서 있게 벽을 짚으며 계단으로 침착하게 내려간다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "엘리베이터는 갇힐 수 있으니까 절대 금지! 계단으로 내려가자!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "타닥타닥!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN BUILDING STAIRWELL & ELEVATOR LOBBY, DYNAMIC DIAGONAL SHOT — DO NOT draw a home kitchen or classroom! On the left sits a sleek closed silver elevator door marked clearly with a crisp glowing red hologram 'X' prohibition badge floating in front of it; on the right opens a wide well-lit sunlit emergency staircase descending safely! Haru (left, protecting his head with his backpack/cushion) and Seoyun (right, holding her backpack above her head calmly) briskly walk safely DOWN the stairwell rail side-by-side while hovering Komi guides them with a glowing green safe-exit arrow hologram!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Wide Open School Playground Safe Evacuation High-Five",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "드넓고 안전한 학교 운동장 한가운데 도착! 높은 건물·유리창·담장·전봇대에서 멀리 떨어져 모여 안전을 확인한 뒤, 침착하게 대피 완료한 하루·서윤·코미가 환하게 하이파이브한다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "건물·전봇대에서 멀리 떨어진 넓은 운동장으로 대피 대성공!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "짝!! 안심!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW VAST SUNLIT KOREAN ELEMENTARY SCHOOL PLAYGROUND / OPEN SAND FIELD WIDE SHOT — DO NOT draw a stairwell, kitchen, or museum! Towering far in the distant background are the school building and perimeter fence safely separated by lots of wide open sunny sky and sandy field! Standing right in the open safe center of the huge playground wearing backpacks comfortably, Haru (left) and Seoyun (right) grin happily giving each other a relieved high-five while hovering Komi (upper-right) cheers radiating warm golden sunlit star sparkles!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor celebration motion with locked camera. Across the vast sunlit open school playground safely away from distant buildings, warm breeze flutters Haru's and Seoyun's hair gently as they smile relievedly tapping a cheerful high-five while hovering Komi bobs happily with gentle golden sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "건물 밖으로 나올 때는 엘리베이터 대신 계단을 이용하고, 건물과 전봇대에서 멀리 떨어진 넓은 운동장이나 공원으로 대피해요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Outdoor Safety Training Screen — Coastal & Street Tips",
+      "characters": ["서윤", "하루", "코미"],
+      "scene_summary_ko": "공원 안전 안내 파빌리온에서 상황별 3가지 추가 수칙 점검! 거리(유리·간판 피해 가방으로 머리 보호), 해안가(지진 해일 대비 높은 언덕 대피), 산길(낙석·산사태 주의)!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "바닷가에선 지진 해일 대비해 높은 언덕으로, 길에선 간판·유리를 피해!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "산길에선 산사태·낙석도 조심! 어디에 있든 침착하게 대처하자!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR PARK SAFETY PAVILION KIOSK — DO NOT draw a school playground or museum! Underneath a breezy sunny wooden park pergola overlooking lush green trees, hovering Komi (center) projects THREE crisp glowing translucent cyan mini circular safety icons side by side (NO text): (1) a child shielding their head with a backpack away from glass street signs, (2) a winding arrow running uphill from ocean waves to a safe green hilltop (tsunami evacuation), and (3) a cautionary rock icon away from a steep mountain slope! Haru (left) and Seoyun (right) nod thoughtfully pointing at the icons.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Rooftop Science Observatory Safety Summary Panorama",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "맑은 오후 하늘이 펼쳐진 과학관 옥상 전망대! 코미가 지진 핵심 3대 아이콘(① 암석 끊어짐=지진 원리, ② 탁자 아래 머리·목 보호, ③ 계단·넓은 곳 대피) 홀로그램으로 깔끔하게 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "땅속 암석이 끊어져 생기는 지진! 탁자 아래 보호, 계단으로 넓은 곳 대피!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR SCIENCE OBSERVATORY ROOFTOP TERRACE SUMMARY ILLUSTRATION overlooking a sunny green city park and distant blue hills under a crisp blue sky with fluffy white clouds (NO indoor classroom!). Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving big enthusiastic thumbs-up along a sleek glass terrace railing, while hovering Komi floats cheerfully in upper-center with generous clear sky headroom in top 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text): (1) cracking underground rock layers radiating seismic rings, (2) a safe child crouched protecting their head under a sturdy table, and (3) green footsteps going down stairs toward an open sunny park field!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Steaming Volcanic Hot-Spring Valley Unit-3 Finale Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노을과 따뜻한 온천 김이 모락모락 피어오르는 환상적인 푸른 화산 온천 계곡! 하루·서윤·코미가 '무섭기만 한 줄 알았던 화산·지진이 고마운 선물도 준다고?!' 놀라며 3단원 완결편 EP12를 예고한다!",
+      "caption": "다음 3단원 완결: 위험하지만 고마운 땅! 화산·지진과 공존하기",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 여기 따끈따끈한 온천 김이 모락모락 올라와! 화산 덕분이래!!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화는 3단원 완결! 화산·지진과 슬기롭게 공존하는 비결을 만나자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking cinematic Makoto Shinkai golden-hour sunset OUTDOOR VOLCANIC HOT-SPRING VALLEY OVERLOOK teaser wide shot — COMPLETELY NEW PEACEFUL STEAMING VALLEY LOCATION, NO city or classroom! Warm emerald pine mountains surround a serene misty natural turquoise hot-spring pool nestled among dark smooth volcanic rocks with soft curling white steam clouds glowing golden-pink in the sunset light! Standing cheerfully along a safe wooden footbridge railing beside the steaming spring, Haru (left) waves excited pointing at the warm curling steam, Seoyun (right) smiles serenely holding her blue notebook, and hovering Komi winks mysteriously bathed in warm golden sunset mist!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "지진은 땅속 깊은 곳의 암석 층이 큰 힘을 받아 갑자기 끊어지거나 어긋나면서 생긴 흔들림이 땅을 따라 퍼져 나가는 현상입니다.",
+    "지진이 일어나면 건물·도로·다리 파손, 물건 낙하, 산사태, 지진 해일 같은 피해가 발생할 수 있습니다.",
+    "지진 시 실내에서는 튼튼한 탁자 아래에서 머리와 목을 보호하고, 흔들림이 멈춘 뒤 엘리베이터 대신 계단을 이용해 건물·전봇대에서 떨어진 넓은 곳으로 대피합니다."
+  ],
+  "quiz": [
+    {
+      "question": "지진이 일어나는 가장 알맞은 까닭은 무엇인가요?",
+      "context": "공원 벤치에서 나무 막대를 휘다 부러뜨렸을 때 손으로 전해진 진동을 떠올려 보세요!",
+      "options": [
+        "하늘에서 큰 구름끼리 부딪쳐서",
+        "땅속 깊은 곳의 암석 층이 큰 힘을 받아 갑자기 끊어지거나 어긋나서",
+        "강 하류에 모래가 너무 많이 쌓여서",
+        "차가운 컵 바깥에 물방울이 맺혀서"
+      ],
+      "answer": "2번 (땅속 깊은 곳의 암석 층이 큰 힘을 받아 갑자기 끊어지거나 어긋나서)",
+      "explanation": "단단한 땅속 암석 층이 양쪽에서 큰 힘을 받아 버티다 갑자기 끊어지거나 어긋나면, 그때 생긴 진동이 땅을 따라 사방으로 퍼져 나가 지진이 일어납니다."
+    },
+    {
+      "question": "학교나 집 안에서 지진이 일어나 땅이 흔들릴 때 가장 올바른 행동은 무엇인가요?",
+      "context": "코미와 함께 실내에서 실시한 대피 1단계 훈련을 기억해 보세요!",
+      "options": [
+        "곧바로 엘리베이터를 타고 1층으로 내려간다",
+        "큰 유리창 바로 옆에 바짝 붙어 밖을 내다본다",
+        "튼튼한 탁자 아래로 들어가 다리를 꼭 잡고 머리와 목을 보호한다",
+        "무거운 책장 위에 올라가 기다린다"
+      ],
+      "answer": "3번 (튼튼한 탁자 아래로 들어가 다리를 꼭 잡고 머리와 목을 보호한다)",
+      "explanation": "흔들리는 동안에는 떨어지는 물건이나 깨진 유리로부터 머리와 목을 보호하기 위해 튼튼한 탁자 아래로 들어가 다리를 꼭 잡아야 합니다."
+    },
+    {
+      "question": "흔들림이 멈춘 뒤 건물 밖으로 대피할 때 지켜야 할 올바른 수칙이 아닌 것은 무엇인가요?",
+      "context": "비상 계단과 학교 운동장, 바닷가 대피 수칙을 비교해 보세요!",
+      "options": [
+        "엘리베이터는 멈출 수 있으므로 계단을 이용해 내려간다",
+        "건물·담장·전봇대에서 멀리 떨어진 넓은 운동장이나 공원으로 이동한다",
+        "바닷가에 있을 때는 지진 해일에 대비해 높은 언덕으로 대피한다",
+        "빠르게 나가기 위해 엘리베이터를 먼저 눌러 타고 내려간다"
+      ],
+      "answer": "4번 (빠르게 나가기 위해 엘리베이터를 먼저 눌러 타고 내려간다)",
+      "explanation": "지진 발생 시 전기가 끊기거나 엘리베이터가 멈춰 갇힐 위험이 크므로 반드시 계단을 이용해 넓은 곳으로 안전하게 대피해야 합니다."
+    }
+  ]
+}

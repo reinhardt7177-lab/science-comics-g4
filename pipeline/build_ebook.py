@@ -137,6 +137,39 @@ def render_panel_slot(
     """
 
 
+def render_mobile_panel_card(panel: dict[str, Any], img_rel: str, video_rel: str | None) -> str:
+    pno = panel["panel_no"]
+    summary = esc(panel.get("scene_summary_ko", ""))
+    live_btn = ""
+    video_html = ""
+    if video_rel:
+        live_btn = (
+            f'<button type="button" class="m-live-btn" onclick="toggleMobileVideo(event, {pno})">'
+            f'<span class="live-dot"></span>'
+            f'<span class="m-live-label" id="m-live-label-{pno}">🎬 움직여 보기</span>'
+            f'</button>'
+        )
+        video_html = (
+            f'<video class="m-panel-video" id="m-panel-video-{pno}" src="{esc(video_rel)}" '
+            f'loop muted playsinline preload="metadata"></video>'
+        )
+    return f"""
+    <article class="m-panel-card" id="m-panel-card-{pno}">
+      <div class="m-panel-media" id="m-panel-media-{pno}">
+        <img src="{esc(img_rel)}" alt="컷 {pno:02d}" loading="lazy" onclick="openLightbox(event, '{esc(img_rel)}', '컷 {pno:02d}', '{summary}', '{esc(video_rel or '')}')" />
+        {video_html}
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#{pno:02d}</span>
+        <div class="m-panel-actions">
+          {live_btn}
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, '{esc(img_rel)}', '컷 {pno:02d}', '{summary}', '{esc(video_rel or '')}')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    """
+
+
 def build_html(
     episode: dict[str, Any],
     curriculum: dict[str, Any],
@@ -317,6 +350,28 @@ def build_html(
 
     komi_thumb = next((c["img_rel"] for c in char_assets if c["id"] == "komi"), "")
 
+    # Dedicated portrait-mobile single-column reader cards (zero cropped speech bubbles!)
+    mobile_panels_html = "".join(
+        render_mobile_panel_card(item["panel"], item["img_rel"], item["video_rel"])
+        for item in panel_assets
+    )
+    mobile_summary_html = "".join(
+        f'<div class="m-summary-item"><span class="summary-idx">0{idx}</span><p>{esc(pt)}</p></div>'
+        for idx, pt in enumerate(episode.get("summary_points", []), start=1)
+    )
+    mobile_quiz_html = "".join(
+        f"""
+        <div class="m-quiz-card" id="m-quiz-card-{q_idx}">
+          <div class="m-quiz-q"><span class="q-badge">Q{q_idx + 1}</span> {esc(q['question'])}</div>
+          <div class="m-quiz-opts">
+            {''.join(f'<button type="button" class="quiz-opt m-quiz-opt" data-q="{q_idx}" data-opt="{o_idx}" onclick="answerMobileQuiz(event, {q_idx}, {o_idx})"><span class="opt-num">{o_idx + 1}</span><span>{esc(opt)}</span></button>' for o_idx, opt in enumerate(q.get('options', [])))}
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-{q_idx}">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        """
+        for q_idx, q in enumerate(episode.get("quiz", []))
+    )
+
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -339,8 +394,9 @@ def build_html(
     --ink-soft: #5c4f45;
     --accent-cyan: #1084b5;
     --ribbon: #b92836;
-    /* Full-screen grand hardcover sizing */
+    /* Full-screen grand hardcover sizing (dvh keeps mobile browser bars safe) */
     --page-h: calc(100vh - 94px);
+    --page-h: calc(100dvh - 94px);
     --page-w: min(calc((100vw - 40px) / 2), calc(var(--page-h) * 0.80));
   }}
 
@@ -368,14 +424,19 @@ def build_html(
   }}
   .brand-pill {{
     display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 13.5px;
+    min-width: 0; overflow: hidden;
+  }}
+  .brand-title-text {{
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }}
   .brand-emblem {{
     font-family: "Jua", "Noto Sans KR", sans-serif;
     background: linear-gradient(135deg, var(--gold-bright), #c89438);
     color: #1c130b; padding: 3px 11px; border-radius: 999px; font-size: 13px; letter-spacing: 0.02em;
     box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    white-space: nowrap; flex-shrink: 0;
   }}
-  .top-actions {{ display: flex; align-items: center; gap: 7px; }}
+  .top-actions {{ display: flex; align-items: center; gap: 7px; flex-shrink: 0; }}
   .tool-btn {{
     background: rgba(255, 248, 236, 0.12);
     border: 1px solid rgba(230, 190, 106, 0.34);
@@ -383,6 +444,7 @@ def build_html(
     font-size: 12px; font-weight: 700; cursor: pointer;
     backdrop-filter: blur(8px); transition: all 0.16s ease;
     text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    white-space: nowrap; flex-shrink: 0;
   }}
   .tool-btn:hover {{
     background: rgba(230, 190, 106, 0.28); border-color: var(--gold-bright); transform: translateY(-1px);
@@ -771,6 +833,7 @@ def build_html(
     display: flex; align-items: center; justify-content: center; font-size: 14px;
     transition: transform 0.15s ease, background 0.15s ease;
     box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    flex-shrink: 0; white-space: nowrap;
   }}
   .zoom-btn:hover {{ transform: scale(1.1); background: #fff; }}
 
@@ -782,6 +845,7 @@ def build_html(
     cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
     box-shadow: 0 4px 14px rgba(13, 137, 189, 0.5);
     transition: transform 0.16s ease, filter 0.16s ease;
+    white-space: nowrap; flex-shrink: 0; line-height: 1.1;
   }}
   .live-toggle-btn:hover {{ transform: translateY(-1px) scale(1.04); filter: brightness(1.08); }}
   .live-dot {{
@@ -983,6 +1047,7 @@ def build_html(
     border: 1px solid rgba(230, 190, 106, 0.35);
     padding: 5px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
     cursor: pointer; transition: all 0.15s ease;
+    white-space: nowrap; flex-shrink: 0;
   }}
   .nav-btn:hover:not(:disabled) {{ background: var(--gold); color: #1b140d; }}
   .nav-btn:disabled {{ opacity: 0.35; cursor: not-allowed; }}
@@ -1050,9 +1115,154 @@ def build_html(
   }}
   .shelf-ep.current .shelf-ep-badge {{ background: var(--gold); color: #1b140d; }}
 
+  /* Portrait Mobile Vertical Comic Reader (hidden on desktop/landscape) */
+  .mobile-reader {{ display: none; }}
+
   @media (max-width: 900px) {{
     .char-portrait {{ width: 78px; }}
     .quiz-opts {{ grid-template-columns: 1fr; }}
+  }}
+
+  /* Landscape Phone Optimization: ultra-slim chrome + crisp non-overlapping controls */
+  @media (max-height: 540px) and (orientation: landscape) {{
+    :root {{
+      --page-h: calc(100dvh - 76px);
+      --page-w: min(calc((100vw - 24px) / 2), calc(var(--page-h) * 0.88));
+    }}
+    .topbar {{ height: 34px; padding: 0 10px; background: rgba(14, 9, 6, 0.9); }}
+    .brand-pill {{ gap: 6px; font-size: 11.5px; }}
+    .brand-emblem {{ font-size: 11px; padding: 2px 8px; }}
+    .tool-btn {{ padding: 3px 8px; font-size: 11px; border-radius: 7px; }}
+    .tool-btn .btn-txt {{ display: none; }}
+    .stage {{ padding: 36px 10px 38px; }}
+    .page-inner {{ padding: 7px 10px 5px; }}
+    .running-header {{
+      font-size: 9px; padding-bottom: 3px; margin-bottom: 4px;
+      white-space: nowrap; overflow: hidden; gap: 6px;
+    }}
+    .rh-title {{ overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }}
+    .comic-page .two-panel-stack {{ gap: 4px; }}
+    .panel-frame {{ width: auto; height: 100%; max-width: 100%; aspect-ratio: 4 / 3; }}
+    .panel-img, .panel-video {{ object-fit: contain; }}
+    .panel-num-chip {{ left: 4px; bottom: 4px; font-size: 9px; padding: 1px 5px; }}
+    .zoom-btn {{ right: 4px; bottom: 4px; width: 22px; height: 22px; font-size: 11px; border-radius: 6px; }}
+    .live-toggle-btn {{
+      right: 30px; bottom: 4px; padding: 2px 7px; height: 22px;
+      font-size: 9.5px; gap: 4px; border-width: 1px;
+    }}
+    .live-dot {{ width: 5px; height: 5px; }}
+    .page-folio {{ font-size: 8.5px; margin-top: 2px; }}
+    .bottombar {{
+      bottom: 3px; padding: 3px 10px; gap: 8px; max-width: calc(100vw - 16px);
+    }}
+    .nav-btn {{ padding: 3px 9px; font-size: 11px; }}
+    .page-indicator {{ font-size: 10.5px; min-width: auto; white-space: nowrap; }}
+    .spread-dots {{ gap: 4px; }}
+    .dot {{ width: 6px; height: 6px; }}
+    .dot.active {{ width: 15px; }}
+  }}
+
+  /* Portrait Phone Optimization: switch to full-width uncropped webtoon reader */
+  @media (max-width: 720px) and (orientation: portrait), (max-width: 540px) {{
+    html, body {{
+      height: auto; min-height: 100%; overflow-y: auto; overflow-x: hidden;
+      -webkit-overflow-scrolling: touch; user-select: auto;
+    }}
+    .topbar {{
+      position: sticky; height: 44px; padding: 0 10px;
+      background: rgba(18, 12, 8, 0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(230, 190, 106, 0.25);
+    }}
+    .brand-pill {{ gap: 6px; font-size: 12px; }}
+    .brand-emblem {{ font-size: 11.5px; padding: 3px 8px; }}
+    .brand-title-text {{ font-size: 12px; }}
+    .top-actions {{ gap: 5px; }}
+    .tool-btn {{ padding: 5px 8px; font-size: 12px; border-radius: 8px; }}
+    .tool-btn .btn-txt {{ display: none; }}
+    .stage, .bottombar {{ display: none !important; }}
+
+    .mobile-reader {{
+      display: flex; flex-direction: column; gap: 16px;
+      max-width: 600px; margin: 0 auto; padding: 14px 12px 44px;
+    }}
+    .m-cover-card {{
+      background: linear-gradient(155deg, var(--cover-navy-1), var(--cover-navy-2));
+      border: 2px solid var(--gold); border-radius: 16px; padding: 16px; color: #fff;
+      box-shadow: 0 12px 26px rgba(0,0,0,0.45);
+    }}
+    .m-cover-card .cover-title {{ font-size: 23px; margin: 6px 0 4px; color: #fff; }}
+    .m-cover-card .cover-sub {{ font-size: 13px; color: rgba(255,248,234,0.85); margin: 0 0 12px; line-height: 1.45; }}
+    .m-cover-img {{
+      width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
+      border: 2px solid rgba(255,224,138,0.75);
+    }}
+    .m-cover-img img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
+    .m-card {{
+      background: var(--paper); color: var(--ink); border-radius: 14px;
+      padding: 15px 14px; border: 1.5px solid rgba(230,190,106,0.45);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.28);
+    }}
+    .m-card h3 {{
+      font-family: "Jua", sans-serif; font-weight: 400; font-size: 18px;
+      margin: 0 0 10px; color: #1d2b49;
+    }}
+    .m-panel-card {{
+      background: var(--paper); border-radius: 14px; overflow: hidden;
+      border: 1.5px solid rgba(230,190,106,0.5);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.34);
+    }}
+    .m-panel-media {{
+      position: relative; width: 100%; aspect-ratio: 4 / 3; background: #1b1613;
+    }}
+    .m-panel-media img {{ width: 100%; height: 100%; object-fit: contain; display: block; }}
+    .m-panel-video {{
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+      display: none; background: #000;
+    }}
+    .m-panel-media.playing .m-panel-video {{ display: block; }}
+    .m-panel-bar {{
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 8px 10px; background: #f3ecdc; border-top: 1px solid rgba(38,28,24,0.12);
+    }}
+    .m-panel-num {{
+      background: #1d2b49; color: #ffe08a; font-size: 12px; font-weight: 900;
+      padding: 3px 9px; border-radius: 6px;
+    }}
+    .m-panel-actions {{ display: flex; gap: 6px; align-items: center; }}
+    .m-live-btn {{
+      background: linear-gradient(135deg, #0d89bd, #125891);
+      color: #fff; border: 1.5px solid #82dcff; border-radius: 999px;
+      padding: 5px 12px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }}
+    .m-zoom-btn {{
+      background: #fff; color: #1d2b49; border: 1.5px solid rgba(29,43,73,0.28);
+      border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 800;
+      cursor: pointer; white-space: nowrap;
+    }}
+    .m-summary-img {{
+      width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden;
+      border: 1.5px solid rgba(29,43,73,0.25); margin-bottom: 10px;
+    }}
+    .m-summary-img img {{ width: 100%; height: 100%; object-fit: contain; background: #1d1612; display: block; }}
+    .m-summary-item {{
+      display: flex; gap: 10px; align-items: center; padding: 9px 10px;
+      background: #fffefb; border-radius: 10px; border-left: 4px solid #1d2b49;
+      margin-bottom: 8px;
+    }}
+    .m-summary-item p {{ margin: 0; font-size: 14px; line-height: 1.48; font-weight: 700; }}
+    .m-quiz-card {{
+      background: #fffefb; border: 1.5px solid rgba(29,43,73,0.18); border-radius: 12px;
+      padding: 12px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 8px;
+    }}
+    .m-quiz-q {{ font-family: "Jua", sans-serif; font-size: 16.5px; line-height: 1.4; color: #182542; }}
+    .m-quiz-opts {{ display: flex; flex-direction: column; gap: 7px; }}
+    .m-quiz-opt {{ width: 100%; padding: 10px; font-size: 13.5px; }}
+    .m-char-list {{ display: flex; flex-direction: column; gap: 8px; }}
+    .m-char-list .char-card {{ padding: 10px; }}
+    .m-char-list .char-portrait {{ width: 64px; height: 74px; }}
+    .m-footer-actions {{ display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }}
+    .m-footer-actions .back-btn {{ flex: 1; text-align: center; font-size: 13px; padding: 10px 12px; }}
   }}
 </style>
 </head>
@@ -1061,13 +1271,13 @@ def build_html(
 <header class="topbar">
   <div class="brand-pill">
     <span class="brand-emblem">교과서 코믹스</span>
-    <span>초등 4학년 과학 · {esc(ep_num_label)} {esc(episode['title'])}</span>
+    <span class="brand-title-text">{esc(ep_num_label)} {esc(episode['title'])}</span>
   </div>
   <div class="top-actions">
-    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()">🔊 책장 소리 ON</button>
-    <button class="tool-btn" onclick="toggleDrawer()">📚 34화 책장</button>
-    <a class="tool-btn" href="{esc(print_html_rel)}" target="_blank">🖨️ A4 인쇄본</a>
-    <button class="tool-btn" onclick="toggleFullscreen()">⛶ 전체화면</button>
+    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()" title="책장 소리">🔊<span class="btn-txt"> 책장 소리 ON</span></button>
+    <button class="tool-btn" onclick="toggleDrawer()" title="34화 책장">📚<span class="btn-txt"> 34화 책장</span></button>
+    <a class="tool-btn" href="{esc(print_html_rel)}" target="_blank" title="A4 인쇄본">🖨️<span class="btn-txt"> A4 인쇄본</span></a>
+    <button class="tool-btn" onclick="toggleFullscreen()" title="전체화면">⛶<span class="btn-txt"> 전체화면</span></button>
   </div>
 </header>
 
@@ -1254,6 +1464,54 @@ def build_html(
   </div>
 </main>
 
+<!-- Dedicated Portrait Mobile Vertical Comic Reader -->
+<section class="mobile-reader" aria-label="모바일 세로 읽기 전자책">
+  <div class="m-cover-card">
+    <div class="cover-top-row">
+      <span class="cover-series-tag">{esc(episode['unit_title'])}</span>
+      <span class="cover-vol-tag">{esc(ep_num_label)}</span>
+    </div>
+    <h1 class="cover-title">{esc(episode['title'])}</h1>
+    <p class="cover-sub">{esc(episode.get('subtitle', ''))}</p>
+    <div class="m-cover-img"><img src="{esc(cover_img_rel)}" alt="표지 일러스트" /></div>
+  </div>
+
+  <div class="m-card">
+    <h3>🎯 이번 화 과학 핵심</h3>
+    <ul class="goals-list">{goals_html}</ul>
+  </div>
+
+  <div class="m-card">
+    <h3>✨ 과학 탐험대 3인방</h3>
+    <div class="m-char-list">{char_cards_html}</div>
+  </div>
+
+  {mobile_panels_html}
+
+  <div class="m-card">
+    <h3>🤖 코미의 핵심 3줄 정리</h3>
+    <div class="m-summary-img"><img src="{esc(summary_panel_img_rel)}" alt="핵심 과학 원리" /></div>
+    {mobile_summary_html}
+  </div>
+
+  <div class="m-card">
+    <h3>📝 콕콕 눌러 푸는 문해력 퀴즈</h3>
+    {mobile_quiz_html}
+    <div class="stamp-banner" id="m-quiz-stamp" data-done="{esc(stamp_text)}">⬜ 3문항을 모두 맞히면 인증 도장이 쾅! 찍혀요</div>
+  </div>
+
+  <div class="m-cover-card">
+    <span class="next-label">다음 화 예고 · {esc(next_id)}</span>
+    <h3 style="margin:6px 0 4px;font-family:'Jua',sans-serif;font-weight:400;font-size:20px;">{esc(next_title)}</h3>
+    <p style="margin:0;font-size:13px;color:rgba(244,236,222,0.85);">{esc(next_unit)}</p>
+    <div class="m-footer-actions">
+      <button type="button" class="back-btn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})">↑ 맨 위로</button>
+      <button type="button" class="back-btn secondary" onclick="toggleDrawer(event)">📚 34화 책장</button>
+      <a class="back-btn secondary" href="../../../library.html">🏛️ 서재 홈</a>
+    </div>
+  </div>
+</section>
+
 <nav class="bottombar">
   <button class="nav-btn" id="prev-btn" onclick="prevPage()">← 이전</button>
   <div class="spread-dots" id="spread-dots"></div>
@@ -1382,6 +1640,63 @@ def build_html(
       const label = frame.querySelector(".live-label");
       if (label) label.textContent = "🎬 움직여 보기";
     }});
+    document.querySelectorAll(".m-panel-media.playing").forEach((media) => {{
+      const vid = media.querySelector("video");
+      if (vid) vid.pause();
+      media.classList.remove("playing");
+      const pno = media.id.replace("m-panel-media-", "");
+      const label = document.getElementById("m-live-label-" + pno);
+      if (label) label.textContent = "🎬 움직여 보기";
+    }});
+  }}
+
+  function toggleMobileVideo(e, panelNo) {{
+    e.stopPropagation();
+    const media = document.getElementById("m-panel-media-" + panelNo);
+    const video = document.getElementById("m-panel-video-" + panelNo);
+    const label = document.getElementById("m-live-label-" + panelNo);
+    if (!video || !media) return;
+    if (media.classList.contains("playing")) {{
+      video.pause();
+      media.classList.remove("playing");
+      if (label) label.textContent = "🎬 움직여 보기";
+    }} else {{
+      pauseAllInlineVideos();
+      media.classList.add("playing");
+      video.currentTime = 0;
+      video.play();
+      if (label) label.textContent = "🖼️ 만화로 보기";
+    }}
+  }}
+
+  function answerMobileQuiz(e, qIdx, optIdx) {{
+    e.stopPropagation();
+    const q = QUIZ_DATA[qIdx];
+    const ansMatch = String(q.answer).match(/(\\d+)/);
+    const correctIndex = ansMatch ? parseInt(ansMatch[1], 10) - 1 : 0;
+    const isCorrect = optIdx === correctIndex;
+    const card = document.getElementById("m-quiz-card-" + qIdx);
+    card.querySelectorAll(".m-quiz-opt").forEach((btn, i) => {{
+      btn.classList.remove("correct", "wrong");
+      if (i === correctIndex && isCorrect) btn.classList.add("correct");
+      if (i === optIdx && !isCorrect) btn.classList.add("wrong");
+    }});
+    const fb = document.getElementById("m-quiz-fb-" + qIdx);
+    fb.className = "quiz-feedback " + (isCorrect ? "ok" : "no");
+    fb.innerHTML = isCorrect
+      ? "<strong>⭕ 정답입니다!</strong><br/>" + q.explanation
+      : "<strong>❌ 아쉬워요!</strong> 다시 한 번 골라 볼까요?";
+    playChime(isCorrect);
+    if (isCorrect) {{
+      solvedSet.add(qIdx);
+      if (solvedSet.size >= QUIZ_DATA.length) {{
+        const stamp = document.getElementById("m-quiz-stamp");
+        if (stamp) {{
+          stamp.classList.add("show");
+          stamp.textContent = stamp.dataset.done;
+        }}
+      }}
+    }}
   }}
 
   function updateBook() {{

@@ -20,8 +20,9 @@
     --ink-soft: #5c4f45;
     --accent-cyan: #1084b5;
     --ribbon: #b92836;
-    /* Full-screen grand hardcover sizing */
+    /* Full-screen grand hardcover sizing (dvh keeps mobile browser bars safe) */
     --page-h: calc(100vh - 94px);
+    --page-h: calc(100dvh - 94px);
     --page-w: min(calc((100vw - 40px) / 2), calc(var(--page-h) * 0.80));
   }
 
@@ -49,14 +50,19 @@
   }
   .brand-pill {
     display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 13.5px;
+    min-width: 0; overflow: hidden;
+  }
+  .brand-title-text {
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
   .brand-emblem {
     font-family: "Jua", "Noto Sans KR", sans-serif;
     background: linear-gradient(135deg, var(--gold-bright), #c89438);
     color: #1c130b; padding: 3px 11px; border-radius: 999px; font-size: 13px; letter-spacing: 0.02em;
     box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    white-space: nowrap; flex-shrink: 0;
   }
-  .top-actions { display: flex; align-items: center; gap: 7px; }
+  .top-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
   .tool-btn {
     background: rgba(255, 248, 236, 0.12);
     border: 1px solid rgba(230, 190, 106, 0.34);
@@ -64,6 +70,7 @@
     font-size: 12px; font-weight: 700; cursor: pointer;
     backdrop-filter: blur(8px); transition: all 0.16s ease;
     text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    white-space: nowrap; flex-shrink: 0;
   }
   .tool-btn:hover {
     background: rgba(230, 190, 106, 0.28); border-color: var(--gold-bright); transform: translateY(-1px);
@@ -452,6 +459,7 @@
     display: flex; align-items: center; justify-content: center; font-size: 14px;
     transition: transform 0.15s ease, background 0.15s ease;
     box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    flex-shrink: 0; white-space: nowrap;
   }
   .zoom-btn:hover { transform: scale(1.1); background: #fff; }
 
@@ -463,6 +471,7 @@
     cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
     box-shadow: 0 4px 14px rgba(13, 137, 189, 0.5);
     transition: transform 0.16s ease, filter 0.16s ease;
+    white-space: nowrap; flex-shrink: 0; line-height: 1.1;
   }
   .live-toggle-btn:hover { transform: translateY(-1px) scale(1.04); filter: brightness(1.08); }
   .live-dot {
@@ -664,6 +673,7 @@
     border: 1px solid rgba(230, 190, 106, 0.35);
     padding: 5px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
     cursor: pointer; transition: all 0.15s ease;
+    white-space: nowrap; flex-shrink: 0;
   }
   .nav-btn:hover:not(:disabled) { background: var(--gold); color: #1b140d; }
   .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
@@ -731,9 +741,154 @@
   }
   .shelf-ep.current .shelf-ep-badge { background: var(--gold); color: #1b140d; }
 
+  /* Portrait Mobile Vertical Comic Reader (hidden on desktop/landscape) */
+  .mobile-reader { display: none; }
+
   @media (max-width: 900px) {
     .char-portrait { width: 78px; }
     .quiz-opts { grid-template-columns: 1fr; }
+  }
+
+  /* Landscape Phone Optimization: ultra-slim chrome + crisp non-overlapping controls */
+  @media (max-height: 540px) and (orientation: landscape) {
+    :root {
+      --page-h: calc(100dvh - 76px);
+      --page-w: min(calc((100vw - 24px) / 2), calc(var(--page-h) * 0.88));
+    }
+    .topbar { height: 34px; padding: 0 10px; background: rgba(14, 9, 6, 0.9); }
+    .brand-pill { gap: 6px; font-size: 11.5px; }
+    .brand-emblem { font-size: 11px; padding: 2px 8px; }
+    .tool-btn { padding: 3px 8px; font-size: 11px; border-radius: 7px; }
+    .tool-btn .btn-txt { display: none; }
+    .stage { padding: 36px 10px 38px; }
+    .page-inner { padding: 7px 10px 5px; }
+    .running-header {
+      font-size: 9px; padding-bottom: 3px; margin-bottom: 4px;
+      white-space: nowrap; overflow: hidden; gap: 6px;
+    }
+    .rh-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .comic-page .two-panel-stack { gap: 4px; }
+    .panel-frame { width: auto; height: 100%; max-width: 100%; aspect-ratio: 4 / 3; }
+    .panel-img, .panel-video { object-fit: contain; }
+    .panel-num-chip { left: 4px; bottom: 4px; font-size: 9px; padding: 1px 5px; }
+    .zoom-btn { right: 4px; bottom: 4px; width: 22px; height: 22px; font-size: 11px; border-radius: 6px; }
+    .live-toggle-btn {
+      right: 30px; bottom: 4px; padding: 2px 7px; height: 22px;
+      font-size: 9.5px; gap: 4px; border-width: 1px;
+    }
+    .live-dot { width: 5px; height: 5px; }
+    .page-folio { font-size: 8.5px; margin-top: 2px; }
+    .bottombar {
+      bottom: 3px; padding: 3px 10px; gap: 8px; max-width: calc(100vw - 16px);
+    }
+    .nav-btn { padding: 3px 9px; font-size: 11px; }
+    .page-indicator { font-size: 10.5px; min-width: auto; white-space: nowrap; }
+    .spread-dots { gap: 4px; }
+    .dot { width: 6px; height: 6px; }
+    .dot.active { width: 15px; }
+  }
+
+  /* Portrait Phone Optimization: switch to full-width uncropped webtoon reader */
+  @media (max-width: 720px) and (orientation: portrait), (max-width: 540px) {
+    html, body {
+      height: auto; min-height: 100%; overflow-y: auto; overflow-x: hidden;
+      -webkit-overflow-scrolling: touch; user-select: auto;
+    }
+    .topbar {
+      position: sticky; height: 44px; padding: 0 10px;
+      background: rgba(18, 12, 8, 0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(230, 190, 106, 0.25);
+    }
+    .brand-pill { gap: 6px; font-size: 12px; }
+    .brand-emblem { font-size: 11.5px; padding: 3px 8px; }
+    .brand-title-text { font-size: 12px; }
+    .top-actions { gap: 5px; }
+    .tool-btn { padding: 5px 8px; font-size: 12px; border-radius: 8px; }
+    .tool-btn .btn-txt { display: none; }
+    .stage, .bottombar { display: none !important; }
+
+    .mobile-reader {
+      display: flex; flex-direction: column; gap: 16px;
+      max-width: 600px; margin: 0 auto; padding: 14px 12px 44px;
+    }
+    .m-cover-card {
+      background: linear-gradient(155deg, var(--cover-navy-1), var(--cover-navy-2));
+      border: 2px solid var(--gold); border-radius: 16px; padding: 16px; color: #fff;
+      box-shadow: 0 12px 26px rgba(0,0,0,0.45);
+    }
+    .m-cover-card .cover-title { font-size: 23px; margin: 6px 0 4px; color: #fff; }
+    .m-cover-card .cover-sub { font-size: 13px; color: rgba(255,248,234,0.85); margin: 0 0 12px; line-height: 1.45; }
+    .m-cover-img {
+      width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
+      border: 2px solid rgba(255,224,138,0.75);
+    }
+    .m-cover-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .m-card {
+      background: var(--paper); color: var(--ink); border-radius: 14px;
+      padding: 15px 14px; border: 1.5px solid rgba(230,190,106,0.45);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.28);
+    }
+    .m-card h3 {
+      font-family: "Jua", sans-serif; font-weight: 400; font-size: 18px;
+      margin: 0 0 10px; color: #1d2b49;
+    }
+    .m-panel-card {
+      background: var(--paper); border-radius: 14px; overflow: hidden;
+      border: 1.5px solid rgba(230,190,106,0.5);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.34);
+    }
+    .m-panel-media {
+      position: relative; width: 100%; aspect-ratio: 4 / 3; background: #1b1613;
+    }
+    .m-panel-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .m-panel-video {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+      display: none; background: #000;
+    }
+    .m-panel-media.playing .m-panel-video { display: block; }
+    .m-panel-bar {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 8px 10px; background: #f3ecdc; border-top: 1px solid rgba(38,28,24,0.12);
+    }
+    .m-panel-num {
+      background: #1d2b49; color: #ffe08a; font-size: 12px; font-weight: 900;
+      padding: 3px 9px; border-radius: 6px;
+    }
+    .m-panel-actions { display: flex; gap: 6px; align-items: center; }
+    .m-live-btn {
+      background: linear-gradient(135deg, #0d89bd, #125891);
+      color: #fff; border: 1.5px solid #82dcff; border-radius: 999px;
+      padding: 5px 12px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .m-zoom-btn {
+      background: #fff; color: #1d2b49; border: 1.5px solid rgba(29,43,73,0.28);
+      border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 800;
+      cursor: pointer; white-space: nowrap;
+    }
+    .m-summary-img {
+      width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden;
+      border: 1.5px solid rgba(29,43,73,0.25); margin-bottom: 10px;
+    }
+    .m-summary-img img { width: 100%; height: 100%; object-fit: contain; background: #1d1612; display: block; }
+    .m-summary-item {
+      display: flex; gap: 10px; align-items: center; padding: 9px 10px;
+      background: #fffefb; border-radius: 10px; border-left: 4px solid #1d2b49;
+      margin-bottom: 8px;
+    }
+    .m-summary-item p { margin: 0; font-size: 14px; line-height: 1.48; font-weight: 700; }
+    .m-quiz-card {
+      background: #fffefb; border: 1.5px solid rgba(29,43,73,0.18); border-radius: 12px;
+      padding: 12px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 8px;
+    }
+    .m-quiz-q { font-family: "Jua", sans-serif; font-size: 16.5px; line-height: 1.4; color: #182542; }
+    .m-quiz-opts { display: flex; flex-direction: column; gap: 7px; }
+    .m-quiz-opt { width: 100%; padding: 10px; font-size: 13.5px; }
+    .m-char-list { display: flex; flex-direction: column; gap: 8px; }
+    .m-char-list .char-card { padding: 10px; }
+    .m-char-list .char-portrait { width: 64px; height: 74px; }
+    .m-footer-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .m-footer-actions .back-btn { flex: 1; text-align: center; font-size: 13px; padding: 10px 12px; }
   }
 </style>
 </head>
@@ -742,13 +897,13 @@
 <header class="topbar">
   <div class="brand-pill">
     <span class="brand-emblem">교과서 코믹스</span>
-    <span>초등 4학년 과학 · EP04 길을 잃었어! 나침반과 생활 속 자석 발명</span>
+    <span class="brand-title-text">EP04 길을 잃었어! 나침반과 생활 속 자석 발명</span>
   </div>
   <div class="top-actions">
-    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()">🔊 책장 소리 ON</button>
-    <button class="tool-btn" onclick="toggleDrawer()">📚 34화 책장</button>
-    <a class="tool-btn" href="../comic_out/S1_U1_EP04_compass_print.html" target="_blank">🖨️ A4 인쇄본</a>
-    <button class="tool-btn" onclick="toggleFullscreen()">⛶ 전체화면</button>
+    <button class="tool-btn active" id="sound-btn" onclick="toggleSound()" title="책장 소리">🔊<span class="btn-txt"> 책장 소리 ON</span></button>
+    <button class="tool-btn" onclick="toggleDrawer()" title="34화 책장">📚<span class="btn-txt"> 34화 책장</span></button>
+    <a class="tool-btn" href="../comic_out/S1_U1_EP04_compass_print.html" target="_blank" title="A4 인쇄본">🖨️<span class="btn-txt"> A4 인쇄본</span></a>
+    <button class="tool-btn" onclick="toggleFullscreen()" title="전체화면">⛶<span class="btn-txt"> 전체화면</span></button>
   </div>
 </header>
 
@@ -1298,6 +1453,300 @@
   </div>
 </main>
 
+<!-- Dedicated Portrait Mobile Vertical Comic Reader -->
+<section class="mobile-reader" aria-label="모바일 세로 읽기 전자책">
+  <div class="m-cover-card">
+    <div class="cover-top-row">
+      <span class="cover-series-tag">1단원. 자석의 이용</span>
+      <span class="cover-vol-tag">EP04</span>
+    </div>
+    <h1 class="cover-title">길을 잃었어! 나침반과 생활 속 자석 발명</h1>
+    <p class="cover-sub">나침반 바늘은 왜 항상 북쪽을 가리킬까? 자석으로 만드는 신박한 발명품!</p>
+    <div class="m-cover-img"><img src="assets/cover_art.png" alt="표지 일러스트" /></div>
+  </div>
+
+  <div class="m-card">
+    <h3>🎯 이번 화 과학 핵심</h3>
+    <ul class="goals-list">
+        <li>
+          <span class="goal-num">1</span>
+          <span>물에 띄운 막대자석과 나침반 바늘은 자유롭게 돌다 멈추면 언제나 일정한 방향(북쪽과 남쪽)을 가리킨다</span>
+        </li>
+        
+        <li>
+          <span class="goal-num">2</span>
+          <span>나침반 바늘도 작은 자석이므로, 가까이 자석을 대면 다른 극끼리 끌어당겨 바늘 방향이 돌아간다</span>
+        </li>
+        
+        <li>
+          <span class="goal-num">3</span>
+          <span>자석의 성질(철을 당김, 척력·인력, 방향성)을 이용해 냉장고 문, 자석 필통, 나침반 등 편리한 발명품을 만든다</span>
+        </li>
+        </ul>
+  </div>
+
+  <div class="m-card">
+    <h3>✨ 과학 탐험대 3인방</h3>
+    <div class="m-char-list">
+        <div class="char-card" style="--char-accent:#e09f24; --char-bg:#fff9eb;">
+          <div class="char-portrait"><img src="assets/char_haru_portrait.png" alt="하루" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>하루</strong>
+              <span class="char-role-pill">호기심·행동파 초등 4학년 주인공</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#호기심MAX</span><span class="char-tag">#행동파</span><span class="char-tag">#오개념담당</span></div>
+            <p class="char-desc">에너지 넘치고 호기심이 강해 뭐든 먼저 만져보고 시도하는 밝은 소년. 학생들의 흔한 오개념을 대변해 재미를 만든다.</p>
+            <div class="char-quote">“일단 직접 해보면 알지! 어, 왜 안 붙어?!”</div>
+          </div>
+        </div>
+        
+        <div class="char-card" style="--char-accent:#289270; --char-bg:#eefbf5;">
+          <div class="char-portrait"><img src="assets/char_seoyun_portrait.png" alt="서윤" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>서윤</strong>
+              <span class="char-role-pill">관찰·논리파 초등 4학년 파트너</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#관찰천재</span><span class="char-tag">#실험노트</span><span class="char-tag">#논리왕</span></div>
+            <p class="char-desc">차분하고 관찰력이 뛰어나며 실험 기록을 꼼꼼히 챙기는 똑똑한 소녀. 하루의 엉뚱한 추측을 과학적 근거로 짚어준다.</p>
+            <div class="char-quote">“잠깐! 반짝인다고 다 철은 아니야, 비교해 보자!”</div>
+          </div>
+        </div>
+        
+        <div class="char-card" style="--char-accent:#1387b8; --char-bg:#edf9ff;">
+          <div class="char-portrait"><img src="assets/char_komi_portrait.png" alt="코미" /></div>
+          <div class="char-info">
+            <div class="char-name-row">
+              <strong>코미</strong>
+              <span class="char-role-pill">교과서 속 AI 과학 탐험 마스코트</span>
+            </div>
+            <div class="char-tags"><span class="char-tag">#교과서AI</span><span class="char-tag">#홀로그램스캔</span><span class="char-tag">#원리요정</span></div>
+            <p class="char-desc">교과서가 펼쳐지면 빛과 함께 튀어나오는 유쾌한 미니 과학 로봇. 원리를 눈앞에 홀로그램으로 보여주며 아이들을 탐험 세계로 안내한다.</p>
+            <div class="char-quote">“삐빅! 눈에 안 보이는 과학 원리, 바로 스캔해 줄게!”</div>
+          </div>
+        </div>
+        </div>
+  </div>
+
+  
+    <article class="m-panel-card" id="m-panel-card-1">
+      <div class="m-panel-media" id="m-panel-media-1">
+        <img src="assets/panel_01.png" alt="컷 01" loading="lazy" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '과학실 책상 위 물이 담긴 투명 수조! 하루가 스티로폼 조각 위에 올려 물에 띄운 막대자석을 손가락으로 빙글 돌렸는데, 돌다 멈추면 매번 똑같은 방향을 가리켜 깜짝 놀란다.', 'assets/ep04_panel01_i2v.mp4')" />
+        <video class="m-panel-video" id="m-panel-video-1" src="assets/ep04_panel01_i2v.mp4" loop muted playsinline preload="metadata"></video>
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#01</span>
+        <div class="m-panel-actions">
+          <button type="button" class="m-live-btn" onclick="toggleMobileVideo(event, 1)"><span class="live-dot"></span><span class="m-live-label" id="m-live-label-1">🎬 움직여 보기</span></button>
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_01.png', '컷 01', '과학실 책상 위 물이 담긴 투명 수조! 하루가 스티로폼 조각 위에 올려 물에 띄운 막대자석을 손가락으로 빙글 돌렸는데, 돌다 멈추면 매번 똑같은 방향을 가리켜 깜짝 놀란다.', 'assets/ep04_panel01_i2v.mp4')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-2">
+      <div class="m-panel-media" id="m-panel-media-2">
+        <img src="assets/panel_02.png" alt="컷 02" loading="lazy" onclick="openLightbox(event, 'assets/panel_02.png', '컷 02', '서윤이가 수조 옆 책상에 진짜 나침반을 딱 올려놓자, 나침반의 빨간 바늘과 물에 띄운 막대자석의 빨간 끝이 정확히 같은 방향(북쪽)을 나란히 가리킨다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#02</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_02.png', '컷 02', '서윤이가 수조 옆 책상에 진짜 나침반을 딱 올려놓자, 나침반의 빨간 바늘과 물에 띄운 막대자석의 빨간 끝이 정확히 같은 방향(북쪽)을 나란히 가리킨다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-3">
+      <div class="m-panel-media" id="m-panel-media-3">
+        <img src="assets/panel_03.png" alt="컷 03" loading="lazy" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '코미가 교과서 위에서 반짝 등장해 교실 공중에 거대한 지구 홀로그램과 황금빛·하늘빛 자기장 선, 그 위에서 북쪽을 가리키는 거대 나침반 바늘을 환상적으로 띄운다!', 'assets/ep04_panel03_i2v.mp4')" />
+        <video class="m-panel-video" id="m-panel-video-3" src="assets/ep04_panel03_i2v.mp4" loop muted playsinline preload="metadata"></video>
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#03</span>
+        <div class="m-panel-actions">
+          <button type="button" class="m-live-btn" onclick="toggleMobileVideo(event, 3)"><span class="live-dot"></span><span class="m-live-label" id="m-live-label-3">🎬 움직여 보기</span></button>
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_03.png', '컷 03', '코미가 교과서 위에서 반짝 등장해 교실 공중에 거대한 지구 홀로그램과 황금빛·하늘빛 자기장 선, 그 위에서 북쪽을 가리키는 거대 나침반 바늘을 환상적으로 띄운다!', 'assets/ep04_panel03_i2v.mp4')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-4">
+      <div class="m-panel-media" id="m-panel-media-4">
+        <img src="assets/panel_04.png" alt="컷 04" loading="lazy" onclick="openLightbox(event, 'assets/panel_04.png', '컷 04', '하루가 손에 든 막대자석을 나침반 바로 옆에 쓱 갖다 대자, 나침반 바늘이 갑자기 휙 돌아가 버린다! 하루는 나침반이 고장 났다며 화들짝 놀란다.', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#04</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_04.png', '컷 04', '하루가 손에 든 막대자석을 나침반 바로 옆에 쓱 갖다 대자, 나침반 바늘이 갑자기 휙 돌아가 버린다! 하루는 나침반이 고장 났다며 화들짝 놀란다.', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-5">
+      <div class="m-panel-media" id="m-panel-media-5">
+        <img src="assets/panel_05.png" alt="컷 05" loading="lazy" onclick="openLightbox(event, 'assets/panel_05.png', '컷 05', '서윤이가 막대자석의 파란 끝(S극)을 나침반에 가까이 대자 나침반 바늘의 빨간 끝(N극)이 쏙 끌려오는 걸 정확히 보여 주며, 다른 극끼리 당기는 원리를 설명한다.', 'assets/ep04_panel05_i2v.mp4')" />
+        <video class="m-panel-video" id="m-panel-video-5" src="assets/ep04_panel05_i2v.mp4" loop muted playsinline preload="metadata"></video>
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#05</span>
+        <div class="m-panel-actions">
+          <button type="button" class="m-live-btn" onclick="toggleMobileVideo(event, 5)"><span class="live-dot"></span><span class="m-live-label" id="m-live-label-5">🎬 움직여 보기</span></button>
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_05.png', '컷 05', '서윤이가 막대자석의 파란 끝(S극)을 나침반에 가까이 대자 나침반 바늘의 빨간 끝(N극)이 쏙 끌려오는 걸 정확히 보여 주며, 다른 극끼리 당기는 원리를 설명한다.', 'assets/ep04_panel05_i2v.mp4')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-6">
+      <div class="m-panel-media" id="m-panel-media-6">
+        <img src="assets/panel_06.png" alt="컷 06" loading="lazy" onclick="openLightbox(event, 'assets/panel_06.png', '컷 06', '코미가 숲속 탐험 지도 홀로그램을 띄우며 &#x27;나침반을 정확히 쓰려면 주변에서 자석이나 철로 된 물건을 멀리 치워야 해!&#x27;라고 중요한 안전 팁을 알려 준다.', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#06</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_06.png', '컷 06', '코미가 숲속 탐험 지도 홀로그램을 띄우며 &#x27;나침반을 정확히 쓰려면 주변에서 자석이나 철로 된 물건을 멀리 치워야 해!&#x27;라고 중요한 안전 팁을 알려 준다.', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-7">
+      <div class="m-panel-media" id="m-panel-media-7">
+        <img src="assets/panel_07.png" alt="컷 07" loading="lazy" onclick="openLightbox(event, 'assets/panel_07.png', '컷 07', '코미가 우리 생활 속 자석 활용 물건 3가지(냉장고 문 고무자석, 자석 필통·칠판 자석, 자석 클립 통)를 반짝이는 홀로그램 카드로 보여 주며 발명 아이디어를 깨운다.', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#07</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_07.png', '컷 07', '코미가 우리 생활 속 자석 활용 물건 3가지(냉장고 문 고무자석, 자석 필통·칠판 자석, 자석 클립 통)를 반짝이는 홀로그램 카드로 보여 주며 발명 아이디어를 깨운다.', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-8">
+      <div class="m-panel-media" id="m-panel-media-8">
+        <img src="assets/panel_08.png" alt="컷 08" loading="lazy" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '하루와 서윤이가 과학실 책상에 색종이, 실, 나무젓가락, 막대자석, 컵을 펼쳐 놓고 &#x27;틈새 준비물 구조 자석 낚싯대 &amp; 미니 나침반 키트&#x27;를 진지하게 조립한다.', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#08</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_08.png', '컷 08', '하루와 서윤이가 과학실 책상에 색종이, 실, 나무젓가락, 막대자석, 컵을 펼쳐 놓고 &#x27;틈새 준비물 구조 자석 낚싯대 &amp; 미니 나침반 키트&#x27;를 진지하게 조립한다.', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-9">
+      <div class="m-panel-media" id="m-panel-media-9">
+        <img src="assets/panel_09.png" alt="컷 09" loading="lazy" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '하루가 직접 만든 자석 낚싯대를 책상 틈 아래로 내리자 떨어진 철 클립과 철제 자가 촥촥 딸려 올라오고, 옆의 간이 나침반도 반짝 북쪽을 가리키며 대성공!', 'assets/ep04_panel09_i2v.mp4')" />
+        <video class="m-panel-video" id="m-panel-video-9" src="assets/ep04_panel09_i2v.mp4" loop muted playsinline preload="metadata"></video>
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#09</span>
+        <div class="m-panel-actions">
+          <button type="button" class="m-live-btn" onclick="toggleMobileVideo(event, 9)"><span class="live-dot"></span><span class="m-live-label" id="m-live-label-9">🎬 움직여 보기</span></button>
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_09.png', '컷 09', '하루가 직접 만든 자석 낚싯대를 책상 틈 아래로 내리자 떨어진 철 클립과 철제 자가 촥촥 딸려 올라오고, 옆의 간이 나침반도 반짝 북쪽을 가리키며 대성공!', 'assets/ep04_panel09_i2v.mp4')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-10">
+      <div class="m-panel-media" id="m-panel-media-10">
+        <img src="assets/panel_10.png" alt="컷 10" loading="lazy" onclick="openLightbox(event, 'assets/panel_10.png', '컷 10', '1단원 &#x27;자석의 이용&#x27; 완벽 정복! 코미가 하루와 서윤이에게 황금빛 &#x27;자석 탐험 마스터 배지&#x27; 홀로그램을 선물하고 셋이 신나게 환호한다!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#10</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_10.png', '컷 10', '1단원 &#x27;자석의 이용&#x27; 완벽 정복! 코미가 하루와 서윤이에게 황금빛 &#x27;자석 탐험 마스터 배지&#x27; 홀로그램을 선물하고 셋이 신나게 환호한다!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-11">
+      <div class="m-panel-media" id="m-panel-media-11">
+        <img src="assets/panel_11.png" alt="컷 11" loading="lazy" onclick="openLightbox(event, 'assets/panel_11.png', '컷 11', '코미가 빛나는 홀로그램 보드에 ① 나침반·자석의 북쪽 정렬, ② 자석에 반응하는 나침반 바늘, ③ 생활 속 자석 발명품을 깔끔하게 띄워 정리하고 하루·서윤이 엄지척!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#11</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_11.png', '컷 11', '코미가 빛나는 홀로그램 보드에 ① 나침반·자석의 북쪽 정렬, ② 자석에 반응하는 나침반 바늘, ③ 생활 속 자석 발명품을 깔끔하게 띄워 정리하고 하루·서윤이 엄지척!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="m-panel-card" id="m-panel-card-12">
+      <div class="m-panel-media" id="m-panel-media-12">
+        <img src="assets/panel_12.png" alt="컷 12" loading="lazy" onclick="openLightbox(event, 'assets/panel_12.png', '컷 12', '노을빛 창가, 탐험을 마친 하루가 차가운 얼음물 컵을 들었는데 얼음이 녹아 물이 되고 컵 바깥에 송글송글 물방울이 맺힌 걸 보고 호기심 폭발! 2단원 &#x27;물의 상태 변화&#x27;로 연결!', '')" />
+        
+      </div>
+      <div class="m-panel-bar">
+        <span class="m-panel-num">#12</span>
+        <div class="m-panel-actions">
+          
+          <button type="button" class="m-zoom-btn" onclick="openLightbox(event, 'assets/panel_12.png', '컷 12', '노을빛 창가, 탐험을 마친 하루가 차가운 얼음물 컵을 들었는데 얼음이 녹아 물이 되고 컵 바깥에 송글송글 물방울이 맺힌 걸 보고 호기심 폭발! 2단원 &#x27;물의 상태 변화&#x27;로 연결!', '')">🔍 확대</button>
+        </div>
+      </div>
+    </article>
+    
+
+  <div class="m-card">
+    <h3>🤖 코미의 핵심 3줄 정리</h3>
+    <div class="m-summary-img"><img src="assets/summary_hero.png" alt="핵심 과학 원리" /></div>
+    <div class="m-summary-item"><span class="summary-idx">01</span><p>물에 띄운 막대자석과 나침반 바늘은 자유롭게 돌다 멈추면 언제나 일정한 방향(북쪽과 남쪽)을 가리킵니다.</p></div><div class="m-summary-item"><span class="summary-idx">02</span><p>나침반 바늘도 작은 자석이므로, 가까이 막대자석을 대면 서로 다른 극끼리 끌어당겨 바늘이 돌아갑니다.</p></div><div class="m-summary-item"><span class="summary-idx">03</span><p>자석의 성질(철을 당김, 밀고 당김, 방향성)을 활용하면 냉장고 문, 나침반, 자석 정리함 등 생활 속 편리한 발명품을 만들 수 있습니다.</p></div>
+  </div>
+
+  <div class="m-card">
+    <h3>📝 콕콕 눌러 푸는 문해력 퀴즈</h3>
+    
+        <div class="m-quiz-card" id="m-quiz-card-0">
+          <div class="m-quiz-q"><span class="q-badge">Q1</span> 물에 띄운 막대자석을 손가락으로 여러 번 빙글빙글 돌렸다가 놓으면, 자석이 멈췄을 때 어떤 모습이 될까요?</div>
+          <div class="m-quiz-opts">
+            <button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="0" onclick="answerMobileQuiz(event, 0, 0)"><span class="opt-num">1</span><span>돌릴 때마다 매번 제멋대로 다른 방향을 가리킨다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="1" onclick="answerMobileQuiz(event, 0, 1)"><span class="opt-num">2</span><span>언제나 일정한 방향(빨간 N극은 북쪽, 파란 S극은 남쪽)을 가리킨다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="2" onclick="answerMobileQuiz(event, 0, 2)"><span class="opt-num">3</span><span>물속으로 가라앉아 전혀 움직이지 않는다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="0" data-opt="3" onclick="answerMobileQuiz(event, 0, 3)"><span class="opt-num">4</span><span>멈추지 않고 하루 종일 계속 빙글빙글 돈다</span></button>
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-0">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        
+        <div class="m-quiz-card" id="m-quiz-card-1">
+          <div class="m-quiz-q"><span class="q-badge">Q2</span> 평평한 책상 위의 나침반 가까이 막대자석의 파란색 끝(S극)을 가까이 대면, 나침반 바늘은 어떻게 변할까요?</div>
+          <div class="m-quiz-opts">
+            <button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="0" onclick="answerMobileQuiz(event, 1, 0)"><span class="opt-num">1</span><span>나침반 바늘이 전혀 움직이지 않는다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="1" onclick="answerMobileQuiz(event, 1, 1)"><span class="opt-num">2</span><span>나침반 바늘의 파란색 끝(S극)이 자석 쪽으로 끌려온다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="2" onclick="answerMobileQuiz(event, 1, 2)"><span class="opt-num">3</span><span>나침반 바늘의 빨간색 끝(N극)이 자석의 파란색 끝 쪽으로 돌아와 가리킨다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="1" data-opt="3" onclick="answerMobileQuiz(event, 1, 3)"><span class="opt-num">4</span><span>나침반 바늘이 공중으로 붕 떠오른다</span></button>
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-1">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        
+        <div class="m-quiz-card" id="m-quiz-card-2">
+          <div class="m-quiz-q"><span class="q-badge">Q3</span> 숲이나 낯선 곳에서 나침반으로 정확한 북쪽을 찾고 싶을 때, 가장 알맞은 행동은 무엇인가요?</div>
+          <div class="m-quiz-opts">
+            <button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="0" onclick="answerMobileQuiz(event, 2, 0)"><span class="opt-num">1</span><span>나침반 바로 옆에 큰 막대자석을 붙여 놓는다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="1" onclick="answerMobileQuiz(event, 2, 1)"><span class="opt-num">2</span><span>철로 된 필통 위에 나침반을 올려놓고 확인한다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="2" onclick="answerMobileQuiz(event, 2, 2)"><span class="opt-num">3</span><span>주변의 자석이나 철로 된 물건을 멀리 치우고 평평한 곳에서 확인한다</span></button><button type="button" class="quiz-opt m-quiz-opt" data-q="2" data-opt="3" onclick="answerMobileQuiz(event, 2, 3)"><span class="opt-num">4</span><span>나침반을 세게 흔들면서 달려가며 확인한다</span></button>
+          </div>
+          <div class="quiz-feedback idle" id="m-quiz-fb-2">위 보기 중 정답을 눌러 보세요!</div>
+        </div>
+        
+    <div class="stamp-banner" id="m-quiz-stamp" data-done="🏆 3문항 모두 정답! 1단원. 자석의 이용 (EP04) 박사 인증 완료!">⬜ 3문항을 모두 맞히면 인증 도장이 쾅! 찍혀요</div>
+  </div>
+
+  <div class="m-cover-card">
+    <span class="next-label">다음 화 예고 · EP05</span>
+    <h3 style="margin:6px 0 4px;font-family:'Jua',sans-serif;font-weight:400;font-size:20px;">얼음·물·수증기! 물방울의 3단 변신</h3>
+    <p style="margin:0;font-size:13px;color:rgba(244,236,222,0.85);">물의 상태 변화</p>
+    <div class="m-footer-actions">
+      <button type="button" class="back-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위로</button>
+      <button type="button" class="back-btn secondary" onclick="toggleDrawer(event)">📚 34화 책장</button>
+      <a class="back-btn secondary" href="../../../library.html">🏛️ 서재 홈</a>
+    </div>
+  </div>
+</section>
+
 <nav class="bottombar">
   <button class="nav-btn" id="prev-btn" onclick="prevPage()">← 이전</button>
   <div class="spread-dots" id="spread-dots"></div>
@@ -1391,23 +1840,23 @@
                 <div class="shelf-unit">
                   <div class="shelf-unit-title">3. 땅의 변화 <em>(지구와 우주)</em></div>
                   <div class="shelf-ep-list">
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S1_U3_EP09_river_landforms/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP09</span>
                           <span class="shelf-ep-title">강물이 조각한 지구! 침식·운반·퇴적</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S1_U3_EP10_volcano/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP10</span>
                           <span class="shelf-ep-title">부글부글 마그마 대폭발! 화산과 화성암</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S1_U3_EP11_earthquake/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP11</span>
                           <span class="shelf-ep-title">땅이 흔들린다! 지진의 원리와 안전 대피</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
                         <div class="shelf-ep planned">
                           <span class="shelf-ep-id">EP12</span>
@@ -1685,6 +2134,63 @@
       const label = frame.querySelector(".live-label");
       if (label) label.textContent = "🎬 움직여 보기";
     });
+    document.querySelectorAll(".m-panel-media.playing").forEach((media) => {
+      const vid = media.querySelector("video");
+      if (vid) vid.pause();
+      media.classList.remove("playing");
+      const pno = media.id.replace("m-panel-media-", "");
+      const label = document.getElementById("m-live-label-" + pno);
+      if (label) label.textContent = "🎬 움직여 보기";
+    });
+  }
+
+  function toggleMobileVideo(e, panelNo) {
+    e.stopPropagation();
+    const media = document.getElementById("m-panel-media-" + panelNo);
+    const video = document.getElementById("m-panel-video-" + panelNo);
+    const label = document.getElementById("m-live-label-" + panelNo);
+    if (!video || !media) return;
+    if (media.classList.contains("playing")) {
+      video.pause();
+      media.classList.remove("playing");
+      if (label) label.textContent = "🎬 움직여 보기";
+    } else {
+      pauseAllInlineVideos();
+      media.classList.add("playing");
+      video.currentTime = 0;
+      video.play();
+      if (label) label.textContent = "🖼️ 만화로 보기";
+    }
+  }
+
+  function answerMobileQuiz(e, qIdx, optIdx) {
+    e.stopPropagation();
+    const q = QUIZ_DATA[qIdx];
+    const ansMatch = String(q.answer).match(/(\d+)/);
+    const correctIndex = ansMatch ? parseInt(ansMatch[1], 10) - 1 : 0;
+    const isCorrect = optIdx === correctIndex;
+    const card = document.getElementById("m-quiz-card-" + qIdx);
+    card.querySelectorAll(".m-quiz-opt").forEach((btn, i) => {
+      btn.classList.remove("correct", "wrong");
+      if (i === correctIndex && isCorrect) btn.classList.add("correct");
+      if (i === optIdx && !isCorrect) btn.classList.add("wrong");
+    });
+    const fb = document.getElementById("m-quiz-fb-" + qIdx);
+    fb.className = "quiz-feedback " + (isCorrect ? "ok" : "no");
+    fb.innerHTML = isCorrect
+      ? "<strong>⭕ 정답입니다!</strong><br/>" + q.explanation
+      : "<strong>❌ 아쉬워요!</strong> 다시 한 번 골라 볼까요?";
+    playChime(isCorrect);
+    if (isCorrect) {
+      solvedSet.add(qIdx);
+      if (solvedSet.size >= QUIZ_DATA.length) {
+        const stamp = document.getElementById("m-quiz-stamp");
+        if (stamp) {
+          stamp.classList.add("show");
+          stamp.textContent = stamp.dataset.done;
+        }
+      }
+    }
   }
 
   function updateBook() {

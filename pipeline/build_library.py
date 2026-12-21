@@ -262,6 +262,19 @@ def main() -> None:
     padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,0.1);
   }}
   .mini-link:hover {{ background: rgba(255,224,138,0.22); }}
+
+  @media (max-width: 640px) {{
+    .hero {{ padding: 20px 14px 16px; gap: 14px; }}
+    .hero h1 {{ font-size: 24px; }}
+    .hero p {{ font-size: 13px; }}
+    .stats {{ width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }}
+    .stat-pill {{ min-width: 0; padding: 8px 6px; }}
+    .stat-pill strong {{ font-size: 18px; }}
+    .stat-pill span {{ font-size: 10.5px; }}
+    .container {{ padding: 18px 12px 44px; }}
+    .shelf-row {{ grid-template-columns: 1fr; padding: 0 2px; gap: 14px; }}
+    .book-title {{ font-size: 16px; }}
+  }}
 </style>
 </head>
 <body>
