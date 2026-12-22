@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U4_EP13",
+  "title": "식물이 아니라고? 버섯과 곰팡이의 정체",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP13_fungi\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime home kitchen motion with locked camera. On the sunlit kitchen dining table, gentle morning dust motes float softly across the window sunbeams while Haru blinks wide-eyed recoiling slightly from the fuzzy moldy toast slice and Seoyun gently shakes her head holding up a calm warning hand. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "따뜻하고 습한 곳에 두었던 식빵에 초록색·하얀색 곰팡이가 폈어요! 곰팡이는 대체 어떤 생물일까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP13_fungi\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime woodland fantasy motion with locked camera. In the enchanted sunlit mossy forest glade, golden forest dust motes and delicate shimmering spore sparkles drift gently upward around the glowing cyan-gold mushroom hologram above the open textbook while Haru, Seoyun, and hovering Komi look on smiling in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "버섯과 곰팡이는 식물이 아닌 균류예요! 뿌리·줄기·잎이 없고 실 같은 균사와 포자로 번식하는 신기한 생물이죠!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP13_fungi\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime microscopic fantasy motion with locked camera. Across the magnified bread-mold world of glowing translucent hyphae filaments and glistening mint-teal round spore globes, tiny golden spore sparkles drift smoothly upward in gentle sunlit currents while Haru, Seoyun, and Komi float inside the clear lens bubble smiling wide-eyed. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "현미경으로 확대해 본 곰팡이 숲! 실처럼 뻗은 균사로 양분을 흡수하고, 둥근 주머니 속 포자로 멀리 퍼져 나가요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP13_fungi\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime sunlit forest celebration motion with locked camera. In the radiant emerald forest clearing, gentle glowing mint-and-gold sparkle ribbons rise softly from woodland mushrooms around the mossy log toward fresh swaying green saplings; Haru and Seoyun cheer happily smiling while hovering Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "버섯과 곰팡이는 쓰러진 나무와 낙엽을 분해해 흙으로 돌려보내 주는 소중한 숲속 청소부랍니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

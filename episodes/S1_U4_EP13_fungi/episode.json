@@ -1,0 +1,315 @@
+{
+  "episode_id": "S1_U4_EP13",
+  "slug": "S1_U4_EP13_fungi",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 다양한 생물과 우리 생활",
+  "title": "식물이 아니라고? 버섯과 곰팡이의 정체",
+  "subtitle": "식빵 위 솜털과 숲속 버섯의 놀라운 정체! 식물과 다른 '균류'의 비밀!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "버섯과 곰팡이는 식물이나 동물이 아닌 '균류'로, 주로 따뜻하고 습하며 그늘진 곳에서 자란다",
+    "균류는 뿌리·줄기·잎·꽃이 없고 스스로 양분을 만들지 못하며, 다른 생물이나 죽은 물질에서 양분을 얻고 포자로 번식한다",
+    "버섯·된장 발효 곰팡이처럼 이로운 균류도 있지만, 음식을 상하게 하거나 병을 일으키는 해로운 균류·독버섯도 있어 주의해야 한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny Home Kitchen Moldy Bread Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 비치는 집 부엌 식탁! 간식을 먹으려던 하루가 봉지 속 식빵에 핀 초록·하얀 솜털 곰팡이를 발견하고 깜짝! 서윤이가 '절대 먹지 마! 그게 바로 균류야!' 알려 준다!",
+      "caption": "집 부엌 식탁 | 식빵에 핀 수상한 솜털!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악!! 식빵에 초록색이랑 하얀 솜털이 폈어! 이거 뭐야?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "깜짝!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT COZY KOREAN HOME KITCHEN DINING TABLE — DO NOT draw a forest, lab, or classroom! Warm morning sun streams through a kitchen window onto a clean wooden table where an opened clear bread bag reveals a slice of white toast dotted with cute stylized fuzzy mint-green and soft-white bread mold patches. Haru (left) leans back eyes wide open startled holding the edge of the bag, while Seoyun (right) raises her hand calmly warning him not to eat it.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime home kitchen motion with locked camera. On the sunlit kitchen dining table, gentle morning dust motes float softly across the window sunbeams while Haru blinks wide-eyed recoiling slightly from the fuzzy moldy toast slice and Seoyun gently shakes her head holding up a calm warning hand. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "따뜻하고 습한 곳에 두었던 식빵에 초록색·하얀색 곰팡이가 폈어요! 곰팡이는 대체 어떤 생물일까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Shaded Backyard Deck — Plant vs Mushroom Comparison",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "비 온 뒤 그늘진 뒷마당 나무 데크! 하루가 '버섯은 흙에서 자라니까 식물 아니야?' 묻자, 서윤이가 작은 화분 식물(뿌리·줄기·잎)과 나무 위 버섯(갓·대)을 나란히 비교해 준다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "버섯은 뿌리·줄기·잎·꽃이 없어! 식물이 아니라 '균류'야!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "헐?! 버섯이랑 식빵 곰팡이가 같은 가족이었다고?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "충격!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW DAMP SHADED BACKYARD WOODEN GARDEN DECK AFTER RAIN — DO NOT draw a kitchen or classroom! Soft cool emerald garden shadows cover a mossy wooden corner where a cute potted green leaf plant (with clear roots/stem/green leaves) sits next to a damp wooden log sprouting neat beige-brown woodland mushrooms (cap & stalk). Seoyun (right) points gently between the green plant and the mushroom comparing them knowingly, while Haru (left) scratches his head amazed!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Enchanted Twilight Mossy Forest Fungi Portal Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "신비로운 빛이 가득한 이끼 숲속! 코미가 교과서 포털을 열어 **버섯(갓·대·균사·포자)과 곰팡이**의 구조를 황홀한 청록·금빛 3D 홀로그램으로 띄운다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "버섯과 곰팡이는 스스로 양분을 못 만들고 포자로 번식하는 '균류'야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Studio Ghibli x Makoto Shinkai ENCHANTED MOSSY FOREST GLADE wide hero shot — COMPLETELY NEW MYSTICAL WOODLAND, NO kitchen or classroom! Soft emerald-gold sunbeams pierce tall mossy forest trees illuminating a mossy log covered with glowing amber and cream mushrooms! Haru (bottom-left, amazed pose), Seoyun (bottom-right, sparkling eyes), and hovering cute robot mascot Komi (upper-right) gaze at a dazzling glowing translucent cyan-and-gold 3D hologram rising from an open textbook displaying a detailed glowing mushroom (cap, gill, stalk, underground thread-like hyphae) releasing shimmering floating spores beside a delicate fuzzy mold cluster! Generous luminous canopy headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime woodland fantasy motion with locked camera. In the enchanted sunlit mossy forest glade, golden forest dust motes and delicate shimmering spore sparkles drift gently upward around the glowing cyan-gold mushroom hologram above the open textbook while Haru, Seoyun, and hovering Komi look on smiling in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "버섯과 곰팡이는 식물이 아닌 균류예요! 뿌리·줄기·잎이 없고 실 같은 균사와 포자로 번식하는 신기한 생물이죠!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Shrunk-Down Macro Mushroom Underside & Falling Spores",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "코미의 축소 빔으로 개미만큼 작아진 미시 숲 탐험! 우산처럼 거대한 버섯 갓 아래 주름(주름살)에서 반짝이는 **포자** 가루들이 눈송이처럼 사르르 흩날리며 번식한다!",
+      "caption": "미시 숲 탐험 | 포자 번식의 순간!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 거대한 버섯 우산 아래에서 포자가 눈꽃처럼 내려와!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "사르르~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW MAGICAL SHRUNK-DOWN MACRO PERSPECTIVE UNDERNEATH A GIANT MUSHROOM — DO NOT draw normal-scale trees or a kitchen! Towering above tiny explorer-sized Haru (left), Seoyun (right), and hovering mini Komi (upper-right) stretches the intricate pleated cream underside gills of a gigantic glowing woodland mushroom cap! Delicate golden-white shimmering microscopic spore orbs drift gracefully downward like sunlit snowflakes onto the soft emerald moss below! Generous warm dappled headroom in top-left 25%.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Microscopic Bread-Mold Hyphae Jungle Zoom-In",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "고배율 현미경 렌즈를 타고 들어간 **식빵 곰팡이 숲**! 실처럼 뻗어 나간 투명 **균사**들이 식빵에서 양분을 흡수하고, 동그란 포자 주머니들이 보글보글 반짝인다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "실처럼 생긴 '균사'로 양분을 흡수하고, 꼭대기 주머니에서 포자가 퍼져!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "몽글몽글!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW WONDEROUS MICROSCOPIC ARTISTIC WORLD INSIDE A MAGNIFIED MOLD CLUSTER — DO NOT draw a kitchen room or forest trees! Soft pastel-cyan and warm-cream macro lighting showcases delicate glowing translucent white filament threads (hyphae) weaving across golden bread-crumb hills and rising into tall translucent stalks topped with glistening mint-teal round spore-cap globes releasing tiny sparkling golden spore motes! Floating safely inside a sleek glowing crystal observation lens bubble on the upper-left, Haru and Seoyun peer amazed while Komi points happily at the hyphae threads!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime microscopic fantasy motion with locked camera. Across the magnified bread-mold world of glowing translucent hyphae filaments and glistening mint-teal round spore globes, tiny golden spore sparkles drift smoothly upward in gentle sunlit currents while Haru, Seoyun, and Komi float inside the clear lens bubble smiling wide-eyed. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "현미경으로 확대해 본 곰팡이 숲! 실처럼 뻗은 균사로 양분을 흡수하고, 둥근 주머니 속 포자로 멀리 퍼져 나가요!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Bright Sunlit Greenhouse vs Damp Shaded Log Split",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "왼쪽 햇빛 쨍쨍 유리 온실(햇빛으로 스스로 양분 만드는 초록 **식물**) vs 오른쪽 그늘지고 축축한 썩은 통나무(다른 생물에서 양분 얻는 **균류**)! 한눈에 쏙 비교!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "식물은 햇빛으로 스스로 양분을 만들지만, 균류는 다른 곳에서 양분을 얻어!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "그래서 곰팡이랑 버섯은 햇빛 없어도 습하고 그늘진 곳에 잘 사는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT CLEAN SPLIT-CONTRAST ARTISTIC SCENE (seamless diagonal composition, NO harsh black box border!): Left half glows bright warm morning sunlight inside a lovely glass greenhouse where Haru admires lush green potted plants sparkling with golden sunlight photosynthesis motes; Right half glows cool misty shaded forest twilight where Seoyun crouches beside a damp mossy fallen log covered in thriving cream mushrooms glowing softly with pale mint nutrient ribbons absorbed from the decaying wood!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Shaded Schoolyard Corner & Damp Leaf Litter Habitat Check",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "학교 뒤뜰 그늘진 낙엽 길 탐사! 온도·습기 측정기로 **따뜻함 · 축축한 습기 · 그늘 · 양분(낙엽·나무)** 4가지 조건이 모두 딱 맞을 때 균류가 무럭무럭 자람을 확인!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "따뜻하고, 축축하고, 그늘지고, 썩은 나무까지! 균류 아파트가 따로 없네!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "맞아! 이 네 가지 조건이 모이면 버섯이랑 곰팡이가 쑥쑥 자라!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "촉촉~!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW QUIET SHADED SCHOOLYARD BACK GARDEN BESIDE DAMP FALLEN LEAVES & OLD TREE STUMP — DO NOT draw a greenhouse or kitchen! Lush damp ferns, glossy dark fallen leaves, and a mossy old oak stump sprouting neat golden-brown bracket mushrooms sit beneath cool dappled tree shade. Haru (left) inspects a small cute hygrometer/thermometer gauge smiling brightly, while Seoyun (right) crouches sketching the mushrooms in her open blue field notebook!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sunlit Shiitake Mushroom Oak-Log Farm & Fermented Foods",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "깔끔하고 따뜻한 표고버섯 재배 농장! 참나무 원목에 주렁주렁 자란 맛있는 표고버섯과, 된장·간장·치즈 발효에 도움을 주는 **이로운 곰팡이**의 활약을 배운다!",
+      "caption": "이로운 균류 | 맛있는 버섯과 발효 음식!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "표고버섯이나 된장·치즈를 만드는 곰팡이는 우리에게 아주 이로워!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와! 치즈랑 된장 맛의 비밀이 이로운 곰팡이 덕분이었구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT KOREAN SHIITAKE MUSHROOM FARM HOUSE — DO NOT draw a damp schoolyard or kitchen! Rows of neat upright oak logs burst with plump delicious brown-capped shiitake mushrooms under filtered warm greenhouse shade cloth. In the bright foreground on a small wooden tasting tray sit fresh shiitake mushrooms, a cute traditional ceramic soybean paste jar (doenjang), and a neat golden wedge of artisan cheese! Haru (left) beams delighted pointing at the mushrooms and cheese, while Seoyun (right) smiles warmly explaining!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Forest Natural Recycler Celebration Vista",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "싱그러운 초록 숲속! 버섯과 곰팡이가 쓰러진 나무와 낙엽을 분해해 **흙의 영양분**으로 돌려보내 주는 덕분에 숲이 깨끗하고 건강하게 되살아난다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "낙엽과 쓰러진 나무를 흙으로 돌려보내 주는 숲속 최고의 청소부야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "쑥쑥! 만세!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW RADIANT SUNLIT EMERALD FOREST CLEARING — DO NOT draw a mushroom farm or kitchen! Golden afternoon sunbeams stream down around a mossy decaying fallen log encircled by charming woodland mushrooms radiating soft glowing mint-green and golden nutrient sparkle streams straight into rich dark forest soil where vibrant young green saplings and wildflowers sprout freshly! Haru (left) and Seoyun (right) smile cheering happily waving among floating sunlit sparkles while hovering Komi (upper-right) beams celebrating nature's recyclers!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime sunlit forest celebration motion with locked camera. In the radiant emerald forest clearing, gentle glowing mint-and-gold sparkle ribbons rise softly from woodland mushrooms around the mossy log toward fresh swaying green saplings; Haru and Seoyun cheer happily smiling while hovering Komi bobs gently. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "버섯과 곰팡이는 쓰러진 나무와 낙엽을 분해해 흙으로 돌려보내 주는 소중한 숲속 청소부랍니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Clean Ventilated Kitchen Food-Safety Habits",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "다시 깔끔하게 정리된 우리 집 부엌! 음식은 **밀폐 용기+냉장 보관**, 집안은 **환기+건조**, 그리고 숲속 야생 버섯은 **절대 함부로 만지거나 먹지 않기** 약속!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "음식은 밀폐해서 냉장 보관! 환기도 잘해서 해로운 곰팡이를 막자!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "야생 버섯은 독버섯일 수 있으니 절대 함부로 먹지 않는 것도 약속!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT SPARKLING CLEAN VENTILATED KOREAN KITCHEN — DO NOT draw moldy bread or forest! Crisp fresh morning breeze billows sheer white curtains beside an open sunlit window showing bright blue sky! Haru (left) neatly seals fresh bread inside a clean airtight clear glass container smiling proudly near an open clean refrigerator, while Seoyun (right) smiles nodding giving an OK sign beside a cute small crossed-out wild red mushroom safety sticker on the wall fridge magnet (NO text!).",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Botanical Conservatory Sky-Balcony 3-Key Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "투명 유리 식물원 하늘 발코니! 코미가 오늘의 3대 핵심 아이콘(① 균류: 버섯·곰팡이/포자, ② 식물과 차이: 스스로 양분 X, ③ 따뜻·습한 곳 & 이로운/해로운 균류) 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "스스로 양분 못 만들고 포자로 번식하는 '균류'! 이로운 점·주의점 꼭 기억해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR GLASS BOTANICAL CONSERVATORY SKY-BALCONY SUMMARY ILLUSTRATION overlooking sunlit green treetops and sparkling blue sky with puffy white clouds (NO indoor classroom!). Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving big enthusiastic thumbs-up along a sleek glass balcony rail, while hovering Komi floats cheerfully in upper-center with generous clear blue sky headroom in top 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text): (1) a cute mushroom releasing tiny spore sparkles, (2) a green sunlit leaf crossed delicately next to a glowing hyphae log icon (not a plant), and (3) a tasty shiitake mushroom beside a shielded airtight food box!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Sparkling Sunlit Pond Water-Drop Microscope Teaser (EP14)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "반짝이는 연못가 나무 데크! 하루가 스포이트로 맑은 연못 물 한 방울을 떠 현미경에 올리자, 빛나는 확대 홀로그램 속에 초록 **해캄**과 통통한 **짚신벌레**가 헤엄친다! **EP14 예고**!",
+      "caption": "다음 화 예고: 물방울 속 작은 우주! 해캄과 짚신벌레",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 투명한 연못 물 한 방울 속에 저렇게 귀여운 생물들이 헤엄쳐?!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화엔 현미경을 들고 '원생생물' 해캄과 짚신벌레를 만나러 가자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking sunlit GOLDEN AFTERNOON SCHOOL POND WOODEN DECK teaser wide shot — COMPLETELY NEW POND LOCATION, NO forest or kitchen! Shimmering emerald lily pads and bright dragonflies skim across a peaceful mirror-like pond framed by lush green reeds under golden blue sky! Kneeling excitedly beside a sleek student microscope set on a portable deck tray, Haru (left) points wide-eyed holding a clear glass dropper with one sparkling water droplet while Seoyun (right) smiles peering near the eyepiece! Hovering above the lens, cute Komi (upper-right) projects a magical glowing translucent cyan water-drop circle hologram showing graceful bright-green ribbon-like algae strands (spirogyra) and a cute plump slipper-shaped paramecium swimming with tiny golden cilia sparkles!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "버섯과 곰팡이는 뿌리·줄기·잎·꽃이 없고 스스로 양분을 만들지 못하는 '균류'이며, 실 모양의 균사와 포자로 번식합니다.",
+    "균류는 주로 따뜻하고 습하며 그늘진 곳에서 잘 자라며, 쓰러진 나무와 낙엽을 분해해 흙으로 돌려보내 주는 역할을 합니다.",
+    "식용 버섯·발효 음식에 쓰이는 이로운 균류도 있지만, 음식을 상하게 하는 곰팡이와 독버섯은 주의해야 합니다."
+  ],
+  "quiz": [
+    {
+      "question": "버섯과 곰팡이가 식물이 아니라 '균류'로 분류되는 가장 알맞은 까닭은 무엇인가요?",
+      "context": "뒷마당에서 화분 식물과 버섯을 나란히 비교했던 장면을 떠올려 보세요!",
+      "options": [
+        "스스로 양분을 만들지 못하고 뿌리·줄기·잎·꽃이 없으며 포자로 번식하기 때문에",
+        "햇빛만 있으면 물 없이도 쑥쑥 자라기 때문에",
+        "땅이 아니라 하늘에서만 자라기 때문에",
+        "초록색 잎과 예쁜 꽃을 피우기 때문에"
+      ],
+      "answer": "1번 (스스로 양분을 만들지 못하고 뿌리·줄기·잎·꽃이 없으며 포자로 번식하기 때문에)",
+      "explanation": "식물은 햇빛으로 스스로 양분을 만들지만, 버섯과 곰팡이 같은 균류는 뿌리·줄기·잎·꽃이 없고 다른 생물이나 죽은 물질에서 양분을 얻으며 포자로 번식합니다."
+    },
+    {
+      "question": "곰팡이와 버섯 같은 균류가 가장 잘 자라는 환경 조건은 무엇인가요?",
+      "context": "부엌 식빵 봉지와 그늘진 학교 뒤뜰 썩은 통나무를 떠올려 보세요!",
+      "options": [
+        "아주 춥고 햇볕이 쨍쨍한 얼음 사막",
+        "따뜻하고 습기가 많으며 그늘지고 양분이 있는 곳",
+        "바람이 강하고 완전히 메마른 바위 위",
+        "물이 펄펄 끓고 있는 냄비 속"
+      ],
+      "answer": "2번 (따뜻하고 습기가 많으며 그늘지고 양분이 있는 곳)",
+      "explanation": "균류는 따뜻하고 축축한 습기가 있으며 그늘지고 양분이 있는 환경에서 가장 활발하게 자랍니다."
+    },
+    {
+      "question": "다음 중 균류의 이로운 점과 안전한 생활 습관으로 올바르지 않은 것은 무엇인가요?",
+      "context": "표고버섯 농장, 숲속 청소부 장면, 그리고 깨끗한 집 부엌 안전 약속을 떠올려 보세요!",
+      "options": [
+        "표고버섯·느타리버섯처럼 맛있는 식용 버섯을 얻는다",
+        "된장·간장·치즈 같은 발효 음식을 만드는 데 도움을 준다",
+        "음식을 밀폐 용기에 담아 냉장 보관하고 집안을 잘 환기한다",
+        "숲에서 본 알록달록한 야생 버섯은 맛있어 보이니 바로 따 먹는다"
+      ],
+      "answer": "4번 (숲에서 본 알록달록한 야생 버섯은 맛있어 보이니 바로 따 먹는다)",
+      "explanation": "야생 버섯 중에는 위험한 독버섯이 많아 절대 함부로 만지거나 먹어서는 안 됩니다!"
+    }
+  ]
+}
