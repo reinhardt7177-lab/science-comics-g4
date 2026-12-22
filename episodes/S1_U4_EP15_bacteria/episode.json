@@ -1,0 +1,310 @@
+{
+  "episode_id": "S1_U4_EP15",
+  "slug": "S1_U4_EP15_bacteria",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 다양한 생물과 우리 생활",
+  "title": "눈에 안 보이는 초능력자! 세균의 두 얼굴",
+  "subtitle": "공·막대·나선 모양 초미니 세균! 김치·요구르트 착한 세균 vs 충치·식중독 예방!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "세균은 버섯·해캄·짚신벌레보다 훨씬 작으며, 공 모양(구균), 막대 모양(간균), 나선 모양(나선균) 등 다양한 모양을 가진다",
+    "김치·요구르트 발효, 장 건강 도움, 동식물 사체 분해·정화 등 우리에게 이로운 세균이 많다",
+    "식중독·충치·상처 감염 같은 질병을 일으키는 해로운 세균은 손 씻기, 양치질, 음식 익혀 먹기·냉장 보관으로 예방한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny Breakfast Terrace — Yogurt Spoon Surprise",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 따스한 야외 브런치 테라스! 하루가 맛있는 요구르트를 한 스푼 떠먹으려다 서윤이 '여긴 착한 세균이 가득해!' 말하자 깜짝 놀란다!",
+      "caption": "화창한 아침 테라스 | 요구르트 속 세균?!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "으악?! 이 맛있는 요구르트 안에 진짜 '세균'이 들어 있다고?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "헉!!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR GARDEN BREAKFAST PATIO TABLE — DO NOT draw an indoor evening kitchen, pond, or classroom! Warm morning sunbeams filter through lush green garden trellises onto a crisp white patio table holding a glass bowl of creamy white yogurt topped with fresh red strawberries, a shiny spoon, and a small glass of orange juice! Haru (left) pauses mid-bite eyes wide open startled holding his yogurt spoon, while Seoyun (right) giggles knowingly resting her chin on her hand.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor breakfast motion with locked camera. On the sunlit garden patio table, soft green leaves sway gently in the morning breeze as golden sunbeams glint on the yogurt bowl; Haru blinks wide-eyed holding his spoon puzzled while Seoyun smiles warmly nodding knowingly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "요구르트와 김치 안에 진짜 세균이 들어 있다는 사실! 세균은 모두 나쁜 걸까요, 아니면 착한 세균도 있을까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Bright School Health Clinic — Size Scale Comparison",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "산뜻하고 밝은 보건실 창가! 코미가 **버섯 > 해캄·짚신벌레 > 초미니 세균** 크기 비교 홀로그램을 띄우자 하루가 '짚신벌레보다 훨씬 더 작네!' 놀란다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "버섯·짚신벌레보다 훨씬 작아서 보통 현미경으론 잘 안 보여!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "쪼꼬미!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNLIT MODERN KOREAN SCHOOL HEALTH CLINIC WINDOW ROOM — DO NOT draw a breakfast patio or classroom! Soft pastel mint curtains, neat clean white cabinets, and potted plants glow in daylight behind hovering Komi (upper-right) projecting a glowing translucent cyan stepped size-comparison hologram (NO text!): large woodland mushroom on left → tiny slipper-shaped paramecium in middle → ultra-tiny glowing dotted bacterial specks under a sparkling magnifying ring on right! Haru (left) squints amazed comparing the sizes while Seoyun (right) nods writing notes.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Neon Micro-World 3-Shape Bacteria Portal Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "교과서 포털이 열리며 찬란한 미시 세균 우주가 펼쳐진다! **공 모양(구균) · 막대 모양(간균) · 나선 모양(나선균)** 세 가지 대표 세균 모양이 눈앞에서 반짝인다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "공·막대·나선 모양처럼 다양한 생김새를 가진 세균이야!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "번쩍~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli MICRO-SCIENCE SKY-TERRACE PORTAL wide hero shot — COMPLETELY NEW LUMINOUS ROOFTOP GARDEN OVERLOOK, NO clinic or patio! Floating above an open science textbook on a sunlit grassy terrace hovers a dazzling glowing crystal-cyan and warm-gold hologram sphere containing THREE distinct charming scientifically accurate stylized bacteria shapes floating gracefully (NO text!): (1) clustered glowing pearl-blue round sphere bacteria (cocci), (2) sleek friendly coral-peach rod-shaped bacteria (bacilli), and (3) graceful shimmering emerald corkscrew spiral-shaped bacteria (spirilla)! Haru (bottom-left, amazed pose), Seoyun (bottom-right, sparkling eyes), and hovering Komi (upper-right) gaze up in breathless awe under bright blue sky! Generous clear sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit terrace, the glowing cyan-gold hologram sphere shimmers gently as the round blue spheres, peach rod-shaped bacilli, and emerald spiral bacteria float smoothly inside with twinkling stardust sparkles while Haru, Seoyun, and hovering Komi look up smiling in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "세균은 공 모양, 막대 모양, 나선 모양 등 다양한 생김새를 가진 눈에 보이지 않는 초미니 생물이에요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Sunny Korean Hanok Courtyard — Traditional Kimchi Jars",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 눈부신 전통 한옥 마당 장독대! 아삭아삭 맛있는 김치를 발효시켜 주는 **이로운 유산균**이 항아리 속에서 톡톡 빛나고 있다!",
+      "caption": "이로운 세균 1 | 김치·발효 음식!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "김치가 새콤하고 아삭하게 익는 것도 착한 '유산균' 덕분이야!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와! 김치 맛의 비밀이 눈에 안 보이는 세균 셰프였구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "아삭~!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT TRADITIONAL KOREAN HANOK COURTYARD JANGDOKDAE (clay jar terrace) — DO NOT draw a rooftop, clinic, or classroom! Warm tiled eaves, golden stone courtyard, and blooming potted chrysanthemums surround shiny dark-brown earthenware kimchi/jangdok jars glowing softly with tiny cute floating golden-mint sparkle motes rising from an open jar revealing crisp vibrant red Korean kimchi inside! Seoyun (right) smiles warmly explaining beside the jar while Haru (left) beams delighted rubbing his tummy!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Micro-Dive — Friendly Lactobacilli Yogurt Magic",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "축소 렌즈를 타고 우유 속 미시 세계로 쏙! 반짝이는 막대·공 모양 **착한 유산균**들이 우유 방울을 부드럽고 새콤달콤한 **요구르트**로 발효시키는 환상적인 마법!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "착한 유산균이 우유를 요구르트로 바꾸고 장 건강도 지켜!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "몽글몽글!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW CREAMY LUMINOUS MICRO-WORLD INSIDE YOGURT FERMENTATION — DO NOT draw a hanok courtyard, terrace, or clinic! Swirling silky pastel-cream and warm-gold milk currents shimmer with happy cute glowing sky-blue round cocci and peach rod-shaped friendly lactobacilli bacteria releasing twinkling soft golden vitamin-like fermentation sparkles! Floating safely inside a clear crystal observation bubble on the upper-left, Haru and Seoyun cheer amazed while Komi hovers pointing proudly at the friendly glowing bacteria!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime micro-fantasy motion with locked camera. Across the silky luminous pastel-cream yogurt swirl world, tiny glowing sky-blue round spheres and peach rod-shaped friendly bacteria drift smoothly upward amidst twinkling golden fermentation sparkles while Haru, Seoyun, and hovering Komi watch happily inside their clear bubble. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "이로운 유산균이 우유를 새콤달콤한 요구르트로 발효시키고, 우리 장 속을 튼튼하고 건강하게 지켜 준답니다!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Eco-Stream & Forest Soil Cutaway — Nature Decomposers",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "푸른 숲속 하천과 흙 단면! 보이지 않는 **분해 세균**들이 떨어진 낙엽과 오염 물질을 분해해 깨끗한 물과 기름진 흙으로 되돌려 주는 놀라운 환경 청소!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 세균이 더러운 물이랑 낙엽까지 깨끗하게 청소해 주는 거야?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "응! 세균 덕분에 지구가 썩은 쓰레기로 덮이지 않고 깨끗해!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT FOREST STREAM BANK WITH ARTISTIC CLEAN TRANSPARENT SOIL CUTAWAY — DO NOT draw a milky micro-world or hanok! Above ground glows a crystal-clear bubbling emerald brook lined with bright wildflowers and healthy trees; along the foreground earthy soil cross-section, tiny glowing mint-cyan sparkle specks gently transform fallen autumn leaves into rich clean dark soil nourishing glowing young roots! Haru (left) kneels fascinated peering at the glowing soil cutaway while Seoyun (right) smiles nodding warmly.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Hot Summer Picnic — Spoiled Lunchbox Warning",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "반면 무더운 여름 햇볕 아래 오래 둔 도시락! 식중독과 배탈을 일으키는 **해로운 세균**의 경고! (장난꾸러기 보라색 실루엣으로 귀엽고 명확하게 표현!)",
+      "caption": "해로운 세균 | 식중독 주의!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "더운 날 오래 둔 음식엔 해로운 세균이 번식해 식중독을 일으켜!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "으으! 여름엔 도시락 상하지 않게 시원하게 보관해야겠다!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "조심해!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW HOT SUNNY SUMMER PARK PICNIC BLANKET — DO NOT draw a soil cutaway or hanok! Under blazing midday summer sunbeams on a checkered picnic mat sits a forgotten open lunchbox radiating faint silly wavy green-purple stink wisps containing tiny mischievous stylized cartoon purple bacteria blobs (kid-friendly, NOT scary gore!). Seoyun (right) gestures a clear warning stop-hand pointing at the spoiled box, while Haru (left) covers his nose squinting funny stepping back!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Bright Dental Clinic Exhibit — Toothbrushing Beats Cavities",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "산뜻하고 깨끗한 치과 건강 체험관! 커다란 반짝이 치아 모형 위에서 칫솔과 상쾌한 민트 거품이 **충치 세균**을 싹싹 물리치는 통쾌한 장면!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "식후엔 꼭 꼼꼼하게 양치질해서 충치 세균을 싹싹 물리치자!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "치카치카!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN MODERN PEDIATRIC DENTAL HEALTH EXHIBITION ROOM — DO NOT draw a picnic mat or classroom! Pastel sky-blue and gleaming white interior displays a giant cheerful glossy white model tooth being gently brushed sparkling clean with a huge mint-blue toothbrush puffing shiny star-like soap foam bubbles chasing away two tiny goofy purple cartoon cavity blobs! Haru (left) holds his toothbrush posing heroically grinning wide, Seoyun (right) claps smiling brightly, and hovering Komi (upper-right) beams giving a green sparkle thumbs-up!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Sunny Park Handwashing Station — 30-Second Bubble Victory",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "햇살 맑은 공원 야외 손 씻기 수돗가! 외출 후·식사 전 비누 거품으로 **30초 뽀득뽀득** 손을 씻어 해로운 세균을 *슈웅!* 씻어 보내는 건강 대승리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "비누로 30초 뽀득뽀득! 손 씻기가 최강의 방패야!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "뽀득뽀득!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR PARK HANDWASHING FOUNTAIN — DO NOT draw a dental room or classroom! Surrounded by blooming spring park trees and sparkling blue sky, a sleek tiled outdoor park sink gushes glistening clear water! Haru (left) and Seoyun (right) happily scrub their hands together in giant fluffy sparkling iridescent soap bubbles beaming big confident smiles as tiny harmless cartoon purple dots float harmlessly down the bubbly water drain! Hovering Komi (upper-right) cheers radiating golden cleanliness star sparkles!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime parkside handwashing motion with locked camera. At the sunlit outdoor park handwashing sink, sparkling clear water streams gently as iridescent fluffy soap bubbles float playfully upward around Haru's and Seoyun's scrubbing hands while both smile happily and hovering Komi bobs cheering with twinkling sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "외출 후와 식사 전에는 비누로 30초 뽀득뽀득 손을 씻어 해로운 세균을 말끔히 씻어 내요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Sparkling Home Kitchen — Cook Thoroughly & First-Aid Safety",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "깨끗한 우리 집 부엌 안전 수칙! 음식은 **속까지 충분히 익혀 먹고(가열)**, 남은 음식은 **냉장 보관**, 다친 상처는 **깨끗이 소독**하기!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "음식은 속까지 충분히 익혀 먹고, 남은 음식은 바로 냉장고로!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "상처가 났을 때도 깨끗이 씻고 소독해야 세균 감염을 막아!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT TIDY HOME KITCHEN COOKING ISLAND & FIRST-AID CORNER — DO NOT draw an outdoor fountain or dental room! Warm morning sunlight glows over a steaming glass pot lid on a clean safe induction stove (cooking food thoroughly) beside a crisp white refrigerator and a small clean white first-aid bandage pouch resting on the counter! Seoyun (right) smiles holding oven mitts thoughtfully pointing at the safe warm pot, while Haru (left) cheerfully holds up a cute band-aid strip grinning!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Bio-Science Museum Rooftop Dome 3-Key Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "미래적인 유리 돔 생명과학관 옥상 테라스! 코미가 오늘의 3대 핵심 아이콘(① 공·막대·나선 초미니 세균, ② 김치·요구르트·분해 이로운 세균, ③ 손 씻기·양치질 예방) 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "세균 모양은 다양해! 착한 건 고맙게, 해로운 건 예방!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR GLASS BIO-SCIENCE MUSEUM ROOFTOP DOME TERRACE SUMMARY ILLUSTRATION overlooking sunlit green hills and vivid blue sky with puffy white clouds (NO indoor classroom!). Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving enthusiastic thumbs-up along a sleek curved railing, while hovering Komi floats cheerfully in upper-center with generous clear sky headroom in top 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text): (1) round, rod & spiral bacteria shapes, (2) a cheerful kimchi jar & yogurt cup (beneficial bacteria), and (3) sparkling soapy hands beside a shining toothbrush (prevention)!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Futuristic Green Biotech Lab — Semester 1 Finale Teaser (EP16)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "찬란한 초록빛 첨단 생명과학 연구실! 미생물로 만든 **신약 · 친환경 바이오 플라스틱 · 미래 우주 식량**이 빛나는 홀로그램으로 떠오르며 **4학년 1학기 대망의 완결편 EP16** 예고!",
+      "caption": "다음 1학기 완결: 미생물이 만드는 미래! 첨단 생명과학",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 저 작은 미생물들이 신약이랑 친환경 플라스틱까지 만들어 내?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화는 1학기 대망의 완결! 미생물이 바꾸는 미래 과학으로 출발하자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking futuristic sunlit EMERALD-AND-WHITE BIOTECH RESEARCH CONSERVATORY teaser wide shot — COMPLETELY NEW HIGH-TECH ECO-LAB, NO rooftop or kitchen! Towering sleek sunlit glass bioreactors bubble softly with luminous mint-green microalgae glowing alongside blooming hydroponic green plants! Standing amazed amidst floating golden-cyan hologram displays showing a glowing medicine capsule, a green leaf-stamped eco bottle, and a mini space habitat greenhouse (NO text!): Haru (left) points starry-eyed wide-mouthed, Seoyun (right) smiles inspired holding her notebook, and hovering Komi (upper-right) winks cheerfully bathed in futuristic emerald-gold sunbeams!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "세균은 버섯·해캄·짚신벌레보다 훨씬 작으며, 공 모양(구균), 막대 모양(간균), 나선 모양(나선균) 등 다양한 모양을 가집니다.",
+    "김치·요구르트 같은 발효 음식을 만들고, 낙엽과 쓰레기를 분해해 자연을 깨끗하게 청소해 주는 이로운 세균이 많습니다.",
+    "식중독·충치 같은 질병을 일으키는 해로운 세균은 손 씻기, 양치질, 음식 익혀 먹기·냉장 보관으로 예방할 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "세균의 크기와 생김새에 대한 설명으로 가장 알맞은 것은 무엇인가요?",
+      "context": "보건실 창가의 크기 비교 홀로그램과 3가지 모양 포털을 떠올려 보세요!",
+      "options": [
+        "버섯이나 짚신벌레보다 훨씬 크고 네모 모양만 있다",
+        "버섯이나 짚신벌레보다 훨씬 작으며 공 모양, 막대 모양, 나선 모양 등 다양하다",
+        "맨눈으로도 손바닥 위에서 뚜렷하게 셀 수 있다",
+        "자석처럼 철만 끌어당기는 금속 알갱이이다"
+      ],
+      "answer": "2번 (버섯이나 짚신벌레보다 훨씬 작으며 공 모양, 막대 모양, 나선 모양 등 다양하다)",
+      "explanation": "세균은 다른 생물보다 훨씬 작은 초미니 생물로, 공 모양(구균), 막대 모양(간균), 나선 모양(나선균) 등 다양한 생김새를 가집니다."
+    },
+    {
+      "question": "다음 중 우리 생활과 자연에 도움을 주는 '이로운 세균'의 역할이 아닌 것은 무엇인가요?",
+      "context": "요구르트 발효, 한옥 마당 김장독, 숲속 흙 단면, 여름 도시락 장면을 비교해 보세요!",
+      "options": [
+        "우유를 발효시켜 새콤달콤한 요구르트를 만든다",
+        "김치가 맛있고 아삭하게 익도록 돕는다",
+        "낙엽과 쓰레기를 분해해 자연을 깨끗하게 청소한다",
+        "더운 날 오래 둔 음식을 상하게 해 식중독을 일으킨다"
+      ],
+      "answer": "4번 (더운 날 오래 둔 음식을 상하게 해 식중독을 일으킨다)",
+      "explanation": "음식을 상하게 해 식중독이나 배탈을 일으키는 것은 '해로운 세균'이며, 김치·요구르트 발효와 자연 분해는 '이로운 세균'의 역할입니다."
+    },
+    {
+      "question": "해로운 세균으로 인한 충치나 식중독 같은 질병을 예방하는 올바른 습관은 무엇인가요?",
+      "context": "치과 체험관, 공원 수돗가, 깨끗한 부엌 안전 수칙을 기억해 보세요!",
+      "options": [
+        "외출 후·식사 전에 비누로 30초 동안 꼼꼼히 손을 씻고, 식후 양치질을 잘한다",
+        "더운 여름날 음식을 햇볕 아래 며칠씩 두고 먹는다",
+        "상처가 나도 흙을 묻혀 그대로 둔다",
+        "손은 물만 살짝 스치고 닦지 않는다"
+      ],
+      "answer": "1번 (외출 후·식사 전에 비누로 30초 동안 꼼꼼히 손을 씻고, 식후 양치질을 잘한다)",
+      "explanation": "비누로 30초 손 씻기, 식후 양치질, 음식 충분히 익혀 먹기와 냉장 보관, 상처 소독이 해로운 세균을 막는 최고의 건강 습관입니다."
+    }
+  ]
+}

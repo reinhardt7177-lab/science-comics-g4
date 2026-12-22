@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S1_U4_EP15 (눈에 안 보이는 초능력자! 세균의 두 얼굴)
+schema_version = 1
+title = "S1_U4_EP15 - 눈에 안 보이는 초능력자! 세균의 두 얼굴"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai sunlit atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Warm golden afternoon sunlight with luminous cyan science effect ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic warm rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Calm, minimal, physically rock-steady 2D feature anime outdoor breakfast motion with locked camera. On the sunlit garden patio table, soft green leaves sway gently in the morning breeze as golden sunbeams glint on the yogurt bowl; Haru blinks wide-eyed holding his spoon puzzled while Seoyun smiles warmly nodding knowingly. Crisp 2D anime style, no extra objects, no text."
+framing = "Sunny Breakfast Terrace — Yogurt Spoon Surprise"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit terrace, the glowing cyan-gold hologram sphere shimmers gently as the round blue spheres, peach rod-shaped bacilli, and emerald spiral bacteria float smoothly inside with twinkling stardust sparkles while Haru, Seoyun, and hovering Komi look up smiling in awe. Crisp 2D anime style, no text."
+framing = "Epic Neon Micro-World 3-Shape Bacteria Portal Hero Cover"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_05"
+action = "Calm, minimal, physically rock-steady 2D feature anime micro-fantasy motion with locked camera. Across the silky luminous pastel-cream yogurt swirl world, tiny glowing sky-blue round spheres and peach rod-shaped friendly bacteria drift smoothly upward amidst twinkling golden fermentation sparkles while Haru, Seoyun, and hovering Komi watch happily inside their clear bubble. Crisp 2D anime style, no extra objects, no text."
+framing = "Micro-Dive — Friendly Lactobacilli Yogurt Magic"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_04_panel_09"
+action = "Calm, minimal, physically rock-steady 2D feature anime parkside handwashing motion with locked camera. At the sunlit outdoor park handwashing sink, sparkling clear water streams gently as iridescent fluffy soap bubbles float playfully upward around Haru's and Seoyun's scrubbing hands while both smile happily and hovering Komi bobs cheering with twinkling sparkles. Crisp 2D anime style, no extra objects, no text."
+framing = "Sunny Park Handwashing Station — 30-Second Bubble Victory"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun", "Komi"]

@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U4_EP15",
+  "title": "눈에 안 보이는 초능력자! 세균의 두 얼굴",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP15_bacteria\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime outdoor breakfast motion with locked camera. On the sunlit garden patio table, soft green leaves sway gently in the morning breeze as golden sunbeams glint on the yogurt bowl; Haru blinks wide-eyed holding his spoon puzzled while Seoyun smiles warmly nodding knowingly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "요구르트와 김치 안에 진짜 세균이 들어 있다는 사실! 세균은 모두 나쁜 걸까요, 아니면 착한 세균도 있을까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP15_bacteria\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit terrace, the glowing cyan-gold hologram sphere shimmers gently as the round blue spheres, peach rod-shaped bacilli, and emerald spiral bacteria float smoothly inside with twinkling stardust sparkles while Haru, Seoyun, and hovering Komi look up smiling in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "세균은 공 모양, 막대 모양, 나선 모양 등 다양한 생김새를 가진 눈에 보이지 않는 초미니 생물이에요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP15_bacteria\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime micro-fantasy motion with locked camera. Across the silky luminous pastel-cream yogurt swirl world, tiny glowing sky-blue round spheres and peach rod-shaped friendly bacteria drift smoothly upward amidst twinkling golden fermentation sparkles while Haru, Seoyun, and hovering Komi watch happily inside their clear bubble. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "이로운 유산균이 우유를 새콤달콤한 요구르트로 발효시키고, 우리 장 속을 튼튼하고 건강하게 지켜 준답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP15_bacteria\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime parkside handwashing motion with locked camera. At the sunlit outdoor park handwashing sink, sparkling clear water streams gently as iridescent fluffy soap bubbles float playfully upward around Haru's and Seoyun's scrubbing hands while both smile happily and hovering Komi bobs cheering with twinkling sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "외출 후와 식사 전에는 비누로 30초 뽀득뽀득 손을 씻어 해로운 세균을 말끔히 씻어 내요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}
