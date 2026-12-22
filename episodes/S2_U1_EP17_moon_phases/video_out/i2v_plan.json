@@ -1,0 +1,48 @@
+{
+  "episode_id": "S2_U1_EP17",
+  "title": "달토끼는 어디에? 달의 표면과 모양 변화",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP17_moon_phases\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime autumn evening motion with locked camera. On the cozy city-view balcony, warm string lights and cosmos flowers sway gently in the night breeze beneath the glowing golden full Moon; Haru blinks wide-eyed gazing up curiously while Seoyun smiles warmly adjusting her binoculars. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "밤하늘에 환하게 뜬 보름달 속 어두운 무늬! 정말 달토끼일까요, 아니면 달 표면의 특별한 모습일까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP17_moon_phases\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime lunar wonder motion with locked camera. Over the cratered silver-gray Moon horizon, luminous blue Earth and crisp distant stars gleam serenely in the pitch-black sky; gentle starlight glints across the crater rims as Haru, Seoyun, and hovering Komi smile softly in awe inside their clear glowing bubble visors. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "실제 달 표면은 크고 작은 운석 구덩이와 어둡고 평평한 달의 바다로 이루어진 신비로운 세계랍니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP17_moon_phases\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime lunar science motion with locked camera. Across the crisp sunlit gray Moon floor with sharp footprints, the small white feather and gray pebble drift gently downward side by side at the exact same slow speed beneath distant stars while Haru, Seoyun, and hovering Komi watch happily smiling in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "달에는 공기와 물이 없어서 비도 바람도 없고, 한번 찍힌 발자국은 아주 오랫동안 지워지지 않아요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP17_moon_phases\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime cosmic science motion with locked camera. Against deep starry space above glowing blue Earth, the luminous cyan arc and five golden-silver Moon phases shimmer softly in sequence left-to-right with twinkling stardust sparkles while Haru, Seoyun, and hovering Komi smile happily watching in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "달은 약 한 달을 주기로 초승달, 상현달, 보름달, 하현달, 그믐달 순서로 예쁘게 모양이 바뀐답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

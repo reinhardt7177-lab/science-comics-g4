@@ -1,0 +1,309 @@
+{
+  "episode_id": "S2_U1_EP17",
+  "slug": "S2_U1_EP17_moon_phases",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "1단원. 밤하늘 관찰 (4학년 2학기)",
+  "title": "달토끼는 어디에? 달의 표면과 모양 변화",
+  "subtitle": "운석 구덩이·달의 바다부터 초승달·상현달·보름달·하현달·그믐달까지!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "달 표면에는 크고 작은 운석 구덩이(크레이터), 밝게 보이는 곳(고지), 어둡고 평평한 곳(달의 바다)이 있으며 물과 공기가 없다",
+    "달은 스스로 빛나지 않고 태양빛을 반사해 밝게 보인다",
+    "지구에서 본 달의 모양은 약 한 달 주기로 초승달 → 상현달 → 보름달 → 하현달 → 그믐달 순서로 변한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Autumn Evening Balcony — Moon Rabbit Wonder",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "선선한 가을 저녁 베란다! 보름달을 바라보던 하루가 '진짜 달에 떡 찧는 토끼가 있을까?' 궁금해하자 서윤이가 쌍안경을 들고 웃는다!",
+      "caption": "가을 저녁 베란다 | 달토끼의 정체는?",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "저 달의 어두운 무늬, 진짜 떡 찧는 달토끼일까?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "두근!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW COZY AUTUMN EVENING APARTMENT BALCONY OVERLOOKING TWINKLING WARM CITY LIGHTS — DO NOT draw an observatory dome, space station, seaside boardwalk, or classroom! Warm fairy string lights glow along a neat balcony rail with potted cosmos flowers beneath a velvet indigo evening sky showcasing a luminous golden full Moon with clear dark maria patches! Haru (left) tilts his head eyes sparkling wide gazing up at the Moon holding a small plate of Korean rice cakes (songpyeon), while Seoyun (right) smiles playfully holding compact binoculars.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime autumn evening motion with locked camera. On the cozy city-view balcony, warm string lights and cosmos flowers sway gently in the night breeze beneath the glowing golden full Moon; Haru blinks wide-eyed gazing up curiously while Seoyun smiles warmly adjusting her binoculars. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "밤하늘에 환하게 뜬 보름달 속 어두운 무늬! 정말 달토끼일까요, 아니면 달 표면의 특별한 모습일까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Twilight Riverbank Park — Brass Telescope Discovery",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "노을빛이 남은 강변 공원! 천체 망원경으로 달을 들여다본 하루와 서윤에게 코미가 '어두운 곳은 평평한 달의 바다, 밝은 곳은 높은 지대야!' 알려 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "어두운 곳은 '달의 바다', 밝은 곳은 울퉁불퉁한 땅이야!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "번쩍!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW TWILIGHT RIVERBANK PARK LAWN WITH A SLEEK TRIPOD TELESCOPE — DO NOT draw a balcony, observatory dome, space station, or classroom! Soft lavender-pink and deep blue dusk sky reflects on a calm wide river with distant glowing bridge lights. Haru (left) leans excitedly beside a neat white-and-brass astronomical tripod telescope, Seoyun (right) smiles sketching craters in her notebook, and hovering Komi (upper-right) projects a crisp glowing cyan circular holographic close-up of the Moon's dark maria plains and bright cratered highlands (NO text!).",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Lunar Surface & Earthrise Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "교과서 포털이 열리며 은빛 **달 표면**에 도착! 크고 작은 **운석 구덩이(크레이터)**와 평평한 **달의 바다**, 그리고 까만 하늘 위 푸른 **지구**가 찬란하게 떠오른다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "달 표면엔 운석 구덩이와 달의 바다가 가득해!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "와아~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli LUNAR SURFACE & EARTHRISE wide hero shot — COMPLETELY NEW SILVER-GRAY MOON LANDSCAPE, NO balcony or park! Dramatic textured gray lunar regolith stretches into crisp round impact craters (meteorite craters) and smooth darker lunar maria plains under a velvet starry pitch-black sky where a dazzling luminous blue-and-white planet Earth floats majestically above the horizon! Standing safely on the bright sunlit crater rim wearing lightweight clear glowing-bubble science safety visors over their regular outfits (faces/hair/vest/cardigan clearly visible!): Haru (bottom-left, amazed arms open), Seoyun (bottom-right, sparkling eyes), and hovering Komi (upper-right) gaze up at Earthrise in breathless awe! Generous clear starry sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime lunar wonder motion with locked camera. Over the cratered silver-gray Moon horizon, luminous blue Earth and crisp distant stars gleam serenely in the pitch-black sky; gentle starlight glints across the crater rims as Haru, Seoyun, and hovering Komi smile softly in awe inside their clear glowing bubble visors. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "실제 달 표면은 크고 작은 운석 구덩이와 어둡고 평평한 달의 바다로 이루어진 신비로운 세계랍니다!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Bright Space Science Museum — Impact Crater Sandbox",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "환한 우주과학관 체험 존! 하얀 모래 통에 쇠구슬을 떨어뜨려 보며 **운석 충돌**이 동그란 구덩이(크레이터)를 만드는 원리를 직접 확인한다!",
+      "caption": "달 표면 비밀 1 | 운석 구덩이 실험!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "우주의 돌이 부딪혀 이런 동그란 구덩이가 생겼어!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와! 구슬 떨어뜨리니 진짜 달이랑 똑같네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "쿵!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN SPACE SCIENCE MUSEUM HANDS-ON EXHIBIT HALL — DO NOT draw the Moon surface, park, or classroom! Sleek soft sky-blue museum walls with hanging planet posters frame a waist-high illuminated glass-rimmed white sand crater experiment tray! A small dropped silver marble just made a crisp round ring-shaped impact crater puffing tiny soft sand ripples! Haru (left) grins wide amazed raising his hand after dropping the marble, while Seoyun (right) smiles pointing carefully at the crater rim!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Sunlit Moon Crater Rim — No Air, No Water!",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "달에는 **공기와 물**이 없어요! 비도 바람도 없어서 **발자국과 운석 구덩이**가 수억 년 동안 그대로 남고, 깃털과 돌도 똑같이 떨어진다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "달엔 물과 공기가 없어 바람도 안 불고 발자국도 남아!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "신기해!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW CLOSE-UP SUNLIT GRAY LUNAR CRATER FLOOR WITH SHARP FOOTPRINTS — DO NOT draw a museum, park, or balcony! Crisp crisp-edged boot footprints lie preserved untouched in sparkling silver lunar dust across the sunlit foreground under pitch-black starry sky! Floating softly side by side at the exact same height in gentle lunar descent are a glowing golden feather and a small gray pebble demonstrating zero air resistance (NO text!). Standing nearby inside clear glowing protective bubble visors over their regular outfits: Haru (left) points amazed at the preserved footprints, Seoyun (right) watches the falling feather fascinated, and hovering Komi (upper-right) beams nodding smartly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime lunar science motion with locked camera. Across the crisp sunlit gray Moon floor with sharp footprints, the small white feather and gray pebble drift gently downward side by side at the exact same slow speed beneath distant stars while Haru, Seoyun, and hovering Komi watch happily smiling in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "달에는 공기와 물이 없어서 비도 바람도 없고, 한번 찍힌 발자국은 아주 오랫동안 지워지지 않아요!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Desert Stargazing Camp — Sunlight Reflection Demo",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "별빛 쏟아지는 사막 캠핑장! 서윤이가 손전등을 하얀 공에 비추어 보이며 '달은 스스로 빛나지 않고 **태양빛을 반사**해!' 원리를 딱 보여 준다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 달이 스스로 빛나는 전구가 아니었어?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "응! 달은 태양빛을 받아 반사해서 환하게 보여!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW WARM DESERT STARGAZING CAMP UNDER CLEAR DEEP-BLUE NIGHT SKY — DO NOT draw the Moon surface, museum, or river park! Soft golden dune ridges and a glowing cozy small canvas tent with a warm lantern frame a wooden folding camp table where Seoyun (right) shines a small bright golden flashlight beam directly onto a matte white sphere held on a stand, lighting one crisp half bright silver-gold while the other half stays deep shadow! Haru (left) gasps wide-eyed snapping his fingers in an aha moment!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Coastal Lighthouse Cliff — Crescent & First Quarter",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "등대 빛이 반짝이는 서쪽 바닷가 절벽! 해 질 녘 하늘에 가느다란 **초승달**이 점점 오른쪽부터 차올라 반달인 **상현달**로 변하는 신비!",
+      "caption": "달의 모양 1 | 초승달 → 상현달",
+      "caption_position": "top-left",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "초승달은 오른쪽이 볼록! 차올라 상현달이 돼!",
+          "position": "bottom-right",
+          "tail": "up-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "오른쪽이 밝은 반달이 상현달이구나!",
+          "position": "bottom-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW DUSK COASTAL LIGHTHOUSE CLIFF OVERLOOKING CALM OCEAN — DO NOT draw a desert camp, museum, or Moon surface! Warm white-and-red lighthouse glowing gently on a grassy cliff above shimmering twilight waves under a deep indigo-to-peach sunset horizon! Floating cleanly in the twilight sky as crisp luminous diagrams (NO text!) are a glowing thin RIGHT-curved crescent moon (left) connected by a tiny delicate glowing arrow to a bright RIGHT-half-lit first-quarter half-moon (center-right)! Haru (left) smiles pointing up tracing the right curve, and Seoyun (right) nods happily!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Rooftop Lantern Terrace — Full Moon & Last Quarter",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "은은한 등불이 빛나는 언덕 위 옥상 테라스! 둥근 **보름달**이 떠오른 뒤에는 다시 오른쪽부터 줄어들어 왼쪽만 밝은 **하현달**이 된다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "보름달 다음엔 왼쪽 반달, 하현달이야!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "둥글~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW WARM HILLTOP ROOFTOP LANTERN TERRACE AT NIGHT — DO NOT draw a lighthouse cliff, desert camp, or balcony! Paper festival lanterns glow warmly along a charming rooftop overlooking gentle hills and twinkling stars! Floating cleanly in the deep navy sky (NO text!) are a magnificent glowing golden FULL MOON glowing round and bright alongside a graceful delicate arrow pointing right to a glowing LEFT-half-lit last-quarter half-moon! Haru (left) cheers tracing a big circle, Seoyun (right) smiles nodding warmly, and hovering Komi (upper-right) beams radiating soft golden starlight!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Orbital Cosmic Panorama — Complete 5-Phase Moon Cycle",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "우주에서 내려다본 태양·지구·달! 지구 주위를 도는 달이 **약 한 달(29.5일)** 주기로 **초승달 → 상현달 → 보름달 → 하현달 → 그믐달**로 변하는 완벽한 대우주 파노라마!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "약 한 달마다 초승·상현·보름·하현·그믐달!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "빙글빙글~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW BREATHTAKING DEEP-COSMOS ORBITAL SCIENCE PANORAMA — DO NOT draw a rooftop, lighthouse, or desert! A radiant deep-indigo starry space backdrop frames a crisp luminous glowing cyan curved arc spanning upper-center showing FIVE clear side-by-side silver-gold Moon phases in exact order from left to right (NO text!): (1) thin RIGHT-lit crescent moon, (2) RIGHT-half-lit first quarter moon, (3) bright round FULL moon, (4) LEFT-half-lit last quarter moon, and (5) thin LEFT-lit waning crescent moon — orbiting peacefully above a radiant blue Earth glowing at bottom-center! Standing/floating in a sleek clear star-observation bubble ring along lower corners: Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) smile glowing with starry wonder!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime cosmic science motion with locked camera. Against deep starry space above glowing blue Earth, the luminous cyan arc and five golden-silver Moon phases shimmer softly in sequence left-to-right with twinkling stardust sparkles while Haru, Seoyun, and hovering Komi smile happily watching in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "달은 약 한 달을 주기로 초승달, 상현달, 보름달, 하현달, 그믐달 순서로 예쁘게 모양이 바뀐답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Dawn Peach-Sky Beach — Delicate Waning Crescent",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "보랏빛·복숭아빛 새벽 바닷가! 해 뜨기 전 동쪽 하늘에 **눈썹처럼 가느다란 그믐달**이 떠 있는 서정적인 순간!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "새벽 동쪽 하늘의 왼쪽 눈썹 달이 그믐달이야!",
+          "position": "bottom-right",
+          "tail": "none"
+        },
+        {
+          "speaker": "하루",
+          "text": "와~ 한 달 동안 달이 숨바꼭질하듯 변하는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SERENE PEACH-AND-LAVENDER DAWN BEACH SHORE — DO NOT draw a cosmic space backdrop, lighthouse cliff, or rooftop! Gentle glassy sunrise waves lap smooth golden sand under a breathtaking pastel gradient sky shifting from deep indigo above to rose-peach at the horizon, where a delicate glowing thin LEFT-curved waning crescent moon hangs gracefully beside a single morning star! Seoyun (right) smiles gently wrapping her arms happily breathing fresh dawn breeze, while Haru (left) gazes up enchanted!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Starlit Mountain Observatory Deck — 3-Key Moon Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "별빛 가득한 산 정상 데크! 코미가 오늘의 3대 핵심(① 운석 구덩이·달의 바다·물/공기 없음, ② 태양빛 반사, ③ 약 한 달 5단계 모양 변화)을 한눈에 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "운석 구덩이·태양빛 반사·한 달 모양 변화 완벽 정리!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Bright serene STARLIT MOUNTAIN PEAK DECK SUMMARY ILLUSTRATION overlooking misty moonlit mountain ridges under clear indigo-blue twilight sky (NO beach, cosmic orbit, or classroom!). Haru (bottom-left) and Seoyun (bottom-right) give enthusiastic beaming thumbs-up, while hovering Komi floats cheerfully in upper-right with generous clear dark-indigo sky headroom in top-left 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text!): (1) cratered gray Moon sphere with dark maria, (2) bright golden Sun ray bouncing off Moon toward Earth (reflection), and (3) mini sequence of crescent→half→full→half→crescent phases!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "360° Planetarium Dome — Solar System Teaser (EP18)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "웅장한 천체투영관(플라네타륨) 돔! 고리 달린 토성과 목성, 붉은 화성 등 **태양계 8개 행성**이 눈앞에 펼쳐지며 **`EP18: 태양계 행성 대탐험`** 예고!",
+      "caption": "다음 화: 태양계 행성 대탐험! 수금지화목토천해",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "와!! 달 너머엔 행성이 여덟 개나 더 있다고?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화는 태양계 대탐험! 수금지화목토천해 출발!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking futuristic 360-DEGREE PLANETARIUM DOME PROJECTION teaser wide shot — COMPLETELY NEW IMMERSIVE STARRY INDOOR DOME THEATER, NO outdoor deck or dawn beach! Huge glowing vibrant planets orbit dramatically across the arched starry ceiling above sleek blue seating: radiant golden Sun edge on far left, tiny Mercury, bright Venus, blue Earth, red Mars, giant striped Jupiter, magnificent ringed Saturn, icy cyan Uranus, and deep-blue Neptune (NO text!)! Haru (left) points skyward starry-eyed grinning wide, Seoyun (right) gasps delighted clutching her notebook, and hovering Komi (upper-right) beams waving brightly bathed in planetary starlight!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "달 표면에는 크고 작은 운석 구덩이(크레이터), 밝은 고지, 어둡고 평평한 달의 바다가 있으며 물과 공기가 없습니다.",
+    "달은 스스로 빛나지 않고 태양빛을 받아 반사하기 때문에 밤하늘에서 밝게 보입니다.",
+    "지구에서 본 달의 모양은 약 한 달을 주기로 초승달 → 상현달 → 보름달 → 하현달 → 그믐달 순서로 변합니다."
+  ],
+  "quiz": [
+    {
+      "question": "달의 표면과 환경에 대한 설명으로 가장 알맞은 것은 무엇인가요?",
+      "context": "강변 망원경 관찰과 은빛 달 표면의 발자국·깃털 실험을 떠올려 보세요!",
+      "options": [
+        "운석 구덩이와 달의 바다가 있으며, 물과 공기가 없어 발자국이 오래 남는다",
+        "진짜 바닷물이 넘실거리고 토끼들이 떡을 찧는다",
+        "비가 자주 오고 거센 바람과 구름이 가득하다",
+        "매끈한 유리 공처럼 구덩이가 하나도 없다"
+      ],
+      "answer": "1번 (운석 구덩이와 달의 바다가 있으며, 물과 공기가 없어 발자국이 오래 남는다)",
+      "explanation": "달에는 물과 공기가 없으며, 크고 작은 운석 구덩이(크레이터)와 어둡고 평평한 '달의 바다'가 있습니다."
+    },
+    {
+      "question": "어두운 밤하늘에서 달이 밝게 빛나는 이유는 무엇인가요?",
+      "context": "사막 캠핑장에서 서윤이가 손전등으로 하얀 공을 비추던 실험을 기억해 보세요!",
+      "options": [
+        "달 속에 거대한 전기 발전소가 있어서",
+        "달이 스스로 불타오르는 별이어서",
+        "달이 태양빛을 받아 반사하기 때문이어서",
+        "지구에서 쏘아 올린 레이저 때문이어서"
+      ],
+      "answer": "3번 (달이 태양빛을 받아 반사하기 때문이어서)",
+      "explanation": "달은 스스로 빛을 내지 않고, 태양에서 온 빛을 표면에서 반사해 우리 눈에 밝게 보입니다."
+    },
+    {
+      "question": "지구에서 관찰한 달의 모양이 약 한 달 동안 변하는 올바른 순서는 무엇인가요?",
+      "context": "등대 절벽, 옥상 테라스, 우주 5단계 달 파노라마를 차례로 떠올려 보세요!",
+      "options": [
+        "보름달 → 초승달 → 그믐달 → 상현달 → 하현달",
+        "초승달 → 상현달 → 보름달 → 하현달 → 그믐달",
+        "하현달 → 보름달 → 초승달 → 그믐달 → 상현달",
+        "달의 모양은 일 년 내내 똑같이 변하지 않는다"
+      ],
+      "answer": "2번 (초승달 → 상현달 → 보름달 → 하현달 → 그믐달)",
+      "explanation": "달은 약 한 달(약 29.5일) 주기로 오른쪽부터 차올라 초승달 → 상현달 → 보름달이 된 뒤, 다시 줄어들어 하현달 → 그믐달 순서로 변합니다."
+    }
+  ]
+}

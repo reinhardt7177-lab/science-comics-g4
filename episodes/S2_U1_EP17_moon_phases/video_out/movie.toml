@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S2_U1_EP17 (달토끼는 어디에? 달의 표면과 모양 변화)
+schema_version = 1
+title = "S2_U1_EP17 - 달토끼는 어디에? 달의 표면과 모양 변화"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Deep indigo twilight with warm golden moonlight and luminous cyan astronomy ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic moonlight rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Calm, minimal, physically rock-steady 2D feature anime autumn evening motion with locked camera. On the cozy city-view balcony, warm string lights and cosmos flowers sway gently in the night breeze beneath the glowing golden full Moon; Haru blinks wide-eyed gazing up curiously while Seoyun smiles warmly adjusting her binoculars. Crisp 2D anime style, no extra objects, no text."
+framing = "Autumn Evening Balcony — Moon Rabbit Wonder"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime lunar wonder motion with locked camera. Over the cratered silver-gray Moon horizon, luminous blue Earth and crisp distant stars gleam serenely in the pitch-black sky; gentle starlight glints across the crater rims as Haru, Seoyun, and hovering Komi smile softly in awe inside their clear glowing bubble visors. Crisp 2D anime style, no extra objects, no text."
+framing = "Epic Lunar Surface & Earthrise Hero Cover"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_05"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime lunar science motion with locked camera. Across the crisp sunlit gray Moon floor with sharp footprints, the small white feather and gray pebble drift gently downward side by side at the exact same slow speed beneath distant stars while Haru, Seoyun, and hovering Komi watch happily smiling in awe. Crisp 2D anime style, no extra objects, no text."
+framing = "Sunlit Moon Crater Rim — No Air, No Water!"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_04_panel_09"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime cosmic science motion with locked camera. Against deep starry space above glowing blue Earth, the luminous cyan arc and five golden-silver Moon phases shimmer softly in sequence left-to-right with twinkling stardust sparkles while Haru, Seoyun, and hovering Komi smile happily watching in awe. Crisp 2D anime style, no extra objects, no text."
+framing = "Orbital Cosmic Panorama — Complete 5-Phase Moon Cycle"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
