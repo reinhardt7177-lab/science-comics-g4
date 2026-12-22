@@ -1,0 +1,48 @@
+{
+  "episode_id": "S2_U1_EP19",
+  "title": "별을 이으면 이야기가! 별과 별자리",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP19_constellations\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime starlit lake motion with locked camera. Over the mirror-calm indigo lake reflecting twinkling stars, delicate gentle water ripples shimmer softly as Haru blinks gazing up curiously holding his mug and Seoyun smiles warmly gesturing toward the night sky. Crisp 2D anime style, gentle ambient lake breeze and soft chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "밤하늘에 반짝이는 수많은 점들! 과연 모두 스스로 빛나는 별일까요, 아니면 행성도 섞여 있을까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP19_constellations\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime starlight meadow motion with locked camera. Over the moonlit purple lavender meadow, gentle breeze sways flowers softly while golden constellation lines and bright stars shimmer smoothly across the Milky Way sky; Haru, Seoyun, and hovering Komi smile softly gazing up in awe. Crisp 2D anime style, gentle celestial harp ambience only, no dialogue, no speech, no text.",
+      "narration_ko": "옛사람들은 밤하늘의 밝은 별들을 상상으로 이어 동물이나 물건, 영웅의 이야기가 담긴 별자리를 만들었어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP19_constellations\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime space diagram motion with locked camera. Against deep starry space, translucent cyan depth lines gently shimmer connecting the 7 golden stars spaced at different depths across the scene as stars softly twinkle; Haru, Seoyun, and hovering Komi smile happily amazed. Crisp 2D anime style, soft ambient space tones only, no dialogue, no speech, no text.",
+      "narration_ko": "별자리의 별들은 지구에서 보면 가까이 모여 보이지만, 실제 우주에서는 서로 엄청나게 멀리 떨어져 있답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP19_constellations\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime bamboo night motion with locked camera. Against deep starry indigo sky above swaying bamboo silhouettes, the 7-star golden ladle (Big Dipper) and 5-star W (Cassiopeia) shimmer peacefully with soft starlight glints as Haru, Seoyun, and hovering Komi smile warmly looking upward. Crisp 2D anime style, gentle bamboo rustle and soft celestial chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "북쪽 밤하늘에서는 국자 모양의 북두칠성 일곱 별과 알파벳 W 모양의 카시오페이아자리 다섯 별을 꼭 기억하세요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}
