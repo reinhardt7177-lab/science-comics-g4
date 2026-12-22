@@ -1,0 +1,311 @@
+{
+  "episode_id": "S1_U3_EP12",
+  "slug": "S1_U3_EP12_living_with_earth",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 땅의 변화",
+  "title": "위험하지만 고마운 땅! 화산·지진과 공존하기",
+  "subtitle": "화산이 주는 온천·비옥한 흙과 지진에 맞서는 첨단 과학 기술 대탐험!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "화산 활동은 피해도 주지만 온천, 비옥한 토양, 아름다운 관광지, 지열 발전 같은 이로움도 준다",
+    "인류는 내진 설계 건물, 지진 조기 경보 시스템, 재난 대비 훈련 등 과학 기술로 화산·지진 피해를 줄인다",
+    "자연의 힘을 바르게 이해하고 미리 대비하면 위험하지만 고마운 지구와 슬기롭게 공존할 수 있다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Misty Sunrise Volcanic Hot-Spring Footbath Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "아침 햇살에 하얀 김이 모락모락 피어오르는 야외 화산 온천 족욕탕! 하루가 발을 담그고 '우와, 보일러도 없는데 땅속 화산 열기 덕분에 물이 따뜻해!' 감탄한다!",
+      "caption": "따뜻한 화산 온천 족욕탕 | 화산이 준 선물!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 보일러도 없는데 땅속 열기 덕분에 물이 따끈따끈해!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "노곤노곤~", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR VOLCANIC HOT-SPRING WOODEN FOOTBATH DECK — DO NOT draw a classroom, beach, or park bench! Surrounded by smooth dark basalt rocks, lush emerald pine trees, and rising curls of pearly warm white steam glowing in golden morning sunlight: Haru (left) and Seoyun (right) sit joyfully on a clean cedar wooden bench dipping their bare feet warmly into a crystal-clear steaming mineral footbath pool! Haru beams happily relaxing his shoulders, while Seoyun smiles dipping her fingers near the warm ripples holding her blue notebook safely beside her.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime hot-spring motion with locked camera. On the sunlit outdoor cedar wooden footbath deck, delicate translucent wisps of white mineral steam curl gently upward from the warm turquoise pool as morning sunbeams glint on gentle ripples; Haru smiles relaxedly looking delighted while Seoyun dips her fingers lightly smiling. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "위험하기만 한 줄 알았던 화산! 그런데 땅속 뜨거운 열기 덕분에 따뜻한 온천수를 선물해 주기도 해요!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Lush Volcanic Ash Fertile Orchard Farm Vista",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "화산재가 쌓여 기름진 흙이 된 화산섬 과수원! 영양분 가득한 검은 화산토에서 탐스럽게 자란 채소와 과일을 보며 '화산재가 농사에 최고인 영양 흙이 됐어!' 놀란다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "오랜 시간이 지나면 화산재가 영양분 듬뿍 비옥한 흙이 돼!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "그래서 여기 과일이랑 채소가 이렇게 튼튼하고 달콤하구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "싱싱~!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT VOLCANIC SOIL FERTILE FARM & ORCHARD GARDEN — DO NOT draw a footbath or classroom! Rich dark fertile volcanic soil beds burst with lush vibrant leafy green cabbages, bright red ripe strawberries, and cheerful flowering orange orchards beneath a distant misty green volcanic cone under vivid blue skies. Seoyun (right) gently cradles a basket of glossy fresh produce smiling warmly, while Haru (left) kneels examining the rich dark volcanic soil amazed!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Geothermal Valley & Scenic Volcano Portal Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "웅장한 화산섬 파노라마 전망대! 코미가 교과서 포털을 열어 ① 따뜻한 온천 ② 비옥한 농토 ③ 멋진 관광지 ④ 친환경 지열 발전소까지 화산의 4대 선물 홀로그램을 환상적으로 펼친다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "온천·비옥한 흙·관광지·지열 발전까지! 화산은 지구에 큰 선물을 줘!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli SCENIC VOLCANIC GEOPARK OVERLOOK wide hero shot — COMPLETELY NEW OUTDOOR PANORAMA, NO classroom! From a sunlit wildflower grassy overlook, visitors see a shimmering turquoise crater lake, steaming hillside hot springs, lush terraced emerald farmland, and a sleek clean white geothermal energy plant puffing gentle white steam against a vivid cobalt-blue sky with towering white clouds: Haru (bottom-left, amazed pose), Seoyun (bottom-right, sparkling eyes), and hovering cute robot mascot Komi (upper-right) gaze at a dazzling glowing cyan-and-gold hologram rising above an open textbook showing four crisp radiant earth-gift icons (steaming hot spring, sprouting plant in rich soil, scenic mountain, clean glowing lightning bolt)! Generous clear blue sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime geopark adventure motion with locked camera. Over the sunlit volcanic geopark overlook, soft white geothermal steam drifts lazily in the warm breeze while the turquoise crater lake shimmers brightly; hovering Komi's glowing cyan-gold hologram pulses softly with rising golden light motes while Haru and Seoyun look out smiling in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "화산 활동은 따뜻한 온천과 기름진 토양, 아름다운 관광지, 그리고 친환경 지열 발전 전기까지 선물해 줘요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Clean Modern Geothermal Power Plant Skywalk Tour",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "깔끔하고 미래적인 지열 발전소 유리 견학로! 땅속 뜨거운 열로 물을 데워 수증기를 만들고, 그 힘으로 발전기를 돌려 매연 없이 깨끗한 전기를 얻는 원리를 확인한다!",
+      "caption": "친환경 지열 발전소 | 땅속 열로 전기 만들기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "땅속 뜨거운 열로 수증기를 만들어 깨끗한 전기를 만드는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "위이잉~", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SLEEK MODERN CLEAN GEOTHERMAL POWER STATION GLASS VISITOR GALLERY — DO NOT draw an outdoor farm or classroom! Through gleaming panoramic windows, bright green alpine hills surround sleek white geothermal steam pipes rising from underground into a clean modern turbine hall glowing softly with subtle cyan energy lights (clean, bright, futuristic eco-energy look!). Walking along the bright visitor skywalk, Haru (left) points impressed at the gleaming glowing turbine pipe diagram while Seoyun (right) smiles nodding taking notes in her blue notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Scenic Crater Lake Emerald Tourism Overlook",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "전 세계 여행객들이 감탄하는 아름다운 화산 칼데라 호수(백록담·천지 감성)! 화산과 지형이 빚은 장엄한 자연 경관은 멋진 관광 명소가 되어 사람들에게 즐거움을 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "오랜 화산 활동이 만든 아름다운 칼데라 호수는 멋진 세계 관광지야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "우와아~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BREATHTAKING VOLCANIC CALDERA EMERALD CRATER LAKE PEAK OVERLOOK — DO NOT draw a power station or hot spring! High above a giant crystal-clear sapphire-emerald volcanic crater lake cradled inside dramatic mossy crater cliffs beneath a sunlit azure sky with flying white birds and sunlit clouds: Haru (left) takes a cheerful wide grin photo with a cute compact explorer camera, Seoyun (right) stretches her arms inhaling fresh mountain air happily, and hovering Komi (upper-right) beams surrounded by sparkling sunlit breeze trails!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Seismic Engineering Shake-Table Lab — Base Isolation!",
+      "characters": ["서윤", "하루", "코미"],
+      "scene_summary_ko": "첨단 지진 과학 실험실의 내진 설계 진동대! 일반 건물 모형은 흔들려 쓰러지지만, 아래에 튼튼한 고무·스프링 충격 흡수 장치가 달린 **내진 설계 건물**은 끄떡없이 버틴다!",
+      "caption": "첨단 내진 설계 실험 | 지진을 버티는 기술!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "봐! 스프링이랑 고무 받침을 넣은 '내진 설계' 건물은 흔들려도 튼튼해!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와! 진짜 안 무너지네! 과학 기술이 사람들을 지켜 주는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "흔들흔들!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW BRIGHT FUTURISTIC SEISMIC ENGINEERING SHAKE-TABLE LAB — DO NOT draw a crater lake or outdoor park! Inside a sleek modern glass-walled university engineering demonstration room, a wide vibrating metal shake table holds TWO detailed side-by-side miniature white tower models: the LEFT plain rigid tower tilts wobbling dramatically with vibration lines, while the RIGHT modern base-isolated tower resting on glowing cyan shock-absorbing spring-and-rubber damper pads stands completely upright and rock steady! Seoyun (right) points proudly at the shock-absorbing base pads, Haru (left) watches amazed clapping, and hovering Komi (upper-center) shines a green shield checkmark!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime science lab motion with locked camera. On the sleek bright shake-table platform, the left plain miniature tower wobbles slightly back and forth while the right modern tower sitting on glowing cyan spring damper pads absorbs the tiny horizontal motion smoothly staying upright and steady; Haru watches amazed and Seoyun smiles proudly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "과학자들은 건물 아래 충격 흡수 장치를 넣어 지진에도 무너지지 않는 튼튼한 내진 설계 건물을 만들고 있어요!"
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "High-Tech Disaster Early-Warning Command Center",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "멋진 화산·지진 관측 센터의 대형 지구 스크린! 땅속 지진계·위성 센서가 미세한 진동과 열기를 미리 포착해 스마트폰과 방송으로 **조기 경보**를 보내 골든타임을 지켜 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "지진계랑 위성이 미리 감지해 조기 경보를 보내 줘서 피해를 크게 줄여!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "삐비빅!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SLEEK BRIGHT VOLCANO & EARTHQUAKE OBSERVATION COMMAND CENTER — DO NOT draw a shake-table lab or classroom! Glowing crisp cyan-and-gold curved panoramic digital screens display waving seismograph lines, satellite earth-monitoring globes, and a friendly smiling smartphone alert shield icon (NO readable text!). Standing excitedly beside the curved glass console overlooking the monitoring wall, Haru (left) marvels at the live glowing seismic waveforms, Seoyun (right) checks a tablet nodding seriously, and hovering Komi (upper-right) beams pointing at the glowing satellite early-warning link!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Cozy Home Emergency Survival Kit Backpack Packing",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "우리 집 거실에서 미리 챙기는 지진·재난 비상 생존 가방! **생수·비상식량·손전등·호루라기·구급약·보조배터리**까지 차곡차곡 챙기며 스스로 지키는 습관을 실천한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "생수, 손전등, 호루라기, 구급약, 비상식량! 미리 챙기니까 든든해!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "가족이랑 대피 장소도 미리 정해 두면 어떤 상황에도 침착할 수 있어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "척척!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNLIT COZY KOREAN LIVING ROOM RUG — DO NOT draw a command center or classroom! Spread neatly on a soft cream living room carpet in warm afternoon sunlight sit an open bright orange emergency survival backpack surrounded by neat clear cartoon items: bottled water, energy snack bars, a sleek flashlight, a shiny silver whistle, a white first-aid cross pouch, and a cozy folded blanket (NO text!). Kneeling happily beside the kit, Haru (left) neatly packs the flashlight holding it up smiling proudly, while Seoyun (right) checks off items on her clipboard warmly.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Unit-3 Complete Explorer Badge Celebration on Coastal Park",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "드넓고 푸른 하늘 아래 화산섬이 보이는 잔디 언덕! 3단원 '땅의 변화(강물·화산·지진·공존)' 4권을 모두 완독한 하루·서윤·코미에게 빛나는 황금 지구 탐험대 배지가 수여된다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "만세!! 강물부터 화산·지진·공존까지 3단원 땅의 변화 완전 정복!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "팡파레! 만세!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW JOYFUL SUNLIT GREEN COASTAL HILLTOP MEADOW overlooking a sweeping panoramic bay, winding river mouth, and majestic peaceful green volcanic mountain under vivid summer blue sky with soaring white clouds and floating golden confetti sparkles! Haru (left) and Seoyun (right) jump and cheer holding up gleaming glowing golden-and-emerald Earth Explorer star badges beaming ecstatic smiles, while hovering Komi (upper-right) spins joyfully trailing sparkling cyan-and-gold ribbons celebrating their Unit 3 victory!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime victory celebration motion with locked camera. On the sunlit green coastal hilltop overlooking the serene bay and green volcano, gentle sparkling golden confetti and breeze move tall grass softly as Haru and Seoyun beam holding up their gleaming golden Earth Explorer badges while hovering Komi bobs happily with swirling star sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강물이 조각한 계곡, 화산이 만든 돌과 온천, 지진을 이겨 내는 첨단 과학까지! 3단원 땅의 변화를 모두 정복했어요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Friendly Eco-School Garden Coexistence Promise",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "푸른 나무가 우거진 학교 텃밭 앞! 하루와 서윤이 자연재해의 위험을 알고 대비하면서, 동시에 고마운 자연과 지구를 아끼고 사랑하겠다고 손가락 걸며 약속한다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "자연은 때론 무섭지만 우리에게 정말 소중한 것들을 많이 선물해 줘.",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "과학으로 미리 대비하고, 고마운 지구를 평생 아끼며 함께 살자!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW WARM SUNLIT OUTDOOR SCHOOL BOTANICAL GARDEN WALKWAY framed by blooming cosmos flowers, fresh emerald trees, and dappled sunlight. Haru (left) and Seoyun (right) smile warmly holding a friendly pinky-promise/fist-bump together beside a cute young planted sapling bathed in gentle golden afternoon sunbeams!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Earth Science Sky-Bridge 3-Key Finale Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "빛나는 무지개가 걸린 지구과학 박물관 하늘 다리! 코미가 3단원 완결 3대 핵심 아이콘(① 화산의 선물: 온천·비옥한 흙·지열, ② 첨단 대비 기술: 내진 설계·조기 경보, ③ 비상 가방·지혜로운 공존) 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "화산의 이로움, 첨단 내진·경보 기술, 비상 대비로 지구와 슬기롭게 공존해!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR MODERN EARTH SCIENCE MUSEUM SKY-BRIDGE SUMMARY ILLUSTRATION overlooking lush emerald hills, a sparkling peaceful blue bay, and a luminous sunlit rainbow curving across a vivid blue sky (NO indoor classroom!). Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving enthusiastic thumbs-up along a sleek glass bridge railing, while hovering Komi floats cheerfully in upper-center with generous clear sky headroom in top 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text): (1) a steaming hot spring & lush green sprout representing volcanic benefits, (2) a steady tower on shock-absorbing springs with a shield alert icon, and (3) a glowing orange emergency survival backpack beside a happy green Earth!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Magical Glowing Forest Macro Microbe Portal — Unit 4 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "신비로운 보랏빛 저녁 이끼 숲속! 통나무 위에서 알록달록 빛나는 신기한 버섯과 곰팡이 포자 구슬들이 떠올라 반짝이고, 코미가 4단원 '다양한 생물과 우리 생활(EP13 버섯과 곰팡이)'을 신비롭게 예고한다!",
+      "caption": "다음 4단원 예고: 식물이 아니라고? 버섯과 곰팡이의 정체",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 저 통나무 위 버섯이랑 반짝이는 포자 구슬은 식물 아니야?!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "코미",
+          "text": "후후! 다음 4단원에선 눈에 안 보이는 작은 생명들의 비밀을 탐험하자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking magical Studio Ghibli twilight ENCHANTED MOSSY FOREST GLADE teaser wide shot — COMPLETELY NEW MYSTICAL WOODLAND LOCATION, NO volcano or city! Soft golden-emerald twilight sunbeams pierce tall mossy forest trees illuminating a mossy fallen log crowned with charming glowing warm-amber and coral woodland mushrooms releasing delicate shimmering floating spore dust motes! Haru (left) kneels fascinated gazing at the colorful mushrooms, Seoyun (right) crouches holding a magnifying glass wide-eyed with wonder, and hovering Komi (upper-right) winks mysteriously amidst glowing soft mint-and-gold forest light sparkles!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "화산 활동은 피해도 주지만 따뜻한 온천, 비옥한 토양, 아름다운 관광지, 친환경 지열 발전 같은 소중한 이로움도 줍니다.",
+    "인류는 내진 설계 건물, 지진 조기 경보 시스템, 재난 관측 위성 등 첨단 과학 기술로 화산과 지진 피해를 줄이고 있습니다.",
+    "비상 생존 가방 챙기기, 대피 요령 익히기, 자연의 힘을 이해하고 아끼는 마음으로 지구와 슬기롭게 공존할 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "화산 활동이 우리 생활에 주는 '이로움'으로 알맞지 않은 것은 무엇인가요?",
+      "context": "따뜻한 온천 족욕탕, 화산섬 과수원, 칼데라 호수, 지열 발전소를 떠올려 보세요!",
+      "options": [
+        "땅속 뜨거운 열기를 이용한 따뜻한 온천과 친환경 지열 발전",
+        "오랜 세월 화산재가 섞여 만들어진 비옥한 농토",
+        "멋진 칼데라 호수와 주상절리 같은 아름다운 관광지",
+        "하늘에서 쏟아진 화산재가 농작물과 도로를 덮쳐 피해를 주는 일"
+      ],
+      "answer": "4번 (하늘에서 쏟아진 화산재가 농작물과 도로를 덮쳐 피해를 주는 일)",
+      "explanation": "온천, 지열 발전, 비옥한 흙, 관광지는 화산이 주는 대표적인 이로움이며, 화산재가 농작물과 도로를 덮치는 것은 화산이 주는 '피해' 사례입니다."
+    },
+    {
+      "question": "지진 과학 실험실의 진동대에서 일반 건물과 달리 '내진 설계 건물'이 쉽게 무너지지 않는 까닭은 무엇인가요?",
+      "context": "서윤이가 가리킨 건물 아래쪽의 반짝이는 스프링과 고무 받침을 기억해 보세요!",
+      "options": [
+        "지진의 흔들림을 흡수해 주는 충격 흡수 장치와 튼튼한 구조를 사용했기 때문에",
+        "건물을 종이로 아주 가볍게 만들어서",
+        "건물 안에 얼음을 가득 채워 두어서",
+        "지진이 올 때만 건물을 헬리콥터로 들어 올려서"
+      ],
+      "answer": "1번 (지진의 흔들림을 흡수해 주는 충격 흡수 장치와 튼튼한 구조를 사용했기 때문에)",
+      "explanation": "내진 설계 건물은 지진의 흔들림을 흡수·분산시키는 장치(고무 받침·스프링 등)와 튼튼한 뼈대를 갖춰 큰 흔들림에도 안전하게 버틸 수 있습니다."
+    },
+    {
+      "question": "지진·재난에 대비해 미리 챙겨 두어야 할 비상 생존 가방 속 준비물로 가장 알맞은 묶음은 무엇인가요?",
+      "context": "집 거실에서 하루와 서윤이가 주황색 비상 가방에 넣었던 물건들을 떠올려 보세요!",
+      "options": [
+        "생수, 비상식량, 손전등, 호루라기, 구급약",
+        "깨지기 쉬운 유리컵과 무거운 볼링공",
+        "얼음 조각과 큰 선풍기",
+        "장난감 블록과 젖은 수건만"
+      ],
+      "answer": "1번 (생수, 비상식량, 손전등, 호루라기, 구급약)",
+      "explanation": "재난이 일어났을 때 전기나 수도가 끊길 수 있으므로 생수, 비상식량, 손전등, 구조를 알릴 호루라기, 구급약을 미리 비상 가방에 챙겨 두면 안전합니다."
+    }
+  ]
+}

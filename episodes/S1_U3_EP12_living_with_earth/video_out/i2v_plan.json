@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U3_EP12",
+  "title": "위험하지만 고마운 땅! 화산·지진과 공존하기",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP12_living_with_earth\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime hot-spring motion with locked camera. On the sunlit outdoor cedar wooden footbath deck, delicate translucent wisps of white mineral steam curl gently upward from the warm turquoise pool as morning sunbeams glint on gentle ripples; Haru smiles relaxedly looking delighted while Seoyun dips her fingers lightly smiling. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "위험하기만 한 줄 알았던 화산! 그런데 땅속 뜨거운 열기 덕분에 따뜻한 온천수를 선물해 주기도 해요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP12_living_with_earth\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime geopark adventure motion with locked camera. Over the sunlit volcanic geopark overlook, soft white geothermal steam drifts lazily in the warm breeze while the turquoise crater lake shimmers brightly; hovering Komi's glowing cyan-gold hologram pulses softly with rising golden light motes while Haru and Seoyun look out smiling in breathless awe. Crisp 2D anime style, no text.",
+      "narration_ko": "화산 활동은 따뜻한 온천과 기름진 토양, 아름다운 관광지, 그리고 친환경 지열 발전 전기까지 선물해 줘요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_06",
+      "panel_no": 6,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP12_living_with_earth\\raw_panels\\panel_06.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime science lab motion with locked camera. On the sleek bright shake-table platform, the left plain miniature tower wobbles slightly back and forth while the right modern tower sitting on glowing cyan spring damper pads absorbs the tiny horizontal motion smoothly staying upright and steady; Haru watches amazed and Seoyun smiles proudly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "과학자들은 건물 아래 충격 흡수 장치를 넣어 지진에도 무너지지 않는 튼튼한 내진 설계 건물을 만들고 있어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U3_EP12_living_with_earth\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime victory celebration motion with locked camera. On the sunlit green coastal hilltop overlooking the serene bay and green volcano, gentle sparkling golden confetti and breeze move tall grass softly as Haru and Seoyun beam holding up their gleaming golden Earth Explorer badges while hovering Komi bobs happily with swirling star sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "강물이 조각한 계곡, 화산이 만든 돌과 온천, 지진을 이겨 내는 첨단 과학까지! 3단원 땅의 변화를 모두 정복했어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S1_U3_EP12 (위험하지만 고마운 땅! 화산·지진과 공존하기)
+schema_version = 1
+title = "S1_U3_EP12 - 위험하지만 고마운 땅! 화산·지진과 공존하기"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai sunlit atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Warm golden afternoon sunlight with luminous cyan science effect ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic warm rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Calm, minimal, physically rock-steady 2D feature anime hot-spring motion with locked camera. On the sunlit outdoor cedar wooden footbath deck, delicate translucent wisps of white mineral steam curl gently upward from the warm turquoise pool as morning sunbeams glint on gentle ripples; Haru smiles relaxedly looking delighted while Seoyun dips her fingers lightly smiling. Crisp 2D anime style, no extra objects, no text."
+framing = "Misty Sunrise Volcanic Hot-Spring Footbath Close-Up"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime geopark adventure motion with locked camera. Over the sunlit volcanic geopark overlook, soft white geothermal steam drifts lazily in the warm breeze while the turquoise crater lake shimmers brightly; hovering Komi's glowing cyan-gold hologram pulses softly with rising golden light motes while Haru and Seoyun look out smiling in breathless awe. Crisp 2D anime style, no text."
+framing = "Epic Geothermal Valley & Scenic Volcano Portal Hero Cover"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_06"
+action = "Calm, minimal, physically rock-steady 2D feature anime science lab motion with locked camera. On the sleek bright shake-table platform, the left plain miniature tower wobbles slightly back and forth while the right modern tower sitting on glowing cyan spring damper pads absorbs the tiny horizontal motion smoothly staying upright and steady; Haru watches amazed and Seoyun smiles proudly. Crisp 2D anime style, no extra objects, no text."
+framing = "Seismic Engineering Shake-Table Lab — Base Isolation!"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Seoyun", "Haru", "Komi"]
+
+[[scenes]]
+id = "scene_04_panel_09"
+action = "Calm, minimal, physically rock-steady 2D feature anime victory celebration motion with locked camera. On the sunlit green coastal hilltop overlooking the serene bay and green volcano, gentle sparkling golden confetti and breeze move tall grass softly as Haru and Seoyun beam holding up their gleaming golden Earth Explorer badges while hovering Komi bobs happily with swirling star sparkles. Crisp 2D anime style, no extra objects, no text."
+framing = "Unit-3 Complete Explorer Badge Celebration on Coastal Park"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun", "Komi"]
