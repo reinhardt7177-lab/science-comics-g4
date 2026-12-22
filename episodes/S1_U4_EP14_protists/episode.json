@@ -1,0 +1,310 @@
+{
+  "episode_id": "S1_U4_EP14",
+  "slug": "S1_U4_EP14_protists",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 다양한 생물과 우리 생활",
+  "title": "물방울 속 작은 우주! 해캄과 짚신벌레",
+  "subtitle": "연못 물 한 방울 속에 숨은 신비한 원생생물과 현미경 사용법 대탐험!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "현미경은 저배율에서 먼저 대상을 찾고, 초점 조절 나사와 조명(조리개)을 이용해 또렷하게 관찰한 뒤 고배율로 확대한다",
+    "해캄은 가늘고 긴 초록 실 모양이며 몸속에 나선 모양의 엽록체가 있어 스스로 양분을 만들 수 있다",
+    "짚신벌레는 짚신 모양으로 몸 둘레의 수많은 섬모를 흔들며 활발하게 헤엄치고, 다른 생물을 먹어 양분을 얻는다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny School Lotus Pond Water Collection Deck",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 반짝이는 연못 나무 데크! 하루가 스포이트로 연못 물과 초록빛 해캄을 투명한 채집병에 조심스레 떠 담으며 '이 물속에 정말 작은 생물들이 살아?!' 신기해한다!",
+      "caption": "반짝이는 연못가 | 물방울 속 생물 채집!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 초록색 머리카락 같은 이건 뭐야? 진짜 생물이야?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "똑똑~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT SCHOOL LOTUS POND WOODEN PIER LOCATION, LOW-ANGLE CLOSE-UP — DO NOT draw a kitchen, forest, or classroom! Sparkling sunlit emerald pond water framed by lily pads, white water lilies, cattails, and fluttering blue dragonflies! Kneeling happily at the edge of the wooden pier, Haru (left) uses a clear glass dropper to lift wispy emerald-green filamentous algae strands (spirogyra) from the pond into a clear specimen jar in wide-eyed wonder, while Seoyun (right) holds the glass slide tray smiling knowingly.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime pondside motion with locked camera. On the sunlit lotus pond wooden pier, sparkling water ripples gently around emerald lily pads while a tiny blue dragonfly hovers briefly; Haru lifts the clear dropper watching a tiny shimmering water droplet gently hang at the tip while Seoyun smiles warmly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "햇살 반짝이는 연못에서 떠 온 물 한 방울! 맨눈엔 투명해 보이지만, 그 속엔 신비로운 작은 우주가 숨어 있어요!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Outdoor Park Science Gazebo — Microscope Setup",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "시원한 바람이 부는 야외 과학 정자 테이블! 서윤이가 광학 현미경의 **접안렌즈·대물렌즈·재물대·조점 조절 나사·조명**을 차례대로 설명하며 슬라이드 유리 표본을 올린다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "저배율 렌즈부터 맞추고, 조리개로 빛 밝기를 조절해 관찰해!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "대물렌즈가 유리에 닿지 않게 옆에서 보면서 조심조심 올려야지!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "찰칵!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BREEZY SUNLIT OUTDOOR WOODEN PARK SCIENCE GAZEBO TABLE — DO NOT draw a pond pier or indoor classroom! Lush green park trees glow behind a clean wooden observation table holding a sleek white-and-black optical student microscope, neatly clipped glass microscope slide with a water drop and coverslip, and blue field notebook. Seoyun (right) gently adjusts the rotating nosepiece/focus knob explaining clearly, while Haru (left) carefully watches from the side so the lens does not touch the glass slide!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Cosmic Water-Drop Protist Portal Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미가 교과서 포털을 열어 거대한 물방울 속 작은 우주로 워프! 빛나는 청록색 원형 홀로그램 안에 **나선형 엽록체가 반짝이는 해캄**과 **섬모로 헤엄치는 짚신벌레**가 환상적으로 떠오른다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "식물도 동물도 아닌 작은 물속 생물들! 이게 바로 '원생생물'이야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "우웅~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli MAGICAL WATER-DROP COSMIC SCIENCE OVERLOOK wide hero shot — COMPLETELY NEW LUMINOUS POND TERRACE, NO classroom! Floating above an open science textbook on a sunlit mossy stone lakeside terrace hovers a gigantic dazzling crystal-clear sapphire-and-cyan water-drop sphere glowing like a miniature universe: inside swim graceful emerald-green spiral-ribbon algae strands (spirogyra) glittering with oxygen pearls AND cute translucent slipper-shaped paramecia shimmering with golden cilia rays! Haru (bottom-left, amazed pose), Seoyun (bottom-right, sparkling eyes), and hovering cute robot mascot Komi (upper-right) gaze up in breathless awe under a radiant sunlit blue sky! Generous clear sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit lakeside terrace, the gigantic glowing cyan water-drop sphere shimmers softly as emerald spiral algae strands sway gently and tiny glowing paramecia drift gracefully inside with rising golden bubbles while Haru, Seoyun, and hovering Komi watch in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "현미경으로 들여다본 물방울 속 작은 우주! 식물도 동물도 아닌 놀라운 원생생물, 해캄과 짚신벌레를 만나 봐요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Bright Sunlit Observatory — Step-by-Step Focusing Close-Up",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "유리창 햇빛이 쏟아지는 관찰실 창가! 하루가 접안렌즈로 들여다보며 먼저 **저배율**로 찾은 뒤, **미동나사**로 미세하게 초점을 맞춰 선명한 상을 발견하고 '와!! 보였다!!' 환호한다!",
+      "caption": "현미경 관찰 팁 | 저배율 → 고배율!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 저배율로 찾고 초점 나사를 살살 돌리니까 선명하게 보여!!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "초점 딱!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT MODERN SCIENCE OBSERVATION WINDOW COUNTER — DO NOT draw an outdoor gazebo or pond! Warm afternoon sunlight pours across a clean bright lakeside glass window counter where Haru (left) excitedly leans over a crisp white student microscope looking through the eyepiece with one eye squinting happily and turning the fine-focus knob gently! Seoyun (right) grins proudly pointing toward a small glowing circular eyepiece preview hovering cleanly showing crisp green filamentous algae strands!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Underwater Bubble — Spirogyra Spiral Ribbon Forest",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 축소 잠수 버블을 타고 물방울 속 **해캄 숲**으로 쏙! 투명한 마디마디 대롱 속에 빛나는 **에메랄드 나선형 엽록체** 리본이 감겨 있어 스스로 양분을 만들고 산소 방울을 보글보글 내뿜는다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "해캄은 나선 모양 '엽록체'로 햇빛을 받아 스스로 양분을 만들어!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "보글보글!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW LUMINOUS MICROSCOPIC UNDERWATER WORLD — SPIROGYRA FOREST — DO NOT draw a pond surface, lab, or classroom! Tall graceful crystal-clear segmented tubular filaments of emerald spirogyra algae rise gracefully through sunlit aquamarine micro-water, each cell clearly showcasing glowing bright-green spiral helical chloroplast ribbons releasing sparkling pearl-white oxygen bubbles upward into golden sunbeams! Floating safely inside a shimmering glass-like dry observation bubble on the upper-left, Haru and Seoyun marvel wide-eyed while cute Komi hovers pointing at the glowing spiral ribbon!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime microscopic underwater motion with locked camera. Inside the sunlit aquamarine water-drop world, graceful emerald spiral-ribbon spirogyra filaments sway very softly as sparkling white oxygen pearls drift slowly upward through golden sunbeams while Haru, Seoyun, and hovering Komi watch beaming inside their clear floating bubble. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "투명한 대롱 속에 에메랄드빛 나선형 엽록체가 반짝이는 해캄! 햇빛으로 스스로 양분을 만들며 산소 방울을 뿜어내요!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Dynamic Micro-Chase — Speedy Ciliated Paramecium!",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "바로 옆을 *휙~!* 지나가는 통통한 **짚신 모양 짚신벌레**! 몸 둘레를 가득 채운 수많은 가는 털(**섬모**)을 노처럼 파르르 흔들며 물속을 쌩쌩 헤엄친다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "앗!! 저거 진짜 짚신처럼 생겼어! 잔털을 막 흔들면서 엄청 빨라!!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "저 털이 '섬모'야! 짚신벌레는 스스로 양분 못 만들고 먹이를 잡아먹어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "슈웅~!", "position": "bottom-left", "angle": -10 },
+      "image_prompt": "COMPLETELY NEW DYNAMIC MICROSCOPIC UNDERWATER AQUA SCENE — PARAMECIUM SWIMMING — DO NOT draw tall spirogyra tubes only or outdoor pond! Gliding swiftly diagonally across luminous pale-cyan microscopic water sparkles a charming detailed translucent pastel-jade slipper-shaped Paramecium showing visible soft internal glowing vacuoles and hundreds of crisp delicate golden-rimmed hair-like cilia along its entire outer edge radiating subtle swimming motion ripples! Inside their floating crystal observation bubble at upper-left, Haru points excitedly grinning wide while Seoyun observes amazed and Komi zooms playfully trailing tiny bubble streams!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Sunlit Stream Boulder — Field Notebook Comparison",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "맑은 개울가 바위 위에서 정리한 관찰 노트 대조! **해캄**(초록 실·나선 엽록체·이동 X·스스로 양분 O) vs **짚신벌레**(짚신 모양·섬모·이동 O·먹이 섭취)!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "해캄은 초록 실에 이동 안 하고, 짚신벌레는 섬모로 활발히 움직여!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "생김새도 사는 방법도 완전 다르네! 둘 다 너무 매력적이야!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "딱 정리!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT FOREST STREAM FLAT BOULDER SKETCHING SPOT — DO NOT draw underwater bubbles or indoor classroom! Crystal shallow brook ripples softly beside green mossy banks behind a clean flat riverside stone where Seoyun (right) holds open her neat blue field notebook displaying two clean side-by-side colored pencil drawings (NO text!): LEFT sketch shows a bright green spiral-ribbon algae strand (spirogyra); RIGHT sketch shows a cute oval slipper-shaped paramecium ringed with fine cilia hairs! Haru (left) leans cheerfully grinning pointing from one drawing to the other!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Enchanted Droplet Gallery — Amoeba & Euglena Friends",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 미니 홀로그램 도감에서 만난 원생생물 친구들! 모양을 쭉쭉 바꾸는 **아메바**와 꼬리(편모)로 헤엄치는 초록 **유글레나**까지! 물방울 속 세계가 무궁무진하다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "모양 바꾸는 '아메바'랑 편모로 헤엄치는 '유글레나'도 원생생물 친구야!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "sfx": { "text": "와아~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BREEZY SUNLIT BOTANICAL BOARDWALK OVERLOOK — DO NOT draw a stream boulder or classroom! Lush sunlit reeds and mirror water shimmer behind hovering Komi (upper-right) projecting TWO large friendly glowing circular cyan microscope hologram orbs side by side (NO text!): LEFT orb shows a soft sky-blue jelly-like Amoeba stretching gentle curving pseudopod arms; RIGHT orb shows a bright lime-green teardrop-shaped Euglena sporting a glowing red eye-spot and graceful whip-like flagellum tail! Haru (left) and Seoyun (right) watch beaming with starry-eyed delight!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Clean Pond Oxygen & Healthy Water Ecosystem Victory",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "산소 방울이 보글거리는 맑고 건강한 연못! 해캄·짚신벌레 등 원생생물이 물속 먹이그물과 산소를 만들어 연못을 살리는 소중한 역할을 깨닫고 환호한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "눈에 안 보인다고 작은 게 아니네! 연못을 살리는 멋진 영웅들이야!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "만세~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW RADIANT SUNLIT POND WATERLINE VICTORY VISTA — DO NOT draw a boardwalk close-up or classroom! Towering white summer clouds mirror across a sparkling crystal-clear lotus pond where tiny shimmering cyan-and-emerald micro-sparkles glow delicately around healthy lily pads, swimming little golden fish, and lush green dragonflies! Standing cheerfully along a sunny grassy pond bank, Haru (left) raises both fists cheering joyfully, Seoyun (right) waves beaming warmly, and hovering Komi (upper-right) spins trailing twinkling golden water sparkles!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime pondside celebration motion with locked camera. Across the radiant sunlit lotus pond and green grassy bank, sparkling reflections ripple gently across crystal water and dragonflies flutter lazily as Haru cheers beaming, Seoyun waves happily with gently swaying hair, and hovering Komi bobs with glowing water sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "눈에 보이지 않을 만큼 작지만, 해캄과 짚신벌레는 물속 산소를 만들고 생태계를 이어 주는 소중한 생명들이에요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Neat Microscope Cleanup & Handwashing Safety",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "관찰이 끝난 뒤 똑똑한 정리 타임! **저배율로 맞추고 → 조명 끄고 → 먼지 덮개 씌워 보관**, 그리고 연못 물을 만진 손은 **비누로 30초 뽀득뽀득** 씻는다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "저배율로 돌려 덮개를 씌워 보관하면 다음에도 또 선명하게 볼 수 있어!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "연못 물 만졌으니까 손도 비누로 뽀득뽀득 깨끗이 씻을게!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "뽀득뽀득!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR SCHOOL GARDEN HANDWASHING SINK & COVERED MICROSCOPE CART — DO NOT draw a grassy pond bank or classroom! Under sunny green trees, Seoyun (right) neatly places a clear protective dust cover over the parked optical microscope set on a tidy wooden outdoor cart, while Haru (left) cheerfully washes his hands under a sparkling silver faucet covered in cute fluffy white soap bubbles smiling brightly! Generous clear sunlit garden headroom in top 25%.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Lakeside Glass Science Observatory 3-Key Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "푸른 호수가 펼쳐진 유리 과학 전망대! 코미가 3대 핵심 아이콘(① 현미경 저배율→고배율, ② 해캄: 초록 실·나선 엽록체, ③ 짚신벌레: 짚신 모양·섬모 이동) 깔끔하게 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "현미경 바른 사용법과, 초록 해캄·섬모 헤엄 짚신벌레 완벽 정복!",
+          "position": "top-left",
+          "tail": "down-right"
+        }
+      ],
+      "image_prompt": "Bright breezy OUTDOOR LAKESIDE GLASS SCIENCE OBSERVATORY DECK SUMMARY ILLUSTRATION overlooking a sparkling wide azure lake, rolling emerald hills, and vivid summer blue sky with puffy white clouds (NO indoor classroom!). Haru (bottom-left) and Seoyun (bottom-right) smile beaming giving big enthusiastic thumbs-up along a sleek glass deck rail, while hovering Komi floats cheerfully in upper-center with generous clear blue sky headroom in top 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text): (1) a sleek student microscope, (2) a bright-green spiral-ribbon spirogyra algae cell, and (3) a glowing slipper-shaped paramecium ringed with fine cilia hairs!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Evening Kitchen Yogurt Cup — Bacteria Super-Zoom Teaser (EP15)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "저녁 무렵 따뜻한 집 식탁 위의 고소한 요구르트 컵! 코미가 현미경보다 훨씬 더 강한 **초고배율 홀로그램**을 띄우자, 동글동글·막대 모양의 아주 작은 **세균**들이 반짝! **EP15 예고**!",
+      "caption": "다음 화 예고: 눈에 안 보이는 초능력자! 세균의 두 얼굴",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 저기 떠 있는 건 짚신벌레보다 훨씬 더 작아! 동글동글 너무 귀엽다!",
+          "position": "top-left",
+          "tail": "down-right"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화엔 요구르트를 만드는 착한 세균과 해로운 세균을 만나러 가자!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Warm cozy Makoto Shinkai golden-evening HOME DINING TABLE teaser wide shot — COMPLETELY NEW COZY EVENING INTERIOR, NO lake or pond! Soft sunset lamp light glows over a clean wooden dining table holding a cute white ceramic spoon and a cheerful glass cup of creamy white yogurt! Hovering beside the cup, cute Komi (upper-right) projects a dazzling glowing cyan-and-peach super-magnified hologram sphere displaying charming stylized tiny spherical cocci balls and friendly little rod-shaped bacilli bacteria glowing softly with tiny sparkle trails! Haru (left) leans amazed wide-eyed pointing at the tiny shapes, while Seoyun (right) smiles curiously holding her notebook!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "현미경은 저배율 대물렌즈로 먼저 대상을 찾고, 조리개로 빛 밝기를 조절하며 초점 조절 나사를 살살 돌려 또렷하게 관찰합니다.",
+    "해캄은 가늘고 긴 초록 실 모양이며 몸속에 나선 모양의 엽록체가 있어 햇빛으로 스스로 양분을 만들고 움직이지 않습니다.",
+    "짚신벌레는 짚신 모양으로 몸 둘레의 수많은 섬모를 흔들며 활발하게 헤엄치고, 다른 생물을 먹어 양분을 얻습니다."
+  ],
+  "quiz": [
+    {
+      "question": "현미경으로 연못 물 속 해캄과 짚신벌레를 관찰할 때, 올바른 순서는 무엇인가요?",
+      "context": "공원 과학 정자와 창가에서 서윤이가 알려 준 현미경 사용법을 떠올려 보세요!",
+      "options": [
+        "가장 높은 배율부터 바로 맞추고 빛을 완전히 끈다",
+        "저배율 렌즈로 먼저 대상을 찾고, 빛 밝기와 초점을 조절한 뒤 필요하면 고배율로 확대한다",
+        "대물렌즈를 유리 슬라이드에 꾹 눌러 닿게 만든다",
+        "관찰이 끝나면 가장 높은 배율 그대로 먼지 속에 둔다"
+      ],
+      "answer": "2번 (저배율 렌즈로 먼저 대상을 찾고, 빛 밝기와 초점을 조절한 뒤 필요하면 고배율로 확대한다)",
+      "explanation": "저배율은 관찰 범위가 넓어 대상을 찾기 쉽습니다. 저배율에서 초점과 빛 밝기를 먼저 맞춘 뒤 고배율로 확대하면 훨씬 선명하게 볼 수 있습니다."
+    },
+    {
+      "question": "가늘고 긴 초록 실 모양이며 몸속에 나선형 '엽록체'가 있어 햇빛으로 스스로 양분을 만드는 원생생물은 무엇인가요?",
+      "context": "물방울 속 잠수 버블에서 보글보글 산소 방울을 뿜어냈던 생물을 기억해 보세요!",
+      "options": [
+        "해캄",
+        "짚신벌레",
+        "표고버섯",
+        "곰팡이"
+      ],
+      "answer": "1번 (해캄)",
+      "explanation": "해캄은 나선 모양의 엽록체를 가진 초록빛 원생생물로, 햇빛을 받아 스스로 양분을 만들고 산소 방울을 내뿜습니다."
+    },
+    {
+      "question": "짚신벌레의 생김새와 특징으로 가장 알맞은 것은 무엇인가요?",
+      "context": "물방울 속을 *슈웅!* 빠르게 헤엄쳐 지나갔던 친구를 떠올려 보세요!",
+      "options": [
+        "뿌리·줄기·잎·꽃을 가지고 땅에 붙어 산다",
+        "짚신 모양이고 몸 둘레의 수많은 섬모를 흔들어 활발히 헤엄친다",
+        "뜨거운 마그마가 식어서 만들어진 검은 돌이다",
+        "스스로 햇빛만으로 양분을 만들고 전혀 움직이지 못한다"
+      ],
+      "answer": "2번 (짚신 모양이고 몸 둘레의 수많은 섬모를 흔들어 활발히 헤엄친다)",
+      "explanation": "짚신벌레는 짚신 모양의 원생생물로, 몸 둘레에 난 수많은 잔털(섬모)을 흔들어 활발하게 헤엄치며 먹이를 먹어 양분을 얻습니다."
+    }
+  ]
+}

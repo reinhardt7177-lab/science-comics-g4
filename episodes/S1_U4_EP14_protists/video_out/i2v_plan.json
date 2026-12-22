@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U4_EP14",
+  "title": "물방울 속 작은 우주! 해캄과 짚신벌레",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP14_protists\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime pondside motion with locked camera. On the sunlit lotus pond wooden pier, sparkling water ripples gently around emerald lily pads while a tiny blue dragonfly hovers briefly; Haru lifts the clear dropper watching a tiny shimmering water droplet gently hang at the tip while Seoyun smiles warmly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "햇살 반짝이는 연못에서 떠 온 물 한 방울! 맨눈엔 투명해 보이지만, 그 속엔 신비로운 작은 우주가 숨어 있어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP14_protists\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit lakeside terrace, the gigantic glowing cyan water-drop sphere shimmers softly as emerald spiral algae strands sway gently and tiny glowing paramecia drift gracefully inside with rising golden bubbles while Haru, Seoyun, and hovering Komi watch in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "현미경으로 들여다본 물방울 속 작은 우주! 식물도 동물도 아닌 놀라운 원생생물, 해캄과 짚신벌레를 만나 봐요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP14_protists\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime microscopic underwater motion with locked camera. Inside the sunlit aquamarine water-drop world, graceful emerald spiral-ribbon spirogyra filaments sway very softly as sparkling white oxygen pearls drift slowly upward through golden sunbeams while Haru, Seoyun, and hovering Komi watch beaming inside their clear floating bubble. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "투명한 대롱 속에 에메랄드빛 나선형 엽록체가 반짝이는 해캄! 햇빛으로 스스로 양분을 만들며 산소 방울을 뿜어내요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP14_protists\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime pondside celebration motion with locked camera. Across the radiant sunlit lotus pond and green grassy bank, sparkling reflections ripple gently across crystal water and dragonflies flutter lazily as Haru cheers beaming, Seoyun waves happily with gently swaying hair, and hovering Komi bobs with glowing water sparkles. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "눈에 보이지 않을 만큼 작지만, 해캄과 짚신벌레는 물속 산소를 만들고 생태계를 이어 주는 소중한 생명들이에요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}
