@@ -1,0 +1,310 @@
+{
+  "episode_id": "S2_U1_EP18",
+  "slug": "S2_U1_EP18_solar_system",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "1단원. 밤하늘 관찰 (4학년 2학기)",
+  "title": "태양계 행성 대탐험! 수금지화목토천해",
+  "subtitle": "스스로 빛나는 태양과 개성 만점 8개 행성의 크기·거리·특징 비교!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "태양은 스스로 빛을 내며 태양계 모든 행성에 빛과 에너지를 보내 주는 중심의 별이다",
+    "태양에서 가까운 순서대로 수성·금성·지구·화성·목성·토성·천왕성·해왕성 8개 행성이 태양 주위를 돈다",
+    "각 행성은 크기, 색깔, 고리 유무, 표면과 온도 등 서로 다른 특징을 가진다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunlit Science Park Sundial Plaza — Solar System Kickoff",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 눈부신 야외 과학공원 태양계 광장! 거대한 황금 태양 모형 둘레로 동심원 궤도가 펼쳐져 있고, 하루가 '지구 말고 다른 행성들은 어떻게 생겼을까?' 설렌다!",
+      "caption": "야외 과학공원 광장 | 태양과 8형제 행성!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "지구 말고 다른 행성들은 대체 어떻게 생겼을까?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "두근!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR SCIENCE PARK SOLAR SYSTEM PLAZA — DO NOT draw a planetarium, balcony, desert camp, or classroom! Bright blue sky with fluffy white clouds over sweeping circular stone plazas inlaid with glowing brass concentric planet orbit rings centered on a huge warm golden sculpted Sun sphere! Haru (left) bends excitedly peering along the curved orbit rings pointing forward, while Seoyun (right) smiles brightly holding her field notebook open.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime sunny park motion with locked camera. At the bright outdoor solar system plaza, warm sunbeams glint softly across the golden Sun sculpture and inlaid brass orbit rings while breeze rustles surrounding trees; Haru blinks smiling eagerly pointing ahead as Seoyun nods warmly. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "태양을 중심으로 빙글빙글 도는 여덟 개 행성! 과연 어떤 놀라운 세계들이 기다리고 있을까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Bright Solar Observatory Deck — Self-Luminous Sun",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "밝고 깨끗한 태양 관측소 데크! 태양 필터 화면으로 이글거리는 태양을 관찰하며 코미가 '태양은 스스로 빛을 내는 거대한 별이야!' 알려 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "태양은 스스로 빛을 내며 모든 행성에 빛과 열을 보내!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "이글이글!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT WHITE MODERN SOLAR OBSERVATORY VIEWING DECK — DO NOT draw a park plaza, planetarium, or classroom! Crisp glass walls frame a sleek large angled solar-filter projection screen displaying a safe glowing golden-orange solar sphere with gentle fiery solar flares radiating warm light (NO text!). Hovering Komi (upper-right) beams pointing toward the blazing Sun display, Haru (left) gasps amazed shielding his eyes playfully, and Seoyun (right) nods writing observations carefully.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Star-Explorer Bridge — All 8 Planets Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "유리 돔 우주 탐사선 전망대! 왼쪽 황금 태양부터 **수·금·지·화·목·토·천·해** 8개 행성이 한눈에 펼쳐지는 압도적 우주 파노라마!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "태양에서 가까운 순으로 수·금·지·화·목·토·천·해!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "와아~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli STAR-EXPLORER GLASS BRIDGE wide hero shot — COMPLETELY NEW SLEEK CURVED SPACE OBSERVATION BRIDGE, NO park or observatory! Through a colossal panoramic arched glass viewport stretches deep starry space displaying the radiant golden Sun edge on far left followed left-to-right by ALL EIGHT Solar System planets in exact order (NO text!): tiny gray Mercury, creamy gold Venus, ocean-blue Earth, red Mars, huge striped Jupiter, magnificent ringed Saturn, icy cyan Uranus, and deep-sapphire Neptune! Haru (bottom-left, amazed arms open), Seoyun (bottom-right, sparkling eyes), and hovering Komi (upper-right) gaze out in breathless awe! Generous clear starry headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime space bridge motion with locked camera. Outside the grand curved glass viewport, distant starlight and golden dust shimmer around the radiant Sun and eight glowing planets aligned left-to-right as Haru, Seoyun, and hovering Komi smile softly in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "태양에서 가까운 순서대로 수성, 금성, 지구, 화성, 목성, 토성, 천왕성, 해왕성! 여덟 행성 대탐험 출발!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Scorched Cratered Horizon of Mercury — Closest & Smallest",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "태양에 가장 가깝고 가장 작은 **수성**! 엄청난 크기의 태양이 하늘에 빛나고, 달처럼 **운석 구덩이**가 가득한 회색 땅이 펼쳐진다!",
+      "caption": "행성 1 | 태양과 가장 가까운 수성",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "수성은 가장 작고 운석 구덩이가 많아!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와! 태양이 어마어마하게 크고 뜨거워 보인다!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "뜨거~!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SCORCHED CRATERED GRAY SURFACE OF MERCURY — DO NOT draw a star-ship bridge, park, or Moon with blue Earth! Under a stark pitch-black starry sky blazes an enormous bright golden-white Sun looming huge above the sharp rocky gray horizon full of crisp circular impact craters! Wearing lightweight clear glowing-bubble science helmets over their regular outfits: Haru (left) fans himself playfully amazed looking up at the giant Sun, while Seoyun (right) points carefully toward the Moon-like crater floor.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Orbital Cloud View — Bright Venus & Living Blue Earth",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "두꺼운 황금 구름으로 뒤덮인 **금성**(가장 밝고 뜨거움!) 바로 옆에, 맑은 물과 공기가 감싸는 아름다운 생명의 행성 **지구**가 나란히 빛난다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "금성은 가장 밝고 뜨겁고, 지구는 생명이 사는 푸른 별!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW LUMINOUS DEEP-SPACE VIEW OF VENUS AND EARTH SIDE BY SIDE — DO NOT draw Mercury's gray ground or a ship bridge! On the left floats dazzling creamy-gold Venus wrapped in thick swirling amber clouds radiating bright sunlit shine; on the right glows radiant sapphire-blue Earth with white swirling clouds and lush green continents! Floating cheerfully in front inside a gentle clear starlight ring: Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) smiling warmly toward our blue home Earth! Generous starry headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime space vista motion with locked camera. Against deep starry space, thick creamy-gold clouds gleam softly on Venus (left) and swirling white clouds drift gently across radiant blue Earth (right) while Haru, Seoyun, and hovering Komi watch happily smiling. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "두꺼운 구름으로 가장 밝고 뜨거운 금성, 그리고 소중한 물과 공기가 있는 푸른 지구!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Red Dusty Canyon of Mars — Volcano & Cute Rover",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "붉은 먼지가 흩날리는 **화성** 협곡! 거대한 붉은 화산과 바위 사이로 귀여운 탐사 로버가 지나가고, 하루와 서윤이 신나게 관찰한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 땅이 온통 붉은색이야! 로봇도 지나간다!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "철 성분이 많아 붉은 화성! 거대한 화산도 있대!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW RUST-RED DUSTY CANYON LANDSCAPE ON MARS — DO NOT draw gray Mercury or deep space! Dramatic layered rust-orange rocky cliffs and a towering distant shield volcano rise beneath a soft dusty butterscotch-pink Martian sky while a cute compact white six-wheeled exploration rover rolls along the sandy ridge! Wearing clear glowing-bubble science helmets over their regular outfits: Haru (left) waves joyfully at the tiny rover, while Seoyun (right) smiles pointing toward the giant distant volcano.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Colossal Striped Jupiter — Largest Planet & Great Red Spot",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "압도적 크기를 자랑하는 **목성**! 태양계에서 **가장 큰 행성**으로 아름다운 **가로 줄무늬**와 소용돌이치는 **대적점**이 눈앞을 가득 채운다!",
+      "caption": "행성 5 | 가장 거대한 목성!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "목성은 가장 큰 행성! 줄무늬가 멋져!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "지구가 11개는 줄 설 만큼 거대하다니 놀라워!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "우와아!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW AWE-INSPIRING ORBITAL CLOSE-UP OF JUPITER — DO NOT draw Mars red canyon or a ship interior! Filling the majestic starry backdrop floats gigantic gas giant Jupiter covered in luminous swirling caramel, cream, and terracotta cloud bands featuring the iconic oval Great Red Spot swirl! Peeking from foreground bottom corners bathed in warm golden reflected light: Haru (left, eyes gigantic wide open amazed) and Seoyun (right, smiling breathless holding her notebook)! Generous starry headroom in top 25%.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sparkling Icy Ring Belt of Saturn — Jewel of the Sky",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "우주의 보석 **토성**! 얼음과 먼지 알갱이들이 끝없이 빙글빙글 돌며 만들어 낸 찬란한 **황금빛 고리**가 눈부시게 반짝인다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "반짝이는 얼음과 돌이 모여 토성의 고리를 만들었네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "샤르르~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW BREATHTAKING ORBITAL VIEW OF RINGED SATURN — DO NOT draw Jupiter's red spot or Mars! Luminous pale-gold Saturn gleams majestically framed by wide dazzling translucent concentric icy rings twinkling with delicate floating ice-crystal sparkles against deep velvet indigo stars! Watching enchanted in foreground bottom: Haru (left, grinning wide pointing at the sparkling rings), Seoyun (right, eyes starry smiling), and hovering Komi (upper-right) spinning cheerfully with icy sparkle stars!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Outer Ice Giants — Tilted Uranus & Deep-Blue Neptune",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "멀고 차가운 얼음 거인 둘! 옆으로 **비스듬히 누워 도는 청록색 천왕성**과, 태양에서 **가장 멀고 짙은 파란색 해왕성**!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "누워 도는 청록 천왕성, 가장 먼 파란 해왕성!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "씽씽~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW MYSTICAL OUTER-SPACE VIEW OF URANUS AND NEPTUNE SIDE BY SIDE — DO NOT draw Saturn's golden rings or Jupiter! On the left gleams pale icy-cyan Uranus noticeably TILTED sideways with a delicate nearly-vertical thin white ring! On the right glows deep royal-sapphire Neptune streaked with graceful swirling white high-altitude wind clouds under crisp sparkling stars! Watching happily in foreground bottom corners: Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) wearing warm starry wonder smiles! Generous clear starry headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime outer-space motion with locked camera. Against deep sparkling stars, icy cyan Uranus with its tilted vertical ring shimmers gently on the left while deep-blue Neptune's wispy white wind bands drift subtly on the right; Haru, Seoyun, and hovering Komi watch happily smiling. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "옆으로 누워 도는 청록빛 천왕성과 태양에서 가장 멀리 떨어진 짙은 파란색 해왕성까지!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Sunny School Park Scale Walk — Planet Size & Distance",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 맑은 공원 산책로 모형 비교! 거대한 황금 태양 공 옆에 **구슬 목성**과 **좁쌀만 한 지구**를 놓아 보니 **태양계 크기와 거리 차이**가 한눈에 쏙!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "이렇게 비교하니 태양이 진짜 어마어마하게 크네!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "지구는 구슬 같고 사이가 엄청 멀어!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT TREE-LINED SCHOOL PARK WALKWAY SCALE MODEL ACTIVITY — DO NOT draw deep space or planets floating in vacuum! On a bright grassy sunlit path stretches a fun physical science scale demonstration: a giant bright yellow-orange beachball-sized Sun sphere on the far left, tiny spaced pedestals holding a marble-sized blue Earth close by, a larger striped Jupiter ball further down, and a tiny ringed Saturn model down the path (NO text!). Haru (left) kneels wide-eyed pinching gently beside the tiny blue bead Earth comparing it to the huge Sun ball, while Seoyun (right) smiles holding her measuring tape!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Starlight Space Museum Deck — 3-Key Solar System Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "별빛 유리 전망대! 코미가 오늘의 3대 핵심(① 스스로 빛나는 태양, ② 수금지화목토천해 순서, ③ 행성별 크기·특징)을 깔끔하게 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "태양과 수·금·지·화·목·토·천·해 특징 완벽 정복!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Bright serene STARLIT GLASS SPACE MUSEUM SKY-DECK SUMMARY ILLUSTRATION overlooking distant night skyline and glowing Milky Way stars (NO park walkway or Mars!). Haru (bottom-left) and Seoyun (bottom-right) give enthusiastic beaming thumbs-up, while hovering Komi floats cheerfully in upper-right with generous clear starry sky headroom in top-left 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text!): (1) radiant golden Sun star sending warm rays, (2) neat left-to-right row of 8 tiny colorful planets (Mercury to Neptune, Saturn ringed), and (3) size comparison showing giant striped Jupiter beside tiny blue Earth!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Pine Forest Campfire — Glowing Constellations Teaser (EP19)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "아늑한 소나무 숲 캠핑장 밤하늘! 별과 별을 황금 선으로 이어 보니 **국자 모양·오리온·백조자리**가 반짝! **`EP19: 별과 별자리`** 예고!",
+      "caption": "다음 화: 별을 이으면 이야기가! 별과 별자리",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "밤하늘 별을 이으니 진짜 그림 같아!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음 화는 스스로 빛나는 별자리 여행!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking cozy PINE FOREST CLEARING CAMPFIRE UNDER GLOWING CONSTELLATIONS teaser wide shot — COMPLETELY NEW NIGHTTIME FOREST CAMP, NO space museum deck or park! Warm flickering campfire glow lights Haru (left, pointing happily skyward), Seoyun (right, smiling enchanted beside a soft star chart), and hovering Komi (upper-right) gazing up through tall pine silhouettes at a dazzling deep-indigo starry sky where delicate glowing golden constellation lines connect bright twinkling stars into a classic ladle shape (Big Dipper) and graceful hourglass/winged shapes (NO text!)!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "태양은 스스로 빛과 열을 내는 거대한 별이며, 태양계의 중심에 자리 잡고 있습니다.",
+    "태양에서 가까운 순서대로 수성 → 금성 → 지구 → 화성 → 목성 → 토성 → 천왕성 → 해왕성 8개 행성이 태양 주위를 돕니다.",
+    "수성(가장 작고 운석 구덩이), 금성(가장 밝고 뜨거움), 지구(생명), 화성(붉은 먼지), 목성(가장 큼·줄무늬), 토성(멋진 고리), 천왕성(청록색·누워 돔), 해왕성(가장 멀고 짙은 파란색) 등 특징이 모두 다릅니다."
+  ],
+  "quiz": [
+    {
+      "question": "태양에서 가까운 순서부터 태양계 8개 행성을 바르게 나열한 것은 무엇인가요?",
+      "context": "유리 돔 우주 탐사선 전망대 파노라마를 왼쪽부터 떠올려 보세요!",
+      "options": [
+        "수성 - 금성 - 지구 - 화성 - 목성 - 토성 - 천왕성 - 해왕성",
+        "금성 - 수성 - 화성 - 지구 - 토성 - 목성 - 해왕성 - 천왕성",
+        "지구 - 수성 - 금성 - 화성 - 천왕성 - 해왕성 - 목성 - 토성",
+        "수성 - 화성 - 금성 - 지구 - 목성 - 천왕성 - 토성 - 해왕성"
+      ],
+      "answer": "1번 (수성 - 금성 - 지구 - 화성 - 목성 - 토성 - 천왕성 - 해왕성)",
+      "explanation": "'수·금·지·화·목·토·천·해' 순서로 기억하면 태양에서 가까운 순서부터 쉽게 외울 수 있어요!"
+    },
+    {
+      "question": "태양계에서 가장 큰 행성(줄무늬·대적점)과 멋진 얼음 고리를 가진 행성의 짝은?",
+      "context": "거대한 가스 행성들과 황금빛 고리를 탐험한 장면을 기억해 보세요!",
+      "options": [
+        "수성과 금성",
+        "지구와 화성",
+        "목성과 토성",
+        "천왕성과 해왕성"
+      ],
+      "answer": "3번 (목성과 토성)",
+      "explanation": "목성은 태양계에서 가장 큰 행성으로 줄무늬와 대적점이 있고, 토성은 얼음과 먼지로 된 뚜렷하고 아름다운 고리를 가지고 있습니다."
+    },
+    {
+      "question": "다음 중 태양과 행성에 대한 설명으로 바르지 않은 것은 무엇인가요?",
+      "context": "태양 관측소, 수성, 천왕성·해왕성, 공원 크기 비교 실험을 떠올려 보세요!",
+      "options": [
+        "태양은 스스로 빛을 내며 모든 행성에 빛과 열을 보내 준다",
+        "태양에서 가장 멀고 짙은 파란색을 띠는 행성은 해왕성이다",
+        "천왕성은 청록색이며 옆으로 비스듬히 누워 돈다",
+        "태양은 지구보다 훨씬 작고 밤에만 잠깐 보인다"
+      ],
+      "answer": "4번 (태양은 지구보다 훨씬 작고 밤에만 잠깐 보인다)",
+      "explanation": "태양은 태양계 행성들보다 압도적으로 크며, 낮에도 밤에도 늘 태양계 중심에서 스스로 빛과 열을 내고 있는 별입니다."
+    }
+  ]
+}
