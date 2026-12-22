@@ -1,0 +1,58 @@
+# Auto-generated Flow movie manifest for S1_U4_EP16 (미생물이 만드는 미래! 첨단 생명과학)
+schema_version = 1
+title = "S1_U4_EP16 - 미생물이 만드는 미래! 첨단 생명과학"
+project = "789b48e1-9666-4f87-9295-46dc354ac765"
+
+[style]
+look = "High-budget 2D animated feature film (Studio Ghibli meets Makoto Shinkai sunlit atmosphere), refined 2D anime lineart, painterly gouache background"
+palette = "Warm golden afternoon sunlight with luminous emerald-cyan science effect ribbons"
+negative = "no text, no letters, no speech bubbles, no watermark, no 3D CGI, no plastic skin"
+suffix = "Smooth 2D feature anime motion, consistent character design, cinematic warm rim lighting."
+
+[[characters]]
+name = "Haru"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school boy with tousled warm chestnut-brown hair catching golden rim light, big bright expressive dark-brown eyes, wearing an ochre-yellow multi-pocket utility vest over a white tee with dark-navy raglan long sleeves, dark navy shorts, white socks, red-and-white sneakers, and a small navy backpack"
+
+[[characters]]
+name = "Seoyun"
+appearance = "Stylish 5-head-ratio 10-year-old Korean elementary school girl with sleek dark-brown chin-length bob hair and a small mint-green star hairclip on the left side, thin round gold-framed glasses, bright intelligent warm dark eyes, wearing a soft sage-mint knit cardigan over a crisp white collared blouse with a small navy ribbon, pleated warm-beige skirt, white socks, brown loafers, carrying a slim sky-blue field notebook"
+
+[[characters]]
+name = "Komi"
+appearance = "Adorable palm-sized floating round pearlescent white and sky-blue capsule science mascot robot named Komi, smooth ceramic-like 2D anime cel-shaded shell, sleek dark navy rounded visor face displaying luminous cyan digital expressive eyes, two cute small floating stubby arms, a tiny warm glowing golden lightbulb antenna on top of its head, wearing a tiny coral-orange scarf ribbon around its neck, floating with soft luminous cyan hover sparkles underneath"
+
+[[scenes]]
+id = "scene_01_panel_01"
+action = "Calm, minimal, physically rock-steady 2D feature anime seaside boardwalk motion with locked camera. Overlooking the sparkling turquoise ocean, coastal leaves and Seoyun's hair sway gently in the bright sea breeze as sunlight glints on the waves; Haru blinks wide-eyed lifting his green-leaf eco-cup curiously while Seoyun smiles warmly gesturing forward. Crisp 2D anime style, no extra objects, no text."
+framing = "Sunlit Seaside Botanical Boardwalk — Eco-Cup Wonder"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_02_panel_03"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit sky-bridge, the luminous emerald-gold hologram sphere shimmers gently as the medicine capsule, eco-bottle, algae biofuel vial, and space greenhouse float smoothly inside with twinkling sparkles while Haru, Seoyun, and hovering Komi gaze up smiling in awe. Crisp 2D anime style, no text."
+framing = "Epic Sky-Bridge Bio-Future Pavilion Hero Cover"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_03_panel_05"
+action = "Calm, minimal, physically rock-steady 2D feature anime eco-wetland motion with locked camera. At the sunlit wetland park viewing walkway, gentle ripples shimmer across the lotus pond as tiny mint-cyan sparkles drift right turning water crystal-clear while small fish swim calmly past; Haru, Seoyun, and hovering Komi smile warmly watching. Crisp 2D anime style, no extra objects, no text."
+framing = "Crystal Eco-Water Wetland Park — Clean Water Microbes"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Komi", "Haru", "Seoyun"]
+
+[[scenes]]
+id = "scene_04_panel_09"
+action = "Calm, minimal, physically rock-steady 2D theatrical anime space cupola motion with locked camera. Outside the grand curved viewport, glowing blue Earth and faint distant stars gleam peacefully; inside, tiny emerald bubbles rise slowly through the luminous microalgae tank as Haru, Seoyun, and hovering Komi smile softly in awe. Crisp 2D anime style, no extra objects, no text."
+framing = "Orbital Space Station Cupola Greenhouse — Space Food!"
+aspect = "16:9"
+duration = 4
+model = "omni-1.2"
+characters = ["Haru", "Seoyun", "Komi"]

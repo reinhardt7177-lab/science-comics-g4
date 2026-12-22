@@ -1,0 +1,310 @@
+{
+  "episode_id": "S1_U4_EP16",
+  "slug": "S1_U4_EP16_biotech",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 다양한 생물과 우리 생활 (1학기 완결)",
+  "title": "미생물이 만드는 미래! 첨단 생명과학",
+  "subtitle": "신약·친환경 플라스틱·바이오 에너지·우주 식량까지! 생물 다양성의 무한한 힘!",
+  "grade": "초등 4학년 1학기 (2022 개정)",
+  "key_concepts": [
+    "인류는 오래전부터 곰팡이·효모·세균 등 미생물을 활용해 빵·김치·치즈 등 다양한 음식을 만들어 왔다",
+    "생명과학 기술은 신약(항생제), 수질 정화, 친환경 바이오 플라스틱, 바이오 에너지, 우주 식량 등 우리 생활을 이롭게 바꾼다",
+    "지구에 사는 다양한 생물(생물 다양성)은 미래 과학기술과 인류의 소중한 보물이므로 아끼고 보전해야 한다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunlit Seaside Botanical Boardwalk — Eco-Cup Wonder",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "푸른 바다가 보이는 해변 식물원 데크! 하루가 친환경 식물성 컵을 들고 '작은 미생물로 약이랑 플라스틱, 우주 식량까지 만든다고?!' 깜짝 놀란다!",
+      "caption": "해변 식물원 산책로 | 미생물이 만드는 미래?",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "작은 미생물로 약이랑 플라스틱, 우주 식량까지 만든다고?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "진짜?!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT SEASIDE BOTANICAL BOARDWALK OVERLOOKING SPARKLING TURQUOISE OCEAN — DO NOT draw a breakfast patio, biotech lab, kitchen, park sink, or classroom! Bright sea breeze flutters coastal palm leaves and wildflowers beside a warm wooden boardwalk railing. Haru (left) holds up a sleek translucent green-leaf-stamped eco-cup with eyes wide open amazed, while Seoyun (right) smiles brightly pointing cheerfully across the sunny ocean breeze.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime seaside boardwalk motion with locked camera. Overlooking the sparkling turquoise ocean, coastal leaves and Seoyun's hair sway gently in the bright sea breeze as sunlight glints on the waves; Haru blinks wide-eyed lifting his green-leaf eco-cup curiously while Seoyun smiles warmly gesturing forward. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "눈에 보이지 않는 작은 미생물들이 우리의 건강과 지구의 미래를 바꾸는 첨단 과학의 주인공이래요!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Warm Artisan Fermentation Gallery — Ancient Partners",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "따뜻한 햇살이 드는 세계 발효 음식 갤러리! 갓 구운 빵, 치즈, 간장·된장이 진열된 곳에서 코미가 '인류는 아주 오래전부터 미생물과 팀워크를 이뤄 왔어!' 설명한다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "빵·치즈·된장까지! 인류는 오래전부터 미생물과 팀이었어!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "고소~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW WARM SUNLIT ARTISAN FERMENTATION FOOD GALLERY — DO NOT draw a seaside boardwalk, hanok courtyard, or classroom! Cozy bright wooden shelves display golden crusty sourdough loaves, round yellow cheese wheels, and glass jars of traditional amber soy sauce sparkling softly in morning sunbeams. Hovering Komi (upper-right) beams gesturing proudly at the foods, Haru (left) sniffs delighted smiling big, and Seoyun (right) nods happily sketching in her notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Sky-Bridge Bio-Future Pavilion Hero Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "탁 트인 하늘 다리 미래 과학관! 교과서에서 솟아오른 찬란한 생명과학 홀로그램 구 속에 **신약 캡슐 · 친환경 병 · 바이오 연료 · 우주 온실** 4대 미래 기술이 반짝인다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "미생물의 놀라운 힘으로 신약부터 우주 식량까지 만들어 내!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "반짝~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli SKY-BRIDGE BIO-FUTURE PAVILION wide hero shot — COMPLETELY NEW BRIGHT ELEVATED GLASS SKY-BRIDGE OVERLOOKING A LUSH GREEN FUTURE ECO-CITY, NO boardwalk or bakery! Floating above an open science textbook hovers a giant dazzling glowing emerald-cyan-and-gold crystal hologram sphere containing FOUR crisp charming futuristic biotech icons orbiting gracefully with golden DNA-like light ribbons (NO text!): (1) glowing sky-blue medicine capsule, (2) leaf-stamped eco bio-plastic bottle, (3) emerald glowing microalgae biofuel vial, and (4) miniature glass space greenhouse dome! Haru (bottom-left, amazed pose), Seoyun (bottom-right, sparkling eyes), and hovering Komi (upper-right) gaze up in breathless awe under vivid blue sky! Generous clear sky headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit sky-bridge, the luminous emerald-gold hologram sphere shimmers gently as the medicine capsule, eco-bottle, algae biofuel vial, and space greenhouse float smoothly inside with twinkling sparkles while Haru, Seoyun, and hovering Komi gaze up smiling in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "생명과학 기술 덕분에 신약, 친환경 플라스틱, 바이오 에너지, 우주 식량까지 현실이 되고 있답니다!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Bright Medical Science Exhibit — Penicillin Miracle",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "밝고 깨끗한 의학 발견 전시관! **푸른곰팡이**가 나쁜 세균을 막아 내 탄생한 최초의 항생제 **페니실린** 이야기에 하루가 감탄한다!",
+      "caption": "첨단 생명과학 1 | 생명을 구하는 신약!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "푸른곰팡이에서 찾은 항생제가 생명을 구했어!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "우와! 미운 줄만 알았던 곰팡이가 히어로였구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "멋져!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN MODERN MEDICAL HISTORY DISCOVERY EXHIBIT — DO NOT draw a sky-bridge, bakery, or hospital bed! Sleek soft sky-blue and white museum glass displays showcase an illuminated round glass petri dish hologram depicting charming blue-green mold colonies radiating a gentle glowing cyan protective halo pushing away tiny goofy purple germ dots, next to a shining medicine vial (NO text!). Seoyun (right) explains warmly pointing at the glowing dish while Haru (left) clasps his hands smiling amazed with sparkling eyes.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Crystal Eco-Water Wetland Park — Clean Water Microbes",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "생태 수질 정화 습지 공원! 유리 관찰 통로 아래로 착한 미생물들이 **탁한 물을 맑고 투명한 개울물**로 정화해 물고기들이 떼 지어 헤엄친다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "착한 미생물이 더러운 물을 맑게 정화해 자연으로 돌려보내!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "콸콸~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT CRYSTAL ECO-WATER WETLAND PARK & GLASS VIEWING WALKWAY — DO NOT draw a medical museum, sky-bridge, or classroom! Lush blooming pink lotus flowers and green reeds frame a crystal-clear stepped purification pond with a sleek curved glass viewing window along the foreground where swirling mint-cyan microbial sparkle streams transform cloudy tan water on the left into sparkling sapphire-clear water filled with happy little swimming fish on the right! Haru (left) leans smiling over the glass rail, Seoyun (right) beams pointing at the happy fish, and hovering Komi (upper-right) cheers sparkling!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime eco-wetland motion with locked camera. At the sunlit wetland park viewing walkway, gentle ripples shimmer across the lotus pond as tiny mint-cyan sparkles drift right turning water crystal-clear while small fish swim calmly past; Haru, Seoyun, and hovering Komi smile warmly watching. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "하수 처리장에서도 착한 미생물들이 오염 물질을 분해해 물을 맑고 깨끗하게 되살려 준답니다!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Golden Zero-Waste Eco-Plaza — Biodegradable Bio-Plastic",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 맑은 제로웨이스트 광장! 미생물과 옥수수로 만든 **친환경 바이오 플라스틱**은 사용 후 흙으로 돌아가 새싹을 틔우는 모습을 비교한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "이 병이 흙에서 분해돼 거름이 된다고?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "응! 바이오 플라스틱은 지구를 지켜 줘!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT MODERN ZERO-WASTE ECO-PLAZA WITH PLANTER BENCHES — DO NOT draw a wetland pond, museum, or classroom! Bright white curving plaza tiles surrounded by wooden herb planters feature a neat outdoor eco-demo display table showing a translucent green-leaf-stamped bio-plastic bottle gently dissolving with tiny glowing mint compost sparkles into dark fertile soil sprouting bright little green seedlings beside golden corn stalks! Haru (left) grins wide eyes amazed pointing at the sprout while Seoyun (right) smiles confidently holding up a green leaf badge.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Coastal Solar Microalgae Biofuel Farm — Green Energy",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "바닷바람 시원한 미세조류 에너지 농장! 투명 유리관 속 초록빛 **미세조류**가 햇빛을 받아 **친환경 바이오 연료**로 변하는 놀라운 미래 에너지!",
+      "caption": "첨단 생명과학 2 | 지구를 지키는 초록 에너지!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "초록 미세조류가 햇빛을 받아 친환경 연료를 만들어 내!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "와! 이 연료로 전기·수소차처럼 깨끗한 버스가 달리는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "윙윙~!", "position": "bottom-left", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SUNLIT COASTAL SOLAR MICROALGAE BIOFUEL FARM — DO NOT draw an eco-plaza, wetland, or biotech indoor conservatory! Wide blue sky with gleaming white clouds stretches above sweeping outdoor rows of sparkling clear glass photobioreactor tubes glowing bright emerald-green with bubbling sunlit microalgae beside solar panels and a cute sleek mint-white eco shuttle bus driving along a seaside road! Seoyun (right) points cheerfully at the glowing green tubes while Haru (left) cheers thrilled looking at the clean eco bus!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Futuristic Vertical Smart Farm — Clean Indoor Harvest",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "깔끔한 미래형 수직 스마트팜! 이로운 미생물과 LED 빛으로 농약 없이 싱싱한 채소를 사계절 쑥쑥 키워 내는 친환경 먹거리 혁신!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "미생물 영양분 덕분에 농약 없이 채소가 이렇게 싱싱해!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "싱싱!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW SLEEK BRIGHT FUTURISTIC VERTICAL INDOOR SMART FARM — DO NOT draw an outdoor biofuel farm, eco-plaza, or kitchen! Towering clean white hydroponic towers softly bathed in gentle pastel-lavender and sunlit mint grow lights overflow with lush vibrant green lettuce, basil, and tiny ripe cherry tomatoes! Haru (left) gently marvels holding a crisp green leaf smiling wide, Seoyun (right) cheerfully logs notes on her tablet, and hovering Komi (upper-right) beams giving a happy glowing heart-eye wink!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Orbital Space Station Cupola Greenhouse — Space Food!",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "푸른 지구가 창밖에 펼쳐진 우주 정거장 온실! 빛나는 초록 미세조류 탱크가 **우주인의 산소와 미래 식량**을 만들어 내는 가슴 벅찬 꿈의 과학!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "우주에서도 미세조류가 신선한 산소와 식량을 만들어 줘!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "우와~!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW BREATHTAKING ORBITAL SPACE STATION CUPOLA GREENHOUSE — DO NOT draw an indoor smart farm on Earth, sky-bridge, or classroom! Through a grand panoramic curved viewport glows our radiant blue-and-white planet Earth floating against deep starry space! Inside the bright sleek white-and-glass cupola floats a glowing emerald microalgae oxygen tank alongside tiny flourishing green bean sprouts and cherry tomatoes in neat space pods! Haru (left) and Seoyun (right) float slightly in adorable wonder gazing out with wide sparkling eyes (wearing their regular outfits!) while hovering Komi (upper-right) spins cheerfully twinkling gold-cyan stars!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime space cupola motion with locked camera. Outside the grand curved viewport, glowing blue Earth and faint distant stars gleam peacefully; inside, tiny emerald bubbles rise slowly through the luminous microalgae tank as Haru, Seoyun, and hovering Komi smile softly in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "먼 우주에서도 작은 미세조류와 미생물은 우주인에게 신선한 산소와 맛있는 식량을 만들어 준답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Sunlit Ancient Biodiversity Forest — Treasure of Earth",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "이슬 맺힌 울창한 원시 숲길! 버섯·식물·곤충·미생물까지 **다양한 생물(생물 다양성)**을 소중히 지켜야 아직 찾지 못한 미래의 보물을 지킬 수 있다!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "다양한 생물이 함께 살아야 미래의 신약과 지구도 건강해!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "맞아! 큰 나무부터 작은 세균까지 모두 소중한 보물이야!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT ANCIENT BIODIVERSITY FOREST TRAIL — DO NOT draw a space station, smart farm, or biofuel road! Towering emerald forest trees filter dramatic golden sunbeams onto a mossy wooden trail lined with delicate ferns, bright woodland mushrooms, fluttering blue butterflies, a sparkling forest creek, and tiny golden pollen motes dancing in the warm air! Seoyun (right) smiles serenely pointing gently toward the living forest ecosystem while Haru (left) nods warmly hand over heart admiring nature's wonder!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Golden Sunset Observatory Deck — Semester 1 Finale 3-Key Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "황금빛 노을이 물든 바다 전망대! 4학년 1학기 16권 완결을 축하하며 코미가 3대 핵심(① 발효·신약, ② 수질 정화·친환경 소재·에너지, ③ 우주 식량·생물 다양성) 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "생물 다양성과 생명과학으로 더 밝고 깨끗한 미래를 열자!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Bright warm GOLDEN SUNSET COASTAL OBSERVATORY DECK SUMMARY ILLUSTRATION overlooking a calm shimmering sunset bay and pastel orange-sky clouds (NO forest trail, space station, or classroom!). Haru (bottom-left) and Seoyun (bottom-right) raise both hands cheering grinning wide celebrating victory, while hovering Komi floats cheerfully in upper-right with generous clear pastel sky headroom in top-left 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text!): (1) glowing medicine capsule beside bread/cheese (health & food), (2) leaf eco-bottle beside clean blue water drop (eco-tech), and (3) tiny green Earth wrapped in diverse leaves beside a mini space dome (biodiversity & future)!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Starlit Mountain Observatory — Semester 2 Moon Teaser (EP17)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "밤하늘 은하수와 커다란 **보름달**이 빛나는 산 정상 천문대! **4학년 1학기 16권 완결 축하!** 이제 **2학기 1단원 밤하늘 관찰(EP17: 달의 표면과 모양 변화)**로 떠난다!",
+      "caption": "1학기 16권 완결! 다음 2학기: 밤하늘 관찰 (달의 비밀)",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "1학기 대탐험 완결! 이제 달나라로 가 볼까?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "2학기 첫 화는 밤하늘 관찰! 달의 표면과 모양 비밀이 기다려!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking Makoto Shinkai STARLIT MOUNTAINTOP ASTRONOMICAL OBSERVATORY DOME teaser wide shot — COMPLETELY NEW NIGHTTIME DEEP-INDIGO SKY SCENE, NO sunset bay or space station! A gleaming white circular observatory dome with a brass-accented telescope rests on a breezy grassy mountain peak overlooking twinkling distant valley lights under a huge luminous full silver-gold Moon showing delicate crater details surrounded by sparkling Milky Way stars! Haru (left) points up thrilled smiling wide, Seoyun (right) gazes enchanted holding binoculars, and hovering Komi (upper-right) beams waving brightly bathed in soft moonlight!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "인류는 오래전부터 곰팡이·효모·세균 같은 미생물을 활용해 빵, 치즈, 김치, 된장 등 다양한 발효 음식을 만들어 왔습니다.",
+    "생명과학 기술은 신약(항생제), 수질 정화, 친환경 바이오 플라스틱, 바이오 에너지, 우주 식량 등 우리 생활과 미래를 이롭게 바꿉니다.",
+    "지구에 사는 다양한 생물(생물 다양성)은 미래 과학기술의 소중한 보물이므로 모든 생물을 아끼고 보전해야 합니다."
+  ],
+  "quiz": [
+    {
+      "question": "다음 중 생명과학 기술과 미생물을 활용해 우리 생활을 이롭게 만든 사례가 아닌 것은 무엇인가요?",
+      "context": "의학 전시관, 정화 습지, 제로웨이스트 광장, 미세조류 농장을 떠올려 보세요!",
+      "options": [
+        "푸른곰팡이에서 수많은 생명을 구하는 항생제(페니실린)를 발견했다",
+        "착한 미생물로 더러운 물을 정화하고 친환경 바이오 플라스틱을 만든다",
+        "초록 미세조류로 친환경 바이오 연료와 우주인의 산소·식량을 만든다",
+        "쓰레기와 폐수를 아무 처리 없이 바다에 버려 생태계를 오염시킨다"
+      ],
+      "answer": "4번 (쓰레기와 폐수를 아무 처리 없이 바다에 버려 생태계를 오염시킨다)",
+      "explanation": "생명과학 기술은 신약 개발, 수질 정화, 친환경 소재·에너지, 우주 식량 등 지구와 인류를 이롭게 하는 기술입니다."
+    },
+    {
+      "question": "먼 우주 정거장에서 미래의 우주인들을 돕는 '미세조류'의 중요한 역할은 무엇인가요?",
+      "context": "푸른 지구가 보이던 우주 정거장 온실 장면을 기억해 보세요!",
+      "options": [
+        "우주선 창문을 두껍게 가려 아무것도 안 보이게 한다",
+        "햇빛을 받아 신선한 산소와 미래 식량을 만들어 낸다",
+        "우주선을 자석처럼 지구로 끌어당긴다",
+        "우주인의 물병을 얼려 버린다"
+      ],
+      "answer": "2번 (햇빛을 받아 신선한 산소와 미래 식량을 만들어 낸다)",
+      "explanation": "미세조류는 햇빛을 이용해 광합성을 하며 산소를 만들고, 영양분이 풍부해 미래 우주 식량과 바이오 연료 자원으로 연구되고 있습니다."
+    },
+    {
+      "question": "눈에 보이지 않는 작은 세균부터 큰 나무까지 지구에 사는 '생물 다양성'을 지켜야 하는 이유는 무엇인가요?",
+      "context": "이슬 맺힌 울창한 원시 숲길에서 서윤이와 하루가 나눈 대화를 떠올려 보세요!",
+      "options": [
+        "다양한 생물이 함께 살아야 생태계가 건강하고, 미래 신약과 과학기술의 소중한 자원이 되기 때문이다",
+        "세상 모든 생물을 똑같은 한 종류로 바꾸기 위해서이다",
+        "작은 미생물은 전혀 쓸모가 없기 때문이다",
+        "숲을 모두 콘크리트 도로로 바꾸기 위해서이다"
+      ],
+      "answer": "1번 (다양한 생물이 함께 살아야 생태계가 건강하고, 미래 신약과 과학기술의 소중한 자원이 되기 때문이다)",
+      "explanation": "푸른곰팡이에서 페니실린을 찾았듯, 다양한 생물은 생태계를 건강하게 유지할 뿐만 아니라 아직 발견하지 못한 미래 과학기술의 소중한 보물입니다."
+    }
+  ]
+}

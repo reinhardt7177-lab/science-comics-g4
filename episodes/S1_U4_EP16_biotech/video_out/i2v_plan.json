@@ -1,0 +1,48 @@
+{
+  "episode_id": "S1_U4_EP16",
+  "title": "미생물이 만드는 미래! 첨단 생명과학",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP16_biotech\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime seaside boardwalk motion with locked camera. Overlooking the sparkling turquoise ocean, coastal leaves and Seoyun's hair sway gently in the bright sea breeze as sunlight glints on the waves; Haru blinks wide-eyed lifting his green-leaf eco-cup curiously while Seoyun smiles warmly gesturing forward. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "눈에 보이지 않는 작은 미생물들이 우리의 건강과 지구의 미래를 바꾸는 첨단 과학의 주인공이래요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP16_biotech\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime fantasy science motion with locked camera. Above the open textbook on the sunlit sky-bridge, the luminous emerald-gold hologram sphere shimmers gently as the medicine capsule, eco-bottle, algae biofuel vial, and space greenhouse float smoothly inside with twinkling sparkles while Haru, Seoyun, and hovering Komi gaze up smiling in awe. Crisp 2D anime style, no text.",
+      "narration_ko": "생명과학 기술 덕분에 신약, 친환경 플라스틱, 바이오 에너지, 우주 식량까지 현실이 되고 있답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP16_biotech\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime eco-wetland motion with locked camera. At the sunlit wetland park viewing walkway, gentle ripples shimmer across the lotus pond as tiny mint-cyan sparkles drift right turning water crystal-clear while small fish swim calmly past; Haru, Seoyun, and hovering Komi smile warmly watching. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "하수 처리장에서도 착한 미생물들이 오염 물질을 분해해 물을 맑고 깨끗하게 되살려 준답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S1_U4_EP16_biotech\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime space cupola motion with locked camera. Outside the grand curved viewport, glowing blue Earth and faint distant stars gleam peacefully; inside, tiny emerald bubbles rise slowly through the luminous microalgae tank as Haru, Seoyun, and hovering Komi smile softly in awe. Crisp 2D anime style, no extra objects, no text.",
+      "narration_ko": "먼 우주에서도 작은 미세조류와 미생물은 우주인에게 신선한 산소와 맛있는 식량을 만들어 준답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}
