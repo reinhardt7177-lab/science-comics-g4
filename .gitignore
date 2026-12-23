@@ -11,3 +11,4 @@ episodes/*/video_out/*.mp4
 dist/
 .wrangler/
 math_g4/comics/*/*.pdf
+math_g4/engine/units/*/comics/*/*.pdf

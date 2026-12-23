@@ -1,0 +1,86 @@
+{
+  "engine_version": "2.0",
+  "target_pages_per_unit": 70,
+  "pages_per_episode_long": 12,
+  "architecture": "Single main quest per unit x 6 chapter continuous scripts x canonical Style-B PNG character sheets x NotebookLM comic_length='long' (12p x 6 = 72p!) + interactive auto-graded unit assessment",
+  "v2_notebook_id": "20277ef0-2151-46cc-9244-29a5162aa093",
+  "v2_notebook_url": "https://notebook.google.com/notebook/20277ef0-2151-46cc-9244-29a5162aa093",
+  "reference_sources": {
+    "haru_sheet": "51498b1b-35c0-4c99-9bb7-02385cd9d739",
+    "seoyun_sheet": "814ead6b-b39d-461a-97bf-44bcbd20b77d",
+    "komi_sheet": "5432f7ca-4d06-4cc4-bf2c-962c05c4545f",
+    "story_engine_bible": "1c1649f3-4694-4fec-802c-56ee20b7912a",
+    "character_bible_v2": "543fb876-1285-47ed-a877-3ad2f5c33a13"
+  },
+  "pilot_unit": {
+    "id": "M1_U01",
+    "slug": "M1_U01_large_numbers",
+    "title": "큰 수",
+    "subtitle": "사라진 황금 트로피와 54,321번째 관중의 비밀",
+    "master_arc_source_id": "4d9d4283-4f00-4553-a5a0-e30f0175e699",
+    "assessment_file": "99_unit_assessment.md",
+    "episodes": [
+      {
+        "ep": 1,
+        "dir": "ep01",
+        "title": "54,321번째 관중의 비밀 열쇠",
+        "lessons": "1~2차시 (만·다섯 자리 수)",
+        "script_source_id": "8554aba7-495c-43b5-90a9-f7ec8e3d2d44",
+        "artifact_id": "d3edec98-db21-49e8-a3e5-e19bd4ce819d",
+        "pages": 12,
+        "status": "completed_qa_pass"
+      },
+      {
+        "ep": 2,
+        "dir": "ep02",
+        "title": "십만·백만·천만 스위치 대작전",
+        "lessons": "3차시 (십만·백만·천만)",
+        "script_source_id": "3ce4b7d2-0f21-4361-980d-36c1f9998891",
+        "artifact_id": "49cb2dc8-3eb9-434c-b073-9fb6b1396837",
+        "pages": 12,
+        "status": "completed_qa_pass"
+      },
+      {
+        "ep": 3,
+        "dir": "ep03",
+        "title": "네 자리 칸막이와 1억의 문",
+        "lessons": "4차시 (억·4자리 끊기)",
+        "script_source_id": "555e3ff7-2bdd-4ab2-a9bc-4edb7a5e3551",
+        "artifact_id": "f4b800e0-8e14-4741-a0b1-1283ee196b9f",
+        "pages": 11,
+        "status": "completed_qa_pass"
+      },
+      {
+        "ep": 4,
+        "dir": "ep04",
+        "title": "우주급 비밀번호, 1조의 열쇠",
+        "lessons": "5차시 (조·0000 채우기)",
+        "script_source_id": "9d654148-f85a-4bd1-9ad9-399f62f6d213",
+        "artifact_id": "4c07bd80-5774-4b2d-b239-3a6de12635a4",
+        "pages": 12,
+        "status": "completed_qa_pass"
+      },
+      {
+        "ep": 5,
+        "dir": "ep05",
+        "title": "시간 제한! 뛰어 세기 발판 탈출",
+        "lessons": "6차시 (뛰어 세기)",
+        "script_source_id": "790c6828-ff17-4093-b4c6-72f6b1d38f48",
+        "artifact_id": "7a67ade3-13fb-40f4-bd84-4bbdf597e0e8",
+        "pages": 11,
+        "status": "completed_qa_pass"
+      },
+      {
+        "ep": 6,
+        "dir": "ep06",
+        "title": "진짜 금고 대결 & 황금 트로피 시상식",
+        "lessons": "7차시 (크기 비교·완결)",
+        "script_source_id": "18dd3a71-6f09-4022-96f0-4004ad2626c2",
+        "artifact_id": "111536f7-5230-410e-98de-1b388cfb61a2",
+        "pages": 12,
+        "status": "completed_qa_pass"
+      }
+    ],
+    "total_pages": 70
+  }
+}

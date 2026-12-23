@@ -105,6 +105,57 @@ def sync_math_comics(expected: set[Path]) -> tuple[int, int, int]:
     return copied, books, pdfs
 
 
+def sync_engine_v2_books(expected: set[Path]) -> tuple[int, int]:
+    """Sync ENGINE v2 unified unit books (70p+ graphic novels + exam) and character portraits."""
+    copied = 0
+    books_count = 0
+    books_root = ROOT / "math_g4" / "books"
+    if not books_root.exists():
+        return 0, 0
+
+    # Sync canonical trio portraits referenced by book cover hero
+    for name in ("haru_styleB.png", "seoyun_styleB.png", "komi_styleB.png"):
+        src = ROOT / "bible" / "characters" / name
+        if src.exists():
+            dst = DIST / "bible" / "characters" / name
+            expected.add(dst)
+            if sync_file(src, dst):
+                copied += 1
+
+    for book_dir in sorted(books_root.iterdir()):
+        if not book_dir.is_dir():
+            continue
+        idx_html = book_dir / "index.html"
+        if not idx_html.exists():
+            continue
+        dst_html = DIST / "math_g4" / "books" / book_dir.name / "index.html"
+        expected.add(dst_html)
+        if sync_file(idx_html, dst_html):
+            copied += 1
+
+        # Optimize all episode JPG pages (max 1800px, q=84) for super fast web loading!
+        comics_src = ROOT / "math_g4" / "engine" / "units" / book_dir.name / "comics"
+        if comics_src.exists():
+            for ep_dir in sorted(comics_src.iterdir()):
+                if not ep_dir.is_dir():
+                    continue
+                for src in sorted(ep_dir.glob("page_*.jpg")):
+                    dst = DIST / "math_g4" / "engine" / "units" / book_dir.name / "comics" / ep_dir.name / src.name
+                    expected.add(dst)
+                    if dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime:
+                        continue
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    with Image.open(src) as im:
+                        rgb = im.convert("RGB")
+                        if rgb.width > 1800:
+                            new_h = int(rgb.height * (1800 / rgb.width))
+                            rgb = rgb.resize((1800, new_h), Image.Resampling.LANCZOS)
+                        rgb.save(dst, "JPEG", quality=84, optimize=True, progressive=True)
+                    copied += 1
+        books_count += 1
+    return copied, books_count
+
+
 def build_dist() -> None:
     DIST.mkdir(parents=True, exist_ok=True)
     expected: set[Path] = set()
@@ -144,6 +195,8 @@ def build_dist() -> None:
 
     math_copied, math_books, math_pdfs = sync_math_comics(expected)
     copied += math_copied
+    v2_copied, v2_books = sync_engine_v2_books(expected)
+    copied += v2_copied
 
     # Remove stale files no longer in source
     removed = 0
@@ -156,7 +209,7 @@ def build_dist() -> None:
     total_mb = sum(p.stat().st_size for p in all_files) / (1024 * 1024)
     oversized = [p for p in all_files if p.stat().st_size > MAX_CF_FILE_BYTES]
     print(f"Built clean Cloudflare Pages dist -> {DIST} (incremental: +{copied} copied, -{removed} removed)")
-    print(f"Science episodes: {copied_eps} | Math books: {math_books} ({math_pdfs} PDFs)")
+    print(f"Science episodes: {copied_eps} | Math books: {math_books} ({math_pdfs} PDFs) | Engine v2 books: {v2_books}")
     print(f"Files: {len(all_files)}, Total size: {total_mb:.2f} MB, >24MiB: {len(oversized)}")
     if oversized:
         for p in oversized:

@@ -185,7 +185,32 @@ def build_math_shelf(root_dir: Path) -> tuple[str, int, int, list[dict[str, Any]
             unit_label = f"{s_num}학기 {idx}단원"
             search_key = f"4학년 수학 {sem} {unit_label} {unit['title']} {comic_title} {unit.get('summary', '')} {uid}".lower()
 
-            if is_ready:
+            v2_book_file = math_dir / "books" / slug / "index.html"
+            v2_ep_pages = sorted((math_dir / "engine" / "units" / slug / "comics").glob("ep*/page_*.jpg")) if (math_dir / "engine" / "units" / slug / "comics").exists() else []
+            if v2_book_file.exists() and v2_ep_pages:
+                v2_count = len(v2_ep_pages)
+                v2_thumb = f"math_g4/engine/units/{slug}/comics/ep01/page_01.jpg"
+                v2_href = f"math_g4/books/{slug}/index.html"
+                v2_exam_href = f"math_g4/books/{slug}/index.html?view=exam"
+                cards_html.append(
+                    f"""
+                    <a class="book-card ready" href="{esc(v2_href)}" data-grade="4" data-subject="math" data-search="{esc(search_key)} 단행본 70쪽 연재 평가 황금트로피" style="--spine:#0f5132; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-{s_num} · {idx:02d} ★ v2</span>
+                        <span class="state-pill ready">연재 단행본</span>
+                      </div>
+                      <div class="book-cover-img"><img src="{esc(v2_thumb)}" alt="{esc(unit['title'])}" loading="lazy" /></div>
+                      <div class="book-title">{idx}. {esc(unit['title'])}</div>
+                      <div class="book-sub">사라진 황금 트로피와 54,321번째 관중의 비밀</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📚 6화 {v2_count}쪽</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.location.href='{esc(v2_exam_href)}'">📝 평가</button>
+                      </div>
+                    </a>
+                    """
+                )
+            elif is_ready:
                 page_urls = [f"math_g4/comics/{slug}/{p.name}" for p in pages]
                 pdf_url = f"math_g4/comics/{slug}/{slug}.pdf" if pdf_file.exists() else ""
                 reader_books.append(
