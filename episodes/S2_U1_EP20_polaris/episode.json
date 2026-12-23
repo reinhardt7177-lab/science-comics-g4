@@ -1,0 +1,310 @@
+{
+  "episode_id": "S2_U1_EP20",
+  "slug": "S2_U1_EP20_polaris",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "1단원. 밤하늘 관찰 (4학년 2학기 · 1단원 완결)",
+  "title": "밤하늘의 나침반! 북극성 찾기 대작전",
+  "subtitle": "북두칠성 5배! 카시오페이아자리 5배! 밤하늘에서 정북쪽 찾기!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "북극성은 지구의 자전축 방향에 있어 밤새 위치가 거의 변하지 않고 항상 정북쪽을 가리키는 별이다",
+    "북두칠성 국자 끝 두 별을 이어 약 5배 연장하거나, 카시오페이아자리 양 끝 선의 교차점과 가운데 별을 이어 약 5배 연장하면 북극성을 찾을 수 있다",
+    "북극성을 정면으로 바라보면 정북쪽이며, 뒤는 남쪽, 오른쪽은 동쪽, 왼쪽은 서쪽이다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Dusk Forest Trailhead Fork — Which Way Is North?",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "노을빛이 스며드는 숲길 갈림길! 나침반이 없어서 어느 쪽이 북쪽인지 헷갈리는 하루에게 서윤이가 밤하늘을 가리키며 '별이 알려 줄 거야!' 웃는다!",
+      "caption": "밤하늘 숲길 갈림길 | 북쪽은 어디일까?",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어라? 나침반이 없는데 북쪽이 어느 쪽이지?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "두리번!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW DUSK FOREST TRAILHEAD FORK WITH A WOODEN SIGNPOST — DO NOT draw a mountain ridge lookout, rooftop garden, wisteria pavilion, bamboo, or lake pier! Warm twilight sky fades from soft violet to deep indigo dotted with emerging bright stars above tall pine trees and a charming forked dirt trail beside a blank wooden signpost (NO text!). Haru (left) scratches his head puzzled looking at his empty hands, while Seoyun (right) smiles brightly pointing cheerfully straight upward toward the first stars.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime twilight trail motion with locked camera. At the peaceful dusk forest trailhead fork, gentle breeze sways pine branches beneath twinkling early stars; Haru blinks curiously looking upward while Seoyun smiles warmly pointing toward the north sky. Crisp 2D anime style, gentle evening forest breeze only, no dialogue, no speech, no text.",
+      "narration_ko": "나침반도 스마트폰도 없는 깜깜한 밤! 밤하늘에서 정확히 북쪽을 알려 주는 나침반 별이 있을까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Ancient Wooden Sailing Ship Deck — Historic Star Navigators",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "잔잔한 밤바다를 가르는 옛 목조 범선 갑판! 코미가 '옛날 항해사와 탐험가들은 밤마다 **북극성**을 보고 길을 찾았어!' 들려준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "옛날엔 밤하늘의 북극성으로 바다에서도 북쪽을 찾았어!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "출항!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW MOONLIT CLASSIC WOODEN SAILING SHIP DECK AT SEA — DO NOT draw a forest fork, museum, or mountain peak! Warm brass ship lanterns glow along carved wooden railings and billowed white canvas sails under a sparkling indigo starry sky reflecting softly across gentle midnight ocean waves, with one radiant bright guiding North Star gleaming directly ahead! Hovering Komi (upper-right) beams pointing toward the bright star, Haru (left) stands amazed holding the ship rail, and Seoyun (right) nods fascinated sketching in her notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Snow-Peaked Alpine Summit — Polaris Sky-Compass Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "구름 바다 위 알프스 설산 정상! **북두칠성 5배 화살표**와 **카시오페이아자리 W 5배 화살표**가 한가운데 빛나는 **북극성(정북쪽)**에서 멋지게 만난다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "두 별자리의 화살표가 만나는 곳이 바로 북극성!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "반짝~!", "position": "bottom-right", "angle": 8 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli ALPINE SUMMIT POLARIS SKY-COMPASS wide hero shot — COMPLETELY NEW SNOW-PEAKED MOUNTAIN ABOVE A MOONLIT CLOUD SEA, NO ship or forest fork! Under a colossal deep-indigo starry sky, TWO exact golden constellation diagrams sit on opposite sides converging toward ONE dazzling diamond-bright NORTH STAR (Polaris, upper-center, NO text!): on the LEFT, the exact 7-star Big Dipper extends a glowing dashed arrow straight to Polaris; on the RIGHT, the exact 5-star W Cassiopeia extends a glowing dashed arrow straight to the SAME Polaris! Floating faintly beneath Polaris glows a delicate translucent cyan star-compass ring! Haru (bottom-left, amazed arms open), Seoyun (bottom-right, sparkling eyes), and hovering Komi (upper-right) gaze up in breathless awe! Generous clear starry headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime mountain summit motion with locked camera. Above the moonlit cloud sea, the dazzling North Star shines steadily while faint golden dashed pointers from Big Dipper (left) and Cassiopeia (right) softly pulse with gentle starlight; Haru, Seoyun, and hovering Komi smile softly gazing upward in awe. Crisp 2D anime style, soft celestial chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "북두칠성과 카시오페이아자리 두 별자리만 찾으면, 언제 어디서나 빛나는 길잡이 별 북극성을 찾을 수 있어요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Bright Space Globe Lab — Earth's Axis Aims at Polaris",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "밝고 산뜻한 지구과학 전시실! 기울어진 **지구의 자전축** 연장선이 정확히 **북극성**을 향하고 있어서 북극성은 밤새 제자리를 지킨다!",
+      "caption": "북극성 비밀 | 지구 자전축 위의 별!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "지구 자전축 바로 위라 밤새 위치가 거의 안 변해!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "아하! 팽이 중심축 위에 딱 멈춘 것처럼 보이는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "아하!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN MODERN EARTH-SCIENCE GLOBE EXHIBITION ROOM — DO NOT draw night mountains, sailing ship, or forest fork! A sleek sunlit display showcases a tilted spinning blue-and-green terrestrial globe with a delicate glowing cyan axis rod extending straight upward from the North Pole aiming directly at a bright radiant golden star glowing overhead (Polaris, NO text!)! Seoyun (right) smiles smartly pointing up along the straight axis beam, while Haru (left) snaps his fingers grinning in an excited aha moment.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Star-Trail Mountain Lake — Stars Circle Stationary Polaris!",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "장노출 사진으로 담은 경이로운 별빛 호수! 지구가 자전하기 때문에 다른 별들은 **북극성**을 중심으로 동심원을 그리며 **반시계 방향**으로 돈다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "다른 별은 빙글빙글 돌아도 북극성은 그 자리에 딱!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "빙글빙글!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW MESMERIZING STAR-TRAIL OVERLOOK ABOVE A STILL ALPINE LAKE — DO NOT draw a museum globe room, sailing ship, or snow summit! Across the dramatic deep-navy night sky, dazzling luminous concentric circular STAR-TRAIL arcs curve smoothly all around ONE razor-sharp stationary blazing white-gold central star (Polaris, center-upper sky, NO text!), reflecting magically across the mirror-calm dark alpine lake! Haru (bottom-left) points amazed at the stationary center star, Seoyun (bottom-right) smiles breathless holding her notebook, and hovering Komi (upper-right) beams sparkling! Generous clear dark headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime star-trail motion with locked camera. Against deep navy sky reflected in the still mountain lake, glowing concentric star-trail arcs slowly shimmer in gentle counter-clockwise rotation around the completely stationary bright center North Star (Polaris) while Haru, Seoyun, and hovering Komi smile softly watching. Crisp 2D anime style, ethereal ambient wind chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "지구가 빙글빙글 돌기 때문에 다른 별들은 북극성 주위를 도는 것처럼 보이지만, 북극성은 늘 그 자리에 있답니다!"
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Autumn Golden Reed Marsh — Big Dipper 5× Method",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "달빛 스치는 가을 갈대밭! **북두칠성** 국자 바깥쪽 끝 두 별을 이어 **약 5배** 거리만큼 연장하면 밝은 **북극성**에 콕 닿는다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "국자 끝 두 별을 이어 5배 가면 북극성이네!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "서윤",
+          "text": "응! 국자 입구 쪽으로 쭉 5칸 세면 바로 찾아!",
+          "position": "bottom-right",
+          "tail": "up-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW TRANQUIL AUTUMN SILVER REED MARSH BOARDWALK AT NIGHT — DO NOT draw concentric star trails, snow summit, or museum! Tall graceful silver-gold reed plumes sway gently along a wooden wetland boardwalk under crisp indigo sky displaying an EXACT astronomy tutorial (NO text!): the glowing golden 7-star Big Dipper (left) with its two outer bowl lip stars connected by a crisp glowing dashed line segmented into 5 even tick spaces extending straight right/up to ONE radiant bright NORTH STAR (Polaris)! Haru (left) traces the 5 steps smiling, Seoyun (right) nods cheerfully counting along!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Coastal Rocky Cove — Cassiopeia W → 5× Method",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "파도 소리 잔잔한 바닷가 바위 해변! 북두칠성이 낮아 잘 안 보일 땐 **카시오페이아자리 W** 양쪽 끝 선의 교차점에서 가운데 별을 지나 **5배 연장**하면 북극성!",
+      "caption": "방법 2 | 카시오페이아자리로 찾기!",
+      "caption_position": "top-left",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "W 양 끝 선이 만나는 점에서 5배 뻗으면 북극성!",
+          "position": "bottom-right",
+          "tail": "up-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "북두칠성이 안 보일 때도 카시오페이아로 찾겠다!",
+          "position": "bottom-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "척척!", "position": "top-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW STARLIT COASTAL ROCKY COVE OVERLOOKING GENTLE OCEAN WAVES — DO NOT draw reeds, star trails, or alpine snow! Smooth coastal sea rocks and gentle foaming waves sit beneath crisp navy night sky displaying an EXACT clean Cassiopeia-to-Polaris diagram (NO text!): the sharp 5-star golden W shape (Cassiopeia, lower-right-center) has its two outer angled legs extended faintly to intersect at a soft glowing dot above the W, and a crisp glowing golden dashed arrow runs straight through the middle star of the W across ~5× gap to ONE radiant bright NORTH STAR (Polaris, upper-left-center)! Haru (left) cheers grinning, Seoyun (right) smiles pointing carefully!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Moonlit Stone Arch Bridge — Little Dipper Tail Star",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "달빛 어린 돌다리 위! 북극성은 **작은곰자리(작은 국자)**의 **손잡이 맨 끝 별**이라는 재미있는 비밀도 발견한다!",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "북극성이 작은곰자리 꼬리 맨 끝 별이었구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "반가워!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW CHARMING MOONLIT KOREAN STONE ARCH BRIDGE OVER A GENTLE STREAM — DO NOT draw a coastal cove, reed marsh, or desert! Soft golden moonlight silhouettes a curved mossy stone bridge beneath a crisp starry sky clearly showing a bright shining NORTH STAR (Polaris) sitting at the exact TIP of a delicate smaller 7-star ladle constellation (Little Dipper, golden lines, NO text!) while a friendly small translucent star-bear hint curls faintly around it! Haru (left) beams leaning over the bridge rail, Seoyun (right) smiles happily, and hovering Komi (upper-right) winks twinkling!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Starlit Desert Rock Arch — Rotating Night Sky Clock",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "거대한 사막 바위 아치 아래 밤하늘! 북극성을 사이에 두고 마주 보는 **북두칠성**과 **카시오페이아자리**가 시계처럼 **반시계 방향**으로 함께 돈다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "북극성 양쪽에서 두 별자리가 반시계 방향으로 돌아!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "똑딱!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW MAJESTIC STARLIT DESERT SANDSTONE ARCH — DO NOT draw a stone bridge, cove, or lake! Sweeping glowing sandstone arch frames a dazzling indigo starry sky where ONE bright radiant central NORTH STAR (Polaris) sits flanked directly opposite by the 7-star Big Dipper (left) and 5-star W Cassiopeia (right), linked by delicate glowing translucent cyan curved COUNTER-CLOCKWISE rotation arrows encircling Polaris (NO text!)! Standing inside the dramatic arch framing: Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) smiling enchanted! Generous clear starry headroom in top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime desert-arch night motion with locked camera. Through the dramatic sandstone arch against deep starry sky, the faint cyan circular rotation arrows around the stationary bright North Star gently pulse as the flanking Big Dipper and Cassiopeia softly twinkle; Haru, Seoyun, and hovering Komi smile warmly watching. Crisp 2D anime style, soft desert wind and celestial chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "북극성을 사이에 두고 마주 보는 북두칠성과 카시오페이아자리는 밤새 시계처럼 반시계 방향으로 함께 돈답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Cozy Mountain Campsite — Facing North for All 4 Directions",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "아늑한 산속 텐트 캠핑장! **북극성(북쪽)**을 정면으로 보고 두 팔을 벌리면 **뒤=남쪽, 오른쪽=동쪽, 왼쪽=서쪽**! 4방위 완벽 마스터!",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "북극성 쪽이 북쪽! 오른쪽이 동, 왼쪽이 서쪽이야!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "이제 밤에도 절대로 길을 잃지 않겠다, 만세!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW COZY WARM NIGHTTIME MOUNTAIN MEADOW CAMPSITE — DO NOT draw a desert arch, stone bridge, or snow peak! A glowing orange dome tent sits on soft grass facing straight ahead toward a radiant North Star low over distant dark hills! Haru (left-center) stands seen partially from front-three-quarter stretching BOTH arms out wide happily like a living compass airplane, smiling confident, while Seoyun (right) cheers beside a glowing lantern confirming with a small compass! Subtle glowing cyan compass-star lines on the grass point forward/back/left/right (NO text!). Generous starry headroom in top 25%.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Starlit Windmill Hill — Unit 1 Finale 3-Key Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "별빛 바람개비 언덕! **4학년 2학기 1단원 〈밤하늘 관찰〉 4/4 전권 완결**을 축하하며 코미가 3대 핵심(① 북두칠성 5배, ② 카시오페이아 W 5배, ③ 정북쪽 기준 4방위) 정리!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "1단원 밤하늘 관찰 완결! 북극성 나침반 정복!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Bright serene STARLIT HILLTOP WINDMILL MEADOW SUMMARY ILLUSTRATION overlooking gentle hills and crisp Milky Way stars (NO desert arch or campsite tent!). Haru (bottom-left) and Seoyun (bottom-right) raise hands cheering enthusiastically beaming victory smiles, while hovering Komi floats cheerfully in upper-right with generous clear starry sky headroom in top-left 25%! Floating cleanly across lower-center in a crisp glowing translucent cyan holographic display panel are THREE clear side-by-side icons (NO text!): (1) 7-star Big Dipper extending arrow to bright star, (2) 5-star W Cassiopeia extending arrow to bright star, and (3) crisp 4-direction star compass rose!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Sunrise Ecosystem Forest — Unit 2 Teaser (EP21)",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "눈부신 아침 햇살이 쏟아지는 생명의 숲! 나무·꽃·다람쥐·물고기·버섯이 어우러져 살아가는 **2단원 〈생물과 환경〉 EP21** 대탐험 예고!",
+      "caption": "다음 2단원: 숲속은 거대한 팀워크! 생태계",
+      "caption_position": "bottom-left",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 숲속 동식물이 다 연결돼 팀워크를 이뤄?!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음은 2단원 생물과 환경! 생태계 탐험 출발!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "Breathtaking sunlit GOLDEN MORNING SUNBEAM ECOSYSTEM FOREST teaser wide shot — COMPLETELY NEW VIBRANT DAYTIME FOREST SCENE, NO night sky or windmill! Dramatic warm sunrise beams pierce emerald canopy over a crystal-clear forest brook bustling with joyful biodiversity: cute red squirrel on mossy branch, tiny swimming stream fish, bright wildflowers with fluttering blue butterflies, woodland mushrooms on a fallen log, and a gentle bird perched singing! Haru (left) points delighted wide-eyed, Seoyun (right) smiles amazed holding her notebook, and hovering Komi (upper-right) cheers surrounded by golden pollen sparkles!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "북극성은 지구의 자전축 방향에 있어 밤새 위치가 거의 변하지 않고 항상 정북쪽을 가리키는 길잡이 별입니다.",
+    "북두칠성 국자 끝 두 별을 이어 약 5배 연장하거나, 카시오페이아자리 양 끝 선이 만난 교차점과 가운데 별을 이어 약 5배 연장하면 북극성을 찾을 수 있습니다.",
+    "북극성을 정면으로 바라보면 정북쪽이며, 뒤쪽은 남쪽, 오른쪽은 동쪽, 왼쪽은 서쪽입니다."
+  ],
+  "quiz": [
+    {
+      "question": "밤하늘에서 '북극성'이 항상 정북쪽을 가리키는 길잡이 별인 이유는 무엇인가요?",
+      "context": "기울어진 지구본 실험과 별빛 호수의 장노출 별 일주 사진을 떠올려 보세요!",
+      "options": [
+        "지구의 자전축 연장선 바로 위에 있어 위치가 거의 변하지 않기 때문이다",
+        "하늘에서 가장 크고 불타오르는 행성이기 때문이다",
+        "자석처럼 철로 만들어져 있기 때문이다",
+        "계절마다 남쪽과 북쪽을 왔다 갔다 하기 때문이다"
+      ],
+      "answer": "1번 (지구의 자전축 연장선 바로 위에 있어 위치가 거의 변하지 않기 때문이다)",
+      "explanation": "북극성은 지구의 자전축 방향에 놓여 있어 지구가 돌아도 밤새 위치가 거의 변하지 않고 항상 정북쪽을 가리킵니다."
+    },
+    {
+      "question": "북두칠성을 이용해 북극성을 찾는 올바른 방법은 무엇인가요?",
+      "context": "가을 갈대밭의 점선 화살표 도해를 기억해 보세요!",
+      "options": [
+        "국자 손잡이 끝 별에서 반대쪽으로 10배 이동한다",
+        "국자 입구(바깥쪽) 끝 두 별을 이어 약 5배 연장한다",
+        "국자 가운데 별에서 바로 아래 땅으로 내려본다",
+        "국자의 모든 별을 원으로 이어 가운데를 찾는다"
+      ],
+      "answer": "2번 (국자 입구(바깥쪽) 끝 두 별을 이어 약 5배 연장한다)",
+      "explanation": "북두칠성의 국자 바깥쪽 끝 두 별 사이의 거리를 약 5배 연장하면 밝은 북극성에 정확히 닿습니다."
+    },
+    {
+      "question": "밤하늘의 북극성을 정면으로 마주 보고 두 팔을 벌렸을 때, 각 방향이 바르게 짝지어진 것은?",
+      "context": "산속 캠핑장에서 하루가 두 팔을 벌려 살아 있는 나침반이 된 장면을 떠올려 보세요!",
+      "options": [
+        "앞=북쪽, 뒤=남쪽, 오른쪽=동쪽, 왼쪽=서쪽",
+        "앞=남쪽, 뒤=북쪽, 오른쪽=서쪽, 왼쪽=동쪽",
+        "앞=동쪽, 뒤=서쪽, 오른쪽=남쪽, 왼쪽=북쪽",
+        "앞=북쪽, 뒤=동쪽, 오른쪽=남쪽, 왼쪽=서쪽"
+      ],
+      "answer": "1번 (앞=북쪽, 뒤=남쪽, 오른쪽=동쪽, 왼쪽=서쪽)",
+      "explanation": "북극성이 있는 정면이 북쪽(N)이고, 뒤가 남쪽(S), 오른팔 쪽이 동쪽(E), 왼팔 쪽이 서쪽(W)입니다."
+    }
+  ]
+}

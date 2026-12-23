@@ -1,0 +1,48 @@
+{
+  "episode_id": "S2_U1_EP20",
+  "title": "밤하늘의 나침반! 북극성 찾기 대작전",
+  "flow_project_id": "789b48e1-9666-4f87-9295-46dc354ac765",
+  "flow_profile": "reinhardt7177",
+  "scenes": [
+    {
+      "scene_id": "scene_01_panel_01",
+      "panel_no": 1,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP20_polaris\\raw_panels\\panel_01.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime twilight trail motion with locked camera. At the peaceful dusk forest trailhead fork, gentle breeze sways pine branches beneath twinkling early stars; Haru blinks curiously looking upward while Seoyun smiles warmly pointing toward the north sky. Crisp 2D anime style, gentle evening forest breeze only, no dialogue, no speech, no text.",
+      "narration_ko": "나침반도 스마트폰도 없는 깜깜한 밤! 밤하늘에서 정확히 북쪽을 알려 주는 나침반 별이 있을까요?",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_02_panel_03",
+      "panel_no": 3,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP20_polaris\\raw_panels\\panel_03.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime mountain summit motion with locked camera. Above the moonlit cloud sea, the dazzling North Star shines steadily while faint golden dashed pointers from Big Dipper (left) and Cassiopeia (right) softly pulse with gentle starlight; Haru, Seoyun, and hovering Komi smile softly gazing upward in awe. Crisp 2D anime style, soft celestial chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "북두칠성과 카시오페이아자리 두 별자리만 찾으면, 언제 어디서나 빛나는 길잡이 별 북극성을 찾을 수 있어요!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_03_panel_05",
+      "panel_no": 5,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP20_polaris\\raw_panels\\panel_05.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime star-trail motion with locked camera. Against deep navy sky reflected in the still mountain lake, glowing concentric star-trail arcs slowly shimmer in gentle counter-clockwise rotation around the completely stationary bright center North Star (Polaris) while Haru, Seoyun, and hovering Komi smile softly watching. Crisp 2D anime style, ethereal ambient wind chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "지구가 빙글빙글 돌기 때문에 다른 별들은 북극성 주위를 도는 것처럼 보이지만, 북극성은 늘 그 자리에 있답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    },
+    {
+      "scene_id": "scene_04_panel_09",
+      "panel_no": 9,
+      "start_frame_image": "D:\\교과서 코믹스\\episodes\\S2_U1_EP20_polaris\\raw_panels\\panel_09.png",
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime desert-arch night motion with locked camera. Through the dramatic sandstone arch against deep starry sky, the faint cyan circular rotation arrows around the stationary bright North Star gently pulse as the flanking Big Dipper and Cassiopeia softly twinkle; Haru, Seoyun, and hovering Komi smile warmly watching. Crisp 2D anime style, soft desert wind and celestial chimes only, no dialogue, no speech, no text.",
+      "narration_ko": "북극성을 사이에 두고 마주 보는 북두칠성과 카시오페이아자리는 밤새 시계처럼 반시계 방향으로 함께 돈답니다!",
+      "duration": 4,
+      "aspect": "16:9",
+      "model": "omni-1.2"
+    }
+  ]
+}

@@ -302,8 +302,8 @@
       <p>학년과 과목 책장을 골라 3D 양장 그림책 · 살아 움직이는 애니메이션 컷 · NotebookLM 풀컬러 학습만화를 바로 열어보세요.</p>
     </div>
     <div class="stats">
-      <div class="stat-pill"><strong>31 / 46</strong><span>완성된 학습만화</span></div>
-      <div class="stat-pill"><strong>77편</strong><span>살아 움직이는 컷</span></div>
+      <div class="stat-pill"><strong>32 / 46</strong><span>완성된 학습만화</span></div>
+      <div class="stat-pill"><strong>81편</strong><span>살아 움직이는 컷</span></div>
       <div class="stat-pill"><strong>4학년</strong><span>과학 · 수학 수록</span></div>
     </div>
   </header>
@@ -319,7 +319,7 @@
         <div class="filter-group" id="subjectFilters">
           <span class="group-label">과목</span>
           <button type="button" class="chip active" data-subject-btn="all" onclick="setSubject('all')">전체</button>
-          <button type="button" class="chip sci" data-subject-btn="science" onclick="setSubject('science')">🔬 과학 (19/34)</button>
+          <button type="button" class="chip sci" data-subject-btn="science" onclick="setSubject('science')">🔬 과학 (20/34)</button>
           <button type="button" class="chip math" data-subject-btn="math" onclick="setSubject('math')">🔢 수학 (12/12)</button>
         </div>
       </div>
@@ -337,7 +337,7 @@
         <strong>4학년 · 과학 책장</strong>
         <small>3D 양장 전자책 · AI 라이브 영상 · 문해력 퀴즈</small>
       </div>
-      <span class="dir-count">19/34권</span>
+      <span class="dir-count">20/34권</span>
     </button>
     <button type="button" class="dir-card math" onclick="jumpShelf('4', 'math')">
       <span class="dir-icon">🔢</span>
@@ -889,18 +889,19 @@
                           </div>
                         </a>
                         
-                        <div class="book-card draft" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 밤하늘 관찰 지구와 우주 s2_u1_ep20 밤하늘의 나침반! 북극성 찾기 대작전" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S2_U1_EP20_polaris/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 밤하늘 관찰 지구와 우주 s2_u1_ep20 밤하늘의 나침반! 북극성 찾기 대작전" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP20</span>
-                            <span class="state-pill draft">대본 준비됨</span>
+                            <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-placeholder">
-                            <span>📖</span>
-                            <small>밤하늘 관찰</small>
-                          </div>
+                          <div class="book-cover-img"><img src="episodes/S2_U1_EP20_polaris/ebook/assets/cover_art.png" alt="밤하늘의 나침반! 북극성 찾기 대작전" loading="lazy" /></div>
                           <div class="book-title">밤하늘의 나침반! 북극성 찾기 대작전</div>
-                        </div>
+                          <div class="book-bottom">
+                            <span class="vid-pill">🎬 라이브 컷 4편</span>
+                            <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('episodes/S2_U1_EP20_polaris/comic_out/S2_U1_EP20_polaris_print.html','_blank','noopener')">🖨️ A4</button>
+                          </div>
+                        </a>
                         </div>
                   <div class="wood-plank"></div>
                 </section>
