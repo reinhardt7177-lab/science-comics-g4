@@ -10,3 +10,4 @@ episodes/*/comic_out/*_webtoon.png
 episodes/*/video_out/*.mp4
 dist/
 .wrangler/
+math_g4/comics/*/*.pdf

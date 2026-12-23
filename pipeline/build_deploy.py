@@ -3,8 +3,11 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
+MAX_CF_FILE_BYTES = 24 * 1024 * 1024  # Cloudflare Pages 25 MiB hard per-file limit
 
 
 def sync_file(src: Path, dst: Path) -> bool:
@@ -29,6 +32,77 @@ def sync_tree(src_dir: Path, dst_dir: Path, expected: set[Path]) -> int:
         if sync_file(src, dst):
             copied += 1
     return copied
+
+
+def sync_math_comics(expected: set[Path]) -> tuple[int, int, int]:
+    """Sync NotebookLM Math comics into dist/math_g4/comics/ keeping files under 25 MiB.
+
+    - JPG pages: resized gently (max width 2000px, quality 86) for fast web/mobile loading.
+    - PDFs: copied directly if <= 24 MiB, otherwise rebuilt lossily from resized JPGs so
+      every book PDF also works directly on Cloudflare Pages!
+    """
+    math_src = ROOT / "math_g4" / "comics"
+    if not math_src.exists():
+        return 0, 0, 0
+
+    copied = 0
+    books = 0
+    pdfs = 0
+    for book_dir in sorted(math_src.iterdir()):
+        if not book_dir.is_dir():
+            continue
+        pages = sorted(book_dir.glob("page_*.jpg"))
+        if not pages:
+            continue
+        dst_dir = DIST / "math_g4" / "comics" / book_dir.name
+        dst_dir.mkdir(parents=True, exist_ok=True)
+
+        # Sync optimized JPG pages
+        web_pages: list[Path] = []
+        for src in pages:
+            dst = dst_dir / src.name
+            expected.add(dst)
+            web_pages.append(dst)
+            if dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime:
+                continue
+            with Image.open(src) as im:
+                rgb = im.convert("RGB")
+                if rgb.width > 2000:
+                    new_h = int(rgb.height * (2000 / rgb.width))
+                    rgb = rgb.resize((2000, new_h), Image.Resampling.LANCZOS)
+                rgb.save(dst, "JPEG", quality=86, optimize=True, progressive=True)
+            copied += 1
+
+        # Build Cloudflare-safe PDF (< 24 MiB) from optimized pages
+        pdf_dst = dst_dir / f"{book_dir.name}.pdf"
+        expected.add(pdf_dst)
+        newest_src_mtime = max(p.stat().st_mtime for p in pages)
+        orig_pdf = book_dir / f"{book_dir.name}.pdf"
+        if orig_pdf.exists():
+            newest_src_mtime = max(newest_src_mtime, orig_pdf.stat().st_mtime)
+
+        if not (pdf_dst.exists() and pdf_dst.stat().st_mtime >= newest_src_mtime and pdf_dst.stat().st_size <= MAX_CF_FILE_BYTES):
+            if orig_pdf.exists() and orig_pdf.stat().st_size <= MAX_CF_FILE_BYTES:
+                shutil.copy2(orig_pdf, pdf_dst)
+            else:
+                imgs = [Image.open(p).convert("RGB") for p in web_pages]
+                imgs[0].save(pdf_dst, "PDF", resolution=150.0, save_all=True, append_images=imgs[1:])
+                for im in imgs:
+                    im.close()
+                # If still over limit, lower resolution slightly
+                if pdf_dst.stat().st_size > MAX_CF_FILE_BYTES:
+                    imgs2 = []
+                    for p in web_pages:
+                        im = Image.open(p).convert("RGB")
+                        imgs2.append(im.resize((1600, int(im.height * 1600 / im.width)), Image.Resampling.LANCZOS))
+                    imgs2[0].save(pdf_dst, "PDF", resolution=120.0, save_all=True, append_images=imgs2[1:])
+                    for im in imgs2:
+                        im.close()
+            copied += 1
+        pdfs += 1
+        books += 1
+
+    return copied, books, pdfs
 
 
 def build_dist() -> None:
@@ -68,6 +142,9 @@ def build_dist() -> None:
                 copied += sync_tree(panels_src, comic_dst / "panels", expected)
         copied_eps += 1
 
+    math_copied, math_books, math_pdfs = sync_math_comics(expected)
+    copied += math_copied
+
     # Remove stale files no longer in source
     removed = 0
     for existing in list(DIST.rglob("*")):
@@ -77,8 +154,13 @@ def build_dist() -> None:
 
     all_files = [p for p in DIST.rglob("*") if p.is_file()]
     total_mb = sum(p.stat().st_size for p in all_files) / (1024 * 1024)
+    oversized = [p for p in all_files if p.stat().st_size > MAX_CF_FILE_BYTES]
     print(f"Built clean Cloudflare Pages dist -> {DIST} (incremental: +{copied} copied, -{removed} removed)")
-    print(f"Episodes: {copied_eps}, Files: {len(all_files)}, Total size: {total_mb:.2f} MB")
+    print(f"Science episodes: {copied_eps} | Math books: {math_books} ({math_pdfs} PDFs)")
+    print(f"Files: {len(all_files)}, Total size: {total_mb:.2f} MB, >24MiB: {len(oversized)}")
+    if oversized:
+        for p in oversized:
+            print("  OVERSIZED:", p, f"{p.stat().st_size / (1024*1024):.2f} MB")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>초4 수학 교과서 코믹스 서재 (NotebookLM 에디션 · 12권 완간)</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --gold:#fbbf24; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Pretendard','Malgun Gothic',system-ui,sans-serif; background:radial-gradient(circle at top,#1e293b,#0f172a 55%); color:var(--text); min-height:100vh; }
+    header { padding:36px 24px 20px; text-align:center; max-width:1100px; margin:0 auto; }
+    .badge { display:inline-block; background:rgba(56,189,248,.16); border:1px solid rgba(56,189,248,.45); color:#7dd3fc; padding:5px 14px; border-radius:999px; font-size:13px; font-weight:700; margin-bottom:12px; }
+    h1 { font-size:clamp(24px,4vw,38px); font-weight:900; letter-spacing:-.02em; margin-bottom:8px; }
+    .sub { color:var(--muted); font-size:15px; }
+    .tabs { display:flex; justify-content:center; gap:10px; margin:20px 0 10px; flex-wrap:wrap; }
+    .tab { padding:8px 18px; border-radius:999px; border:1px solid #334155; background:#1e293b; color:#cbd5e1; cursor:pointer; font-weight:700; font-size:14px; }
+    .tab.active { background:var(--accent); color:#082f49; border-color:var(--accent); }
+    main { max-width:1280px; margin:0 auto; padding:12px 24px 64px; display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:22px; }
+    .card { background:var(--card); border:1px solid #334155; border-radius:18px; overflow:hidden; transition:.2s ease; display:flex; flex-direction:column; }
+    .card:hover { transform:translateY(-4px); border-color:var(--accent); box-shadow:0 16px 36px rgba(0,0,0,.35); }
+    .thumb { width:100%; aspect-ratio:16/9; object-fit:cover; background:#020617; cursor:pointer; }
+    .body { padding:16px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .meta { display:flex; justify-content:space-between; align-items:center; font-size:12px; color:#7dd3fc; font-weight:700; }
+    .qa-pill { padding:2px 8px; border-radius:999px; font-size:11px; font-weight:800; }
+    .qa-pass { background:rgba(34,197,94,.2); color:#86efac; }
+    .qa-minor { background:rgba(251,191,36,.18); color:#fde68a; }
+    .title { font-size:18px; font-weight:800; line-height:1.3; }
+    .comic-title { font-size:13px; color:#cbd5e1; }
+    .actions { display:flex; gap:8px; margin-top:auto; padding-top:10px; }
+    .btn { flex:1; text-align:center; padding:9px 12px; border-radius:10px; font-weight:700; font-size:13px; text-decoration:none; border:none; cursor:pointer; }
+    .btn-primary { background:var(--accent); color:#082f49; }
+    .btn-ghost { background:#0f172a; color:#e2e8f0; border:1px solid #334155; }
+    .modal { position:fixed; inset:0; background:rgba(2,6,23,.94); display:none; flex-direction:column; align-items:center; justify-content:center; z-index:99; padding:16px; }
+    .modal.open { display:flex; }
+    .modal-top { width:100%; max-width:1280px; display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:12px; }
+    .modal-title { font-weight:800; font-size:17px; }
+    .stage { position:relative; width:100%; max-width:1280px; flex:1; display:flex; align-items:center; justify-content:center; min-height:0; }
+    .stage img { max-width:100%; max-height:78vh; border-radius:12px; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+    .nav-btn { position:absolute; top:50%; transform:translateY(-50%); background:rgba(15,23,42,.8); color:#fff; border:1px solid #475569; width:46px; height:46px; border-radius:50%; font-size:22px; cursor:pointer; }
+    .prev { left:8px; } .next { right:8px; }
+    .pager { margin-top:10px; color:#cbd5e1; font-size:14px; font-weight:700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">2022 개정 초4 수학 · NotebookLM Studio Comic · 12/12 완간</div>
+    <h1>초4 수학 교과서 코믹스 서재</h1>
+    <p class="sub">하루·서윤·코미 삼총사와 함께하는 전 12단원 · 총 72페이지 풀컬러 학습만화</p>
+    <div class="tabs">
+      <button class="tab active" onclick="filterTerm('all', this)">전체 (12권)</button>
+      <button class="tab" onclick="filterTerm('4-1', this)">4학년 1학기 (6권)</button>
+      <button class="tab" onclick="filterTerm('4-2', this)">4학년 2학기 (6권)</button>
+    </div>
+  </header>
+  <main id="grid"></main>
+  <div class="modal" id="modal">
+    <div class="modal-top">
+      <div class="modal-title" id="mTitle"></div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <a id="mPdf" class="btn btn-ghost" target="_blank" style="padding:7px 14px;">PDF 열기</a>
+        <button class="btn btn-primary" onclick="closeModal()" style="padding:7px 14px;">닫기 (Esc)</button>
+      </div>
+    </div>
+    <div class="stage">
+      <button class="nav-btn prev" onclick="step(-1)">‹</button>
+      <img id="mImg" src="" alt="comic page" />
+      <button class="nav-btn next" onclick="step(1)">›</button>
+    </div>
+    <div class="pager" id="mPager"></div>
+  </div>
+  <script>
+    const BOOKS = [
+      { id:'M1_U01', term:'4-1', slug:'M1_U01_large_numbers', title:'1단원. 큰 수', comic:'만부터 조까지 여는 네 자리 비밀번호', qa:'minor', note:'경미한 표기 4건' },
+      { id:'M1_U02', term:'4-1', slug:'M1_U02_angles', title:'2단원. 각도', comic:'벌어진 정도로 푸는 각도와 도형의 비밀', qa:'minor', note:'경미한 이슈 2건' },
+      { id:'M1_U03', term:'4-1', slug:'M1_U03_multiply_divide', title:'3단원. 곱셈과 나눗셈', comic:'묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈', qa:'pass', note:'QA 완벽 통과' },
+      { id:'M1_U04', term:'4-1', slug:'M1_U04_movement', title:'4단원. 평면도형의 이동', comic:'밀고 뒤집고 돌려 만드는 무늬의 비밀', qa:'minor', note:'경미한 오타 1건' },
+      { id:'M1_U05', term:'4-1', slug:'M1_U05_bar_graphs', title:'5단원. 막대그래프', comic:'속지 않고 읽는 막대그래프', qa:'minor', note:'경미한 오타 2건' },
+      { id:'M1_U06', term:'4-1', slug:'M1_U06_patterns', title:'6단원. 규칙 찾기', comic:'규칙과 균형으로 푸는 비밀 암호', qa:'minor', note:'경미한 라벨 1건' },
+      { id:'M2_U01', term:'4-2', slug:'M2_U01_fractions', title:'1단원. 분수의 덧셈과 뺄셈', comic:'분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈', qa:'pass', note:'QA 통과' },
+      { id:'M2_U02', term:'4-2', slug:'M2_U02_triangles', title:'2단원. 삼각형', comic:'변과 각으로 찾는 삼각형의 진짜 이름', qa:'minor', note:'경미한 도형 2건' },
+      { id:'M2_U03', term:'4-2', slug:'M2_U03_decimals', title:'3단원. 소수의 덧셈과 뺄셈', comic:'소수점 줄 맞추고 빈 자리엔 0!', qa:'pass', note:'QA 통과' },
+      { id:'M2_U04', term:'4-2', slug:'M2_U04_quadrilaterals', title:'4단원. 사각형', comic:'수직과 평행으로 푸는 사각형 족보', qa:'pass', note:'QA 완벽 통과' },
+      { id:'M2_U05', term:'4-2', slug:'M2_U05_line_graphs', title:'5단원. 꺾은선그래프', comic:'변화를 한눈에! 꺾은선그래프 탐험', qa:'minor', note:'경미한 오타 3건' },
+      { id:'M2_U06', term:'4-2', slug:'M2_U06_polygons', title:'6단원. 다각형', comic:'알쏭달쏭 다각형 대모험', qa:'pass', note:'QA 통과' },
+    ];
+    let cur = null, page = 1;
+    function render(term='all') {
+      const grid = document.getElementById('grid');
+      const items = term === 'all' ? BOOKS : BOOKS.filter(b => b.term === term);
+      grid.innerHTML = items.map(b => `
+        <article class="card">
+          <img class="thumb" src="./comics/${b.slug}/page_01.jpg" alt="${b.title}" onclick="openBook('${b.id}')" />
+          <div class="body">
+            <div class="meta"><span>${b.term}</span><span class="qa-pill ${b.qa==='pass'?'qa-pass':'qa-minor'}">${b.note}</span></div>
+            <div class="title">${b.title}</div>
+            <div class="comic-title">${b.comic}</div>
+            <div class="actions">
+              <button class="btn btn-primary" onclick="openBook('${b.id}')">바로 읽기 (6p)</button>
+              <a class="btn btn-ghost" href="./comics/${b.slug}/${b.slug}.pdf" target="_blank">PDF</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+    function filterTerm(term, el) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      render(term);
+    }
+    function openBook(id) {
+      cur = BOOKS.find(b => b.id === id); page = 1;
+      document.getElementById('mTitle').textContent = `${cur.term} · ${cur.title} — ${cur.comic}`;
+      document.getElementById('mPdf').href = `./comics/${cur.slug}/${cur.slug}.pdf`;
+      updatePage();
+      document.getElementById('modal').classList.add('open');
+    }
+    function updatePage() {
+      const p = String(page).padStart(2, '0');
+      document.getElementById('mImg').src = `./comics/${cur.slug}/page_${p}.jpg`;
+      document.getElementById('mPager').textContent = `${page} / 6 페이지 (← / → 키 이동)`;
+    }
+    function step(d) {
+      if (!cur) return;
+      page = Math.max(1, Math.min(6, page + d));
+      updatePage();
+    }
+    function closeModal() { document.getElementById('modal').classList.remove('open'); }
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('modal').classList.contains('open')) return;
+      if (e.key === 'ArrowRight') step(1);
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'Escape') closeModal();
+    });
+    render();
+  </script>
+</body>
+</html>

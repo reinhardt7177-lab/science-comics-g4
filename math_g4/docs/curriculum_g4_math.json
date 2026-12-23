@@ -1,0 +1,35 @@
+{
+  "series_title": "교과서 코믹스: 초등 4학년 수학 탐험대 (NotebookLM 에디션)",
+  "curriculum": "2022 개정 초등학교 수학과 교육과정 (4학년 1·2학기)",
+  "notebook_id": "a8f2d0c7-10cb-4099-bf6b-0803e651592f",
+  "engine": "NotebookLM Studio Comic (PDF / per-page JPG)",
+  "total_units": 12,
+  "completed_units": 12,
+  "total_pages": 72,
+  "seasons": [
+    {
+      "season": 1,
+      "semester": "4학년 1학기",
+      "units": [
+        { "id": "M1_U01", "slug": "M1_U01_large_numbers", "mumu_id": "large-numbers", "title": "큰 수", "summary": "만, 억, 조의 자릿값과 큰 수의 크기를 알아봐요.", "status": "completed" },
+        { "id": "M1_U02", "slug": "M1_U02_angles", "mumu_id": "angles", "title": "각도", "summary": "각도를 재고 어림하며 각의 합과 차를 구해요.", "status": "completed" },
+        { "id": "M1_U03", "slug": "M1_U03_multiply_divide", "mumu_id": "multiply-divide", "title": "곱셈과 나눗셈", "summary": "큰 수의 곱셈과 두 자리 수로 나누는 계산을 해요.", "status": "completed" },
+        { "id": "M1_U04", "slug": "M1_U04_movement", "mumu_id": "movement", "title": "평면도형의 이동", "summary": "도형을 밀고 뒤집고 돌려 봐요.", "status": "completed" },
+        { "id": "M1_U05", "slug": "M1_U05_bar_graphs", "mumu_id": "bar-graphs", "title": "막대그래프", "summary": "자료를 막대그래프로 나타내고 비교해요.", "status": "completed" },
+        { "id": "M1_U06", "slug": "M1_U06_patterns", "mumu_id": "patterns", "title": "규칙 찾기", "summary": "수, 도형, 계산식의 배열에서 규칙을 찾아요.", "status": "completed" }
+      ]
+    },
+    {
+      "season": 2,
+      "semester": "4학년 2학기",
+      "units": [
+        { "id": "M2_U01", "slug": "M2_U01_fractions", "mumu_id": "fractions", "title": "분수의 덧셈과 뺄셈", "summary": "분모가 같은 분수를 더하고 빼요.", "status": "completed" },
+        { "id": "M2_U02", "slug": "M2_U02_triangles", "mumu_id": "triangles", "title": "삼각형", "summary": "변과 각을 기준으로 삼각형을 분류해요.", "status": "completed" },
+        { "id": "M2_U03", "slug": "M2_U03_decimals", "mumu_id": "decimals", "title": "소수의 덧셈과 뺄셈", "summary": "소수의 자릿값을 알고 소수를 더하고 빼요.", "status": "completed" },
+        { "id": "M2_U04", "slug": "M2_U04_quadrilaterals", "mumu_id": "quadrilaterals", "title": "사각형", "summary": "수직과 평행을 살펴 사각형의 성질을 알아봐요.", "status": "completed" },
+        { "id": "M2_U05", "slug": "M2_U05_line_graphs", "mumu_id": "line-graphs", "title": "꺾은선그래프", "summary": "시간에 따라 달라지는 자료를 읽고 나타내요.", "status": "completed" },
+        { "id": "M2_U06", "slug": "M2_U06_polygons", "mumu_id": "polygons", "title": "다각형", "summary": "다각형과 정다각형, 대각선의 성질을 알아봐요.", "status": "completed" }
+      ]
+    }
+  ]
+}

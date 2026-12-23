@@ -1,0 +1,185 @@
+{
+  "notebook_id": "a8f2d0c7-10cb-4099-bf6b-0803e651592f",
+  "notebook_url": "https://notebook.google.com/notebook/a8f2d0c7-10cb-4099-bf6b-0803e651592f",
+  "bible_source_id": "7dd9eec9-440f-4c4a-9d0d-921fa1cd696c",
+  "completed_count": 12,
+  "total_count": 12,
+  "total_pages": 72,
+  "units": [
+    {
+      "id": "M1_U01",
+      "semester": "4-1",
+      "slug": "M1_U01_large_numbers",
+      "title": "큰 수",
+      "source_id": "45dbe160-e857-43b8-9732-5bb197567d7e",
+      "artifact_id": "08d46895-60c7-4a7c-ba35-d47e5fe3f35d",
+      "comic_title": "만부터 조까지 여는 네 자리 비밀번호",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "p1 '1000원' 지폐 도안, p2 '팔십 이라고', p4 '만|안|만|일'/'+1', p6 '조 억 만 엉'"
+      ],
+      "revised_artifact_id": "9067c2e8-8445-477e-9752-fcaa07787212"
+    },
+    {
+      "id": "M1_U02",
+      "semester": "4-1",
+      "slug": "M1_U02_angles",
+      "title": "각도",
+      "source_id": "c2d12aa0-3bbd-4ea7-a3c3-e3296991e5b3",
+      "artifact_id": "c9e316ac-3518-460c-804e-1355f0064846",
+      "comic_title": "벌어진 정도로 푸는 각도와 도형의 비밀",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "p2 각도기 이중 눈금 중복, p6 캠프파이어 서윤 2명 중복 및 퀴즈 정답 거꾸로"
+      ],
+      "revised_artifact_id": "d47fb982-ad77-4ebe-8bf8-2252540f226b"
+    },
+    {
+      "id": "M1_U03",
+      "semester": "4-1",
+      "slug": "M1_U03_multiply_divide",
+      "title": "곱셈과 나눗셈",
+      "source_id": "ce3dc934-f241-4d76-8ab7-4cde7823a90e",
+      "artifact_id": "49e897fc-6afe-4e4f-bb66-367e588eab7d",
+      "comic_title": "묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈",
+      "pages": 6,
+      "status": "completed_qa_pass",
+      "qa_notes": [
+        "전 6페이지 오타·오류 0건 완벽 통과!"
+      ]
+    },
+    {
+      "id": "M1_U04",
+      "semester": "4-1",
+      "slug": "M1_U04_movement",
+      "title": "평면도형의 이동",
+      "source_id": "a699d96e-eb72-4ae2-8480-f2477a10d944",
+      "artifact_id": "a3c0ef92-2b6e-4349-808b-e27b3d7e71cd",
+      "comic_title": "밀고 뒤집고 돌려 만드는 무늬의 비밀",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "모든 회전/뒤집기 방향 정확! p4 '밀리기', p5 2단계 회전 아이콘 경미"
+      ],
+      "revised_artifact_id": "dc01a577-fb26-4fe6-9dee-beded9186807"
+    },
+    {
+      "id": "M1_U05",
+      "semester": "4-1",
+      "slug": "M1_U05_bar_graphs",
+      "title": "막대그래프",
+      "source_id": "a0c905b1-dbbc-4f1e-8f7f-f72b45b860a1",
+      "artifact_id": "76a17104-c860-47b0-b1f5-7bbc660cb55a",
+      "comic_title": "속지 않고 읽는 막대그래프",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "모든 막대/눈금/0기준선 완벽! p4 도면 소형 라벨, p5 '(망)' 오타"
+      ],
+      "revised_artifact_id": "974898b1-9151-4540-a067-f5da4eb81027"
+    },
+    {
+      "id": "M1_U06",
+      "semester": "4-1",
+      "slug": "M1_U06_patterns",
+      "title": "규칙 찾기",
+      "source_id": "986d6914-9c90-481c-a5d1-f1317ce191b6",
+      "artifact_id": "527afe65-cf01-42bc-99f5-d8fb9cfea0d9",
+      "comic_title": "규칙과 균형으로 푸는 비밀 암호",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "계산식/등호/드론 삼각수 완벽! p2 공책 바둑돌 줄 수와 +2/+3/+4 라벨 1단계 차이"
+      ],
+      "revised_artifact_id": "9e5d22ed-5e4c-4f3f-903d-ea7b3c333e1d"
+    },
+    {
+      "id": "M2_U01",
+      "semester": "4-2",
+      "slug": "M2_U01_fractions",
+      "title": "분수의 덧셈과 뺄셈",
+      "source_id": "c0d1d415-baa3-4c89-b562-f561a5fb2a90",
+      "artifact_id": "b891b6ab-c59f-4447-bb65-1e0489986d7d",
+      "comic_title": "분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈",
+      "pages": 6,
+      "status": "completed_qa_pass",
+      "qa_notes": [
+        "전 6페이지 분수식·받아올림/받아내림·퀴즈 모두 완벽 통과! (p3 판자 수만 경미하게 4장)"
+      ]
+    },
+    {
+      "id": "M2_U02",
+      "semester": "4-2",
+      "slug": "M2_U02_triangles",
+      "title": "삼각형",
+      "source_id": "ad5a0b13-52ab-4ce0-98ec-a626578c82af",
+      "artifact_id": "2d352842-8231-471d-a654-f72c67574cff",
+      "comic_title": "변과 각으로 찾는 삼각형의 진짜 이름",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "이등변/정삼각형/이중 분류표/퀴즈 정확! p3 다리 트러스 110° 시각 각도, p5 둔각 셀 도형 경미"
+      ],
+      "revised_artifact_id": "327e77a1-f787-44fd-a3d6-90e9866cfe87"
+    },
+    {
+      "id": "M2_U03",
+      "semester": "4-2",
+      "slug": "M2_U03_decimals",
+      "title": "소수의 덧셈과 뺄셈",
+      "source_id": "586ec320-b35b-4524-ab80-09f0909596c6",
+      "artifact_id": "e0294109-c702-450d-8e53-bd3ee633c317",
+      "comic_title": "소수점 줄 맞추고 빈 자리엔 0!",
+      "pages": 6,
+      "status": "completed_qa_pass",
+      "qa_notes": [
+        "소수점 정렬·0채우기·받아내림·퀴즈 모두 완벽! (p5 보조 숫자 '2' 경미)"
+      ]
+    },
+    {
+      "id": "M2_U04",
+      "semester": "4-2",
+      "slug": "M2_U04_quadrilaterals",
+      "title": "사각형",
+      "source_id": "95e7ac26-130d-43a1-b1c6-af33116eeccb",
+      "artifact_id": "14749efa-9767-4e30-8e60-f946469e6ee0",
+      "comic_title": "수직과 평행으로 푸는 사각형 족보",
+      "pages": 6,
+      "status": "completed_qa_pass",
+      "qa_notes": [
+        "전 6페이지 오타·오류 0건 완벽 통과! 사각형 포함 관계 트리 & 마름모 대각선 수직 이등분 교과서급!"
+      ]
+    },
+    {
+      "id": "M2_U05",
+      "semester": "4-2",
+      "slug": "M2_U05_line_graphs",
+      "title": "꺾은선그래프",
+      "source_id": "be525bac-d32e-47cf-b5a7-d7aceeb0e8f5",
+      "artifact_id": "22c51b0c-b6d8-42a8-9bb1-771fe9768b5c",
+      "comic_title": "변화를 한눈에! 꺾은선그래프 탐험",
+      "pages": 6,
+      "status": "completed_revised",
+      "qa_notes": [
+        "p1 우하단 '16시'('18시'), p4 상단 y축 '38'('36'), p6 Q1 정답 거꾸로 표기"
+      ],
+      "revised_artifact_id": "42806188-cb6f-4842-8f6a-de0a311e65b9"
+    },
+    {
+      "id": "M2_U06",
+      "semester": "4-2",
+      "slug": "M2_U06_polygons",
+      "title": "다각형",
+      "source_id": "3927a12a-c7ea-47f9-a214-08872998104c",
+      "artifact_id": "7c5dd23a-bb01-4da1-a5b7-a3d0f66f049e",
+      "comic_title": "알쏭달쏭 다각형 대모험",
+      "pages": 6,
+      "status": "completed_qa_pass",
+      "qa_notes": [
+        "오개념 법정·대각선 0/2/5/9개 정확·테셀레이션·완주 시상식 완벽! (p1 팔각형 소형 아이콘만 육각형)"
+      ]
+    }
+  ]
+}

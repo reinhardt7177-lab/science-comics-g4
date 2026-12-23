@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>교과서 코믹스 34권 서재 | 초등 4학년 과학 탐험대</title>
+<title>무무 학습만화 서재 | 학년·과목별 교과서 코믹스</title>
+<meta property="og:title" content="무무 학습만화 서재 | 학년·과목별 교과서 코믹스" />
+<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(3D 전자책·AI 영상) & 수학 12권(NotebookLM 코믹스)을 학년·과목 책장에서 바로 만나보세요." />
+<meta property="og:image" content="https://comics.mumuworld.com/og-cover.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Jua&family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
@@ -18,7 +21,7 @@
     min-height: 100vh;
   }
   .hero {
-    max-width: 1280px; margin: 0 auto; padding: 34px 28px 22px;
+    max-width: 1280px; margin: 0 auto; padding: 34px 28px 20px;
     display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap;
     border-bottom: 1px solid rgba(230, 190, 106, 0.25);
   }
@@ -29,9 +32,9 @@
   }
   .hero h1 {
     font-family: "Jua", sans-serif; font-weight: 400; margin: 0;
-    font-size: clamp(28px, 3vw, 42px); color: #fffdf7;
+    font-size: clamp(28px, 3.2vw, 44px); color: #fffdf7;
   }
-  .hero p { margin: 6px 0 0; color: rgba(246, 237, 224, 0.78); font-size: 15px; }
+  .hero p { margin: 6px 0 0; color: rgba(246, 237, 224, 0.8); font-size: 15px; line-height: 1.45; }
   .stats { display: flex; gap: 12px; flex-wrap: wrap; }
   .stat-pill {
     background: rgba(255, 248, 236, 0.08); border: 1px solid rgba(230, 190, 106, 0.35);
@@ -40,14 +43,92 @@
   .stat-pill strong { display: block; font-family: "Jua", sans-serif; font-size: 24px; color: #ffe08a; }
   .stat-pill span { font-size: 12px; color: rgba(246, 237, 224, 0.78); font-weight: 700; }
 
-  .container { max-width: 1280px; margin: 0 auto; padding: 26px 28px 60px; }
-  .season-block { margin-bottom: 44px; }
+  /* 학년 · 과목 책장 내비게이션 바 */
+  .shelf-nav-wrap {
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(27, 19, 13, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(230, 190, 106, 0.28);
+  }
+  .shelf-nav {
+    max-width: 1280px; margin: 0 auto; padding: 12px 28px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  }
+  .filter-groups { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .filter-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .group-label {
+    font-size: 11.5px; font-weight: 800; color: rgba(255, 224, 138, 0.85);
+    letter-spacing: 0.04em; margin-right: 2px;
+  }
+  .chip {
+    font-family: inherit; font-size: 13px; font-weight: 800;
+    padding: 7px 14px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid rgba(230, 190, 106, 0.35);
+    background: rgba(255, 248, 236, 0.06); color: #f6ede0;
+    transition: all 0.16s ease;
+  }
+  .chip:hover { border-color: #ffe08a; background: rgba(255, 224, 138, 0.14); }
+  .chip.active {
+    background: linear-gradient(135deg, #ffe08a, #d4a144);
+    color: #1b130b; border-color: #ffe08a;
+  }
+  .chip.sci.active {
+    background: linear-gradient(135deg, #7be0ff, #1d7ca6);
+    color: #062130; border-color: #8ce4ff;
+  }
+  .chip.math.active {
+    background: linear-gradient(135deg, #86efac, #16a34a);
+    color: #052e16; border-color: #86efac;
+  }
+  .search-box {
+    display: flex; align-items: center; gap: 8px;
+    background: rgba(255, 248, 236, 0.08);
+    border: 1.5px solid rgba(230, 190, 106, 0.35);
+    border-radius: 999px; padding: 6px 14px; min-width: 220px;
+  }
+  .search-box input {
+    width: 100%; background: transparent; border: none; outline: none;
+    color: #fffdf7; font-family: inherit; font-size: 13.5px;
+  }
+  .search-box input::placeholder { color: rgba(246, 237, 224, 0.55); }
+
+  /* 학년·과목 바로가기 책장 카드 */
+  .shelf-directory {
+    max-width: 1280px; margin: 22px auto 0; padding: 0 28px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
+  }
+  .dir-card {
+    text-align: left; font-family: inherit; cursor: pointer;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 16px 20px; border-radius: 16px;
+    border: 1.5px solid rgba(230, 190, 106, 0.38);
+    background: linear-gradient(135deg, rgba(255,248,236,0.08), rgba(20,14,10,0.45));
+    color: #fffdf7; transition: transform 0.18s ease, border-color 0.18s ease;
+  }
+  .dir-card:hover { transform: translateY(-3px); border-color: #ffe08a; }
+  .dir-card.sci { background: linear-gradient(135deg, rgba(31,58,104,0.85), rgba(17,24,41,0.92)); border-color: rgba(123,224,255,0.45); }
+  .dir-card.math { background: linear-gradient(135deg, rgba(19,78,74,0.85), rgba(12,35,34,0.92)); border-color: rgba(134,239,172,0.45); }
+  .dir-card.soon { opacity: 0.58; cursor: default; }
+  .dir-card.soon:hover { transform: none; }
+  .dir-icon { font-size: 32px; line-height: 1; }
+  .dir-text strong { display: block; font-family: "Jua", sans-serif; font-weight: 400; font-size: 20px; }
+  .dir-text small { color: rgba(246,237,224,0.78); font-size: 12.5px; }
+  .dir-count { font-family: "Jua", sans-serif; font-size: 18px; color: #ffe08a; white-space: nowrap; }
+
+  .container { max-width: 1280px; margin: 0 auto; padding: 26px 28px 64px; }
+  .empty-state {
+    display: none; text-align: center; padding: 56px 20px;
+    border: 1.5px dashed rgba(230,190,106,0.35); border-radius: 18px; color: rgba(246,237,224,0.8);
+  }
+  .season-block { margin-bottom: 46px; }
   .season-banner {
     display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px;
     margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid rgba(230, 190, 106, 0.38);
   }
+  .season-banner.math-banner { border-bottom-color: rgba(134, 239, 172, 0.48); }
   .season-banner h2 { font-family: "Jua", sans-serif; font-weight: 400; margin: 0; font-size: 26px; color: #ffe08a; }
-  .season-banner span { font-size: 13px; color: rgba(246, 237, 224, 0.68); font-weight: 700; }
+  .season-banner.math-banner h2 { color: #a7f3d0; }
+  .season-banner span { font-size: 13px; color: rgba(246, 237, 224, 0.72); font-weight: 700; }
 
   .unit-shelf { margin-bottom: 34px; }
   .unit-header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
@@ -61,6 +142,7 @@
     display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px;
     padding: 0 10px;
   }
+  .shelf-row.math-row { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
   .wood-plank {
     height: 18px; margin-top: 12px; border-radius: 6px;
     background: linear-gradient(180deg, #6e4a2e 0%, #4d311c 55%, #2f1d10 100%);
@@ -69,6 +151,7 @@
 
   .book-card {
     position: relative; display: flex; flex-direction: column; justify-content: space-between;
+    text-align: left; font-family: inherit;
     min-height: 270px; padding: 14px 14px 14px 22px; border-radius: 6px 12px 12px 6px;
     background: linear-gradient(155deg, var(--spine), #111829);
     border: 1.5px solid rgba(230, 190, 106, 0.35);
@@ -80,9 +163,16 @@
     border: 2px solid #ffe08a; cursor: pointer;
     box-shadow: 0 14px 28px rgba(0,0,0,0.52), 0 0 22px rgba(255, 224, 138, 0.16);
   }
+  .book-card.ready.math-card {
+    border-color: rgba(134, 239, 172, 0.8);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.52), 0 0 22px rgba(134, 239, 172, 0.14);
+  }
   .book-card.ready:hover {
     transform: translateY(-8px) scale(1.02);
     box-shadow: 0 22px 38px rgba(0,0,0,0.65), 0 0 30px rgba(255, 224, 138, 0.32);
+  }
+  .book-card.ready.math-card:hover {
+    box-shadow: 0 22px 38px rgba(0,0,0,0.65), 0 0 30px rgba(134, 239, 172, 0.28);
   }
   .book-card.planned { opacity: 0.62; }
   .book-card.draft { opacity: 0.88; border-style: dashed; border-color: #9ed9fa; }
@@ -95,12 +185,14 @@
   .vol-pill { font-weight: 900; font-size: 12px; color: var(--accent); letter-spacing: 0.06em; }
   .state-pill { font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: rgba(255,255,255,0.12); }
   .state-pill.ready { background: #ffe08a; color: #1b130b; }
+  .state-pill.math-ready { background: #86efac; color: #052e16; }
   .state-pill.draft { background: #38bdf8; color: #0c1f2c; }
 
   .book-cover-img {
     width: 100%; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden;
     border: 2px solid rgba(255, 224, 138, 0.7); margin-bottom: 10px;
   }
+  .book-cover-img.math-cover { aspect-ratio: 16 / 9; border-color: rgba(134, 239, 172, 0.72); }
   .book-cover-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
   .book-placeholder {
@@ -113,10 +205,16 @@
     font-family: "Jua", "Noto Sans KR", sans-serif; font-weight: 400;
     font-size: 17px; line-height: 1.32; color: #fffef9;
   }
+  .book-sub {
+    font-size: 12.5px; color: rgba(246, 237, 224, 0.76); margin-top: 4px; line-height: 1.35;
+  }
   .book-bottom { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 10px; }
   .vid-pill {
     font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
     background: rgba(16, 132, 181, 0.35); border: 1px solid #82dcff; color: #d8f4ff;
+  }
+  .vid-pill.math-pill {
+    background: rgba(22, 163, 74, 0.28); border-color: #86efac; color: #dcfce7;
   }
   .mini-link {
     font-family: inherit; font-size: 11px; font-weight: 800; color: #ffe08a;
@@ -124,6 +222,58 @@
     padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,0.1);
   }
   .mini-link:hover { background: rgba(255,224,138,0.22); }
+
+  /* 풀스크린 수학 코믹 뷰어 모달 */
+  .reader-modal {
+    position: fixed; inset: 0; z-index: 120;
+    background: rgba(15, 10, 7, 0.96);
+    display: none; flex-direction: column; padding: 14px 18px 18px;
+  }
+  .reader-modal.open { display: flex; }
+  .reader-top {
+    max-width: 1360px; width: 100%; margin: 0 auto 10px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .reader-title-wrap strong {
+    display: block; font-family: "Jua", sans-serif; font-weight: 400; font-size: 20px; color: #ffe08a;
+  }
+  .reader-title-wrap span { font-size: 12.5px; color: rgba(246,237,224,0.78); }
+  .reader-actions { display: flex; gap: 8px; align-items: center; }
+  .r-btn {
+    font-family: inherit; font-size: 13px; font-weight: 800;
+    padding: 8px 14px; border-radius: 10px; cursor: pointer; text-decoration: none;
+    border: 1px solid rgba(255,224,138,0.35); background: rgba(255,248,236,0.1); color: #fffdf7;
+  }
+  .r-btn.primary { background: linear-gradient(135deg, #ffe08a, #d4a144); color: #1b130b; border-color: #ffe08a; }
+  .reader-stage {
+    position: relative; flex: 1; min-height: 0; width: 100%; max-width: 1360px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: center; touch-action: pan-y;
+  }
+  .reader-stage img {
+    max-width: 100%; max-height: 76vh; border-radius: 12px;
+    box-shadow: 0 22px 60px rgba(0,0,0,0.72); border: 2px solid rgba(255,224,138,0.38);
+  }
+  .r-nav {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 48px; height: 48px; border-radius: 50%;
+    border: 1.5px solid rgba(255,224,138,0.5); background: rgba(25,17,12,0.82);
+    color: #ffe08a; font-size: 26px; cursor: pointer; display: flex; align-items: center; justify-content: center;
+  }
+  .r-nav.prev { left: 8px; }
+  .r-nav.next { right: 8px; }
+  .r-nav:disabled { opacity: 0.3; cursor: not-allowed; }
+  .reader-foot {
+    margin: 10px auto 0; max-width: 1360px; width: 100%;
+    display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
+  }
+  .dot-btn {
+    width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,224,138,0.35);
+    background: rgba(255,248,236,0.08); color: #f6ede0; font-weight: 800; font-size: 12px; cursor: pointer;
+  }
+  .dot-btn.active { background: #ffe08a; color: #1b130b; border-color: #ffe08a; }
+  .pager-label { font-size: 13px; font-weight: 700; color: rgba(246,237,224,0.82); margin-left: 6px; }
+
+  .hidden { display: none !important; }
 
   @media (max-width: 640px) {
     .hero { padding: 20px 14px 16px; gap: 14px; }
@@ -133,46 +283,309 @@
     .stat-pill { min-width: 0; padding: 8px 6px; }
     .stat-pill strong { font-size: 18px; }
     .stat-pill span { font-size: 10.5px; }
+    .shelf-nav { padding: 10px 14px; gap: 8px; }
+    .search-box { width: 100%; min-width: 0; }
+    .shelf-directory { padding: 0 14px; margin-top: 14px; gap: 10px; }
+    .dir-card { padding: 12px 14px; }
     .container { padding: 18px 12px 44px; }
-    .shelf-row { grid-template-columns: 1fr; padding: 0 2px; gap: 14px; }
+    .shelf-row, .shelf-row.math-row { grid-template-columns: 1fr; padding: 0 2px; gap: 14px; }
     .book-title { font-size: 16px; }
+    .r-nav { width: 38px; height: 38px; font-size: 22px; }
   }
 </style>
 </head>
 <body>
   <header class="hero">
     <div>
-      <span class="hero-badge">2022 개정 초등 4학년 과학 · 대규모 인터랙티브 시리즈</span>
-      <h1>📚 교과서 코믹스 34권 디지털 서재</h1>
-      <p>책을 클릭하면 3D 양장 그림책 · 살아 움직이는 애니메이션 컷 · 인터랙티브 문해력 퀴즈가 바로 열립니다.</p>
+      <span class="hero-badge">2022 개정 초등 교과서 코믹스 · 학년·과목 통합 디지털 서재</span>
+      <h1>📚 무무 학습만화 서재</h1>
+      <p>학년과 과목 책장을 골라 3D 양장 그림책 · 살아 움직이는 애니메이션 컷 · NotebookLM 풀컬러 학습만화를 바로 열어보세요.</p>
     </div>
     <div class="stats">
-      <div class="stat-pill"><strong>19 / 34</strong><span>완성된 전자책</span></div>
+      <div class="stat-pill"><strong>31 / 46</strong><span>완성된 학습만화</span></div>
       <div class="stat-pill"><strong>77편</strong><span>살아 움직이는 컷</span></div>
-      <div class="stat-pill"><strong>8+1단원</strong><span>4학년 전 범위</span></div>
+      <div class="stat-pill"><strong>4학년</strong><span>과학 · 수학 수록</span></div>
     </div>
   </header>
-  <main class="container">
+
+  <nav class="shelf-nav-wrap" aria-label="학년 및 과목 책장 필터">
+    <div class="shelf-nav">
+      <div class="filter-groups">
+        <div class="filter-group" id="gradeFilters">
+          <span class="group-label">학년</span>
+          <button type="button" class="chip active" data-grade-btn="all" onclick="setGrade('all')">전체</button>
+          <button type="button" class="chip" data-grade-btn="4" onclick="setGrade('4')">4학년</button>
+        </div>
+        <div class="filter-group" id="subjectFilters">
+          <span class="group-label">과목</span>
+          <button type="button" class="chip active" data-subject-btn="all" onclick="setSubject('all')">전체</button>
+          <button type="button" class="chip sci" data-subject-btn="science" onclick="setSubject('science')">🔬 과학 (19/34)</button>
+          <button type="button" class="chip math" data-subject-btn="math" onclick="setSubject('math')">🔢 수학 (12/12)</button>
+        </div>
+      </div>
+      <label class="search-box">
+        <span>🔎</span>
+        <input type="search" id="searchInput" placeholder="단원명·제목 검색 (예: 자석, 큰 수, 분수)" oninput="applyFilters()" />
+      </label>
+    </div>
+  </nav>
+
+  <section class="shelf-directory" aria-label="학년·과목 책장 바로가기">
+    <button type="button" class="dir-card sci" onclick="jumpShelf('4', 'science')">
+      <span class="dir-icon">🔬</span>
+      <div class="dir-text">
+        <strong>4학년 · 과학 책장</strong>
+        <small>3D 양장 전자책 · AI 라이브 영상 · 문해력 퀴즈</small>
+      </div>
+      <span class="dir-count">19/34권</span>
+    </button>
+    <button type="button" class="dir-card math" onclick="jumpShelf('4', 'math')">
+      <span class="dir-icon">🔢</span>
+      <div class="dir-text">
+        <strong>4학년 · 수학 책장</strong>
+        <small>NotebookLM 풀컬러 코믹스 · 72p 완간 · PDF</small>
+      </div>
+      <span class="dir-count">12/12권</span>
+    </button>
+  </section>
+
+  <main class="container" id="shelfRoot">
+    <div class="empty-state" id="emptyState">
+      <p style="font-size:18px;font-weight:800;margin:0 0 8px;">조건에 맞는 학습만화가 없어요.</p>
+      <p style="margin:0 0 14px;">학년·과목 필터나 검색어를 초기화해 보세요.</p>
+      <button type="button" class="chip active" onclick="resetFilters()">전체 책장 보기</button>
+    </div>
     
-            <div class="season-block">
+            <div class="season-block" data-grade="4" data-subject="math">
+              <div class="season-banner math-banner">
+                <h2>🔢 4학년 · 4학년 1학기 수학</h2>
+                <span>NotebookLM Studio 코믹스 · 하루·서윤·코미 풀컬러 6p · PDF 지원</span>
+              </div>
+              <section class="unit-shelf" data-grade="4" data-subject="math">
+                <div class="unit-header">
+                  <span class="domain-chip" style="background:#134e4a; border-color:#ffe08a;">NotebookLM 코믹스</span>
+                  <h3>4학년 1학기 전 단원 (6권)</h3>
+                </div>
+                <div class="shelf-row math-row">
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U01')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 1단원 큰 수 만부터 조까지 여는 네 자리 비밀번호 만, 억, 조의 자릿값과 큰 수의 크기를 알아봐요. m1_u01" style="--spine:#134e4a; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-1 · 01</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U01_large_numbers/page_01.jpg" alt="큰 수" loading="lazy" /></div>
+                      <div class="book-title">1. 큰 수</div>
+                      <div class="book-sub">만부터 조까지 여는 네 자리 비밀번호</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U01_large_numbers/M1_U01_large_numbers.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U02')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 2단원 각도 벌어진 정도로 푸는 각도와 도형의 비밀 각도를 재고 어림하며 각의 합과 차를 구해요. m1_u02" style="--spine:#134e4a; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-1 · 02</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U02_angles/page_01.jpg" alt="각도" loading="lazy" /></div>
+                      <div class="book-title">2. 각도</div>
+                      <div class="book-sub">벌어진 정도로 푸는 각도와 도형의 비밀</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U02_angles/M1_U02_angles.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U03')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 3단원 곱셈과 나눗셈 묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈 큰 수의 곱셈과 두 자리 수로 나누는 계산을 해요. m1_u03" style="--spine:#134e4a; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-1 · 03</span>
+                        <span class="state-pill math-ready">QA 통과</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U03_multiply_divide/page_01.jpg" alt="곱셈과 나눗셈" loading="lazy" /></div>
+                      <div class="book-title">3. 곱셈과 나눗셈</div>
+                      <div class="book-sub">묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U03_multiply_divide/M1_U03_multiply_divide.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U04')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 4단원 평면도형의 이동 밀고 뒤집고 돌려 만드는 무늬의 비밀 도형을 밀고 뒤집고 돌려 봐요. m1_u04" style="--spine:#134e4a; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-1 · 04</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U04_movement/page_01.jpg" alt="평면도형의 이동" loading="lazy" /></div>
+                      <div class="book-title">4. 평면도형의 이동</div>
+                      <div class="book-sub">밀고 뒤집고 돌려 만드는 무늬의 비밀</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U04_movement/M1_U04_movement.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U05')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 5단원 막대그래프 속지 않고 읽는 막대그래프 자료를 막대그래프로 나타내고 비교해요. m1_u05" style="--spine:#134e4a; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-1 · 05</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U05_bar_graphs/page_01.jpg" alt="막대그래프" loading="lazy" /></div>
+                      <div class="book-title">5. 막대그래프</div>
+                      <div class="book-sub">속지 않고 읽는 막대그래프</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U05_bar_graphs/M1_U05_bar_graphs.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U06')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 6단원 규칙 찾기 규칙과 균형으로 푸는 비밀 암호 수, 도형, 계산식의 배열에서 규칙을 찾아요. m1_u06" style="--spine:#134e4a; --accent:#ffe08a;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-1 · 06</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U06_patterns/page_01.jpg" alt="규칙 찾기" loading="lazy" /></div>
+                      <div class="book-title">6. 규칙 찾기</div>
+                      <div class="book-sub">규칙과 균형으로 푸는 비밀 암호</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U06_patterns/M1_U06_patterns.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    </div>
+                <div class="wood-plank"></div>
+              </section>
+            </div>
+            
+            <div class="season-block" data-grade="4" data-subject="math">
+              <div class="season-banner math-banner">
+                <h2>🔢 4학년 · 4학년 2학기 수학</h2>
+                <span>NotebookLM Studio 코믹스 · 하루·서윤·코미 풀컬러 6p · PDF 지원</span>
+              </div>
+              <section class="unit-shelf" data-grade="4" data-subject="math">
+                <div class="unit-header">
+                  <span class="domain-chip" style="background:#1e3a5f; border-color:#7dd3fc;">NotebookLM 코믹스</span>
+                  <h3>4학년 2학기 전 단원 (6권)</h3>
+                </div>
+                <div class="shelf-row math-row">
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U01')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 1단원 분수의 덧셈과 뺄셈 분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈 분모가 같은 분수를 더하고 빼요. m2_u01" style="--spine:#1e3a5f; --accent:#7dd3fc;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-2 · 01</span>
+                        <span class="state-pill math-ready">QA 통과</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U01_fractions/page_01.jpg" alt="분수의 덧셈과 뺄셈" loading="lazy" /></div>
+                      <div class="book-title">1. 분수의 덧셈과 뺄셈</div>
+                      <div class="book-sub">분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U01_fractions/M2_U01_fractions.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U02')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 2단원 삼각형 변과 각으로 찾는 삼각형의 진짜 이름 변과 각을 기준으로 삼각형을 분류해요. m2_u02" style="--spine:#1e3a5f; --accent:#7dd3fc;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-2 · 02</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U02_triangles/page_01.jpg" alt="삼각형" loading="lazy" /></div>
+                      <div class="book-title">2. 삼각형</div>
+                      <div class="book-sub">변과 각으로 찾는 삼각형의 진짜 이름</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U02_triangles/M2_U02_triangles.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U03')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 3단원 소수의 덧셈과 뺄셈 소수점 줄 맞추고 빈 자리엔 0! 소수의 자릿값을 알고 소수를 더하고 빼요. m2_u03" style="--spine:#1e3a5f; --accent:#7dd3fc;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-2 · 03</span>
+                        <span class="state-pill math-ready">QA 통과</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U03_decimals/page_01.jpg" alt="소수의 덧셈과 뺄셈" loading="lazy" /></div>
+                      <div class="book-title">3. 소수의 덧셈과 뺄셈</div>
+                      <div class="book-sub">소수점 줄 맞추고 빈 자리엔 0!</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U03_decimals/M2_U03_decimals.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U04')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 4단원 사각형 수직과 평행으로 푸는 사각형 족보 수직과 평행을 살펴 사각형의 성질을 알아봐요. m2_u04" style="--spine:#1e3a5f; --accent:#7dd3fc;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-2 · 04</span>
+                        <span class="state-pill math-ready">QA 통과</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U04_quadrilaterals/page_01.jpg" alt="사각형" loading="lazy" /></div>
+                      <div class="book-title">4. 사각형</div>
+                      <div class="book-sub">수직과 평행으로 푸는 사각형 족보</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U04_quadrilaterals/M2_U04_quadrilaterals.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U05')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 5단원 꺾은선그래프 변화를 한눈에! 꺾은선그래프 탐험 시간에 따라 달라지는 자료를 읽고 나타내요. m2_u05" style="--spine:#1e3a5f; --accent:#7dd3fc;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-2 · 05</span>
+                        <span class="state-pill math-ready">수정 반영</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U05_line_graphs/page_01.jpg" alt="꺾은선그래프" loading="lazy" /></div>
+                      <div class="book-title">5. 꺾은선그래프</div>
+                      <div class="book-sub">변화를 한눈에! 꺾은선그래프 탐험</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U05_line_graphs/M2_U05_line_graphs.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    
+                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U06')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 6단원 다각형 알쏭달쏭 다각형 대모험 다각형과 정다각형, 대각선의 성질을 알아봐요. m2_u06" style="--spine:#1e3a5f; --accent:#7dd3fc;">
+                      <div class="book-spine-edge"></div>
+                      <div class="book-top">
+                        <span class="vol-pill">4-2 · 06</span>
+                        <span class="state-pill math-ready">QA 통과</span>
+                      </div>
+                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U06_polygons/page_01.jpg" alt="다각형" loading="lazy" /></div>
+                      <div class="book-title">6. 다각형</div>
+                      <div class="book-sub">알쏭달쏭 다각형 대모험</div>
+                      <div class="book-bottom">
+                        <span class="vid-pill math-pill">📘 6페이지</span>
+                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U06_polygons/M2_U06_polygons.pdf','_blank','noopener')">🖨️ PDF</button>
+                      </div>
+                    </button>
+                    </div>
+                <div class="wood-plank"></div>
+              </section>
+            </div>
+            
+    
+            <div class="season-block" data-grade="4" data-subject="science">
               <div class="season-banner">
-                <h2>SEASON 1 · 4학년 1학기</h2>
-                <span>2022 개정 초등학교 4학년 과학</span>
+                <h2>🔬 4학년 · 4학년 1학기 과학</h2>
+                <span>3D 양장 전자책 + AI 영상 · 2022 개정 초등학교 4학년 과학</span>
               </div>
               
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#1f3a68; border-color:#e8be66;">운동과 에너지</span>
                     <h3>1. 자석의 이용</h3>
                   </div>
                   <div class="shelf-row">
-                        <a class="book-card ready" href="episodes/S1_U1_EP01_magnet/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                        <a class="book-card ready" href="episodes/S1_U1_EP01_magnet/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 자석의 이용 운동과 에너지 s1_u1_ep01 철만 쏙쏙! 보이지 않는 자석의 손" style="--spine:#1f3a68; --accent:#e8be66;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP01</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U1_EP01_magnet/ebook/assets/cover_art.png" alt="철만 쏙쏙! 보이지 않는 자석의 손" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP01_magnet/ebook/assets/cover_art.png" alt="철만 쏙쏙! 보이지 않는 자석의 손" loading="lazy" /></div>
                           <div class="book-title">철만 쏙쏙! 보이지 않는 자석의 손</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 5편</span>
@@ -180,13 +593,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U1_EP02_poles/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                        <a class="book-card ready" href="episodes/S1_U1_EP02_poles/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 자석의 이용 운동과 에너지 s1_u1_ep02 가장 센 힘은 끝부분! 자석의 극 비밀" style="--spine:#1f3a68; --accent:#e8be66;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP02</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U1_EP02_poles/ebook/assets/cover_art.png" alt="가장 센 힘은 끝부분! 자석의 극 비밀" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP02_poles/ebook/assets/cover_art.png" alt="가장 센 힘은 끝부분! 자석의 극 비밀" loading="lazy" /></div>
                           <div class="book-title">가장 센 힘은 끝부분! 자석의 극 비밀</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -194,13 +607,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U1_EP03_attract_repel/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                        <a class="book-card ready" href="episodes/S1_U1_EP03_attract_repel/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 자석의 이용 운동과 에너지 s1_u1_ep03 밀고 당기는 마법! n극과 s극 대결" style="--spine:#1f3a68; --accent:#e8be66;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP03</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U1_EP03_attract_repel/ebook/assets/cover_art.png" alt="밀고 당기는 마법! N극과 S극 대결" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP03_attract_repel/ebook/assets/cover_art.png" alt="밀고 당기는 마법! N극과 S극 대결" loading="lazy" /></div>
                           <div class="book-title">밀고 당기는 마법! N극과 S극 대결</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -208,13 +621,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U1_EP04_compass/ebook/index.html" style="--spine:#1f3a68; --accent:#e8be66;">
+                        <a class="book-card ready" href="episodes/S1_U1_EP04_compass/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 자석의 이용 운동과 에너지 s1_u1_ep04 길을 잃었어! 나침반과 생활 속 자석 발명" style="--spine:#1f3a68; --accent:#e8be66;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP04</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U1_EP04_compass/ebook/assets/cover_art.png" alt="길을 잃었어! 나침반과 생활 속 자석 발명" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U1_EP04_compass/ebook/assets/cover_art.png" alt="길을 잃었어! 나침반과 생활 속 자석 발명" loading="lazy" /></div>
                           <div class="book-title">길을 잃었어! 나침반과 생활 속 자석 발명</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -225,19 +638,19 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#15536b; border-color:#7be0ff;">물질</span>
                     <h3>2. 물의 상태 변화</h3>
                   </div>
                   <div class="shelf-row">
-                        <a class="book-card ready" href="episodes/S1_U2_EP05_water_states/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                        <a class="book-card ready" href="episodes/S1_U2_EP05_water_states/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 물의 상태 변화 물질 s1_u2_ep05 얼음·물·수증기! 물방울의 3단 변신" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP05</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U2_EP05_water_states/ebook/assets/cover_art.png" alt="얼음·물·수증기! 물방울의 3단 변신" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP05_water_states/ebook/assets/cover_art.png" alt="얼음·물·수증기! 물방울의 3단 변신" loading="lazy" /></div>
                           <div class="book-title">얼음·물·수증기! 물방울의 3단 변신</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -245,13 +658,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U2_EP06_freeze_melt/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                        <a class="book-card ready" href="episodes/S1_U2_EP06_freeze_melt/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 물의 상태 변화 물질 s1_u2_ep06 냉동실 페트병 폭발 사건! 얼 때와 녹을 때" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP06</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U2_EP06_freeze_melt/ebook/assets/cover_art.png" alt="냉동실 페트병 폭발 사건! 얼 때와 녹을 때" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP06_freeze_melt/ebook/assets/cover_art.png" alt="냉동실 페트병 폭발 사건! 얼 때와 녹을 때" loading="lazy" /></div>
                           <div class="book-title">냉동실 페트병 폭발 사건! 얼 때와 녹을 때</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -259,13 +672,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U2_EP07_evaporate_boil/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                        <a class="book-card ready" href="episodes/S1_U2_EP07_evaporate_boil/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 물의 상태 변화 물질 s1_u2_ep07 사라진 웅덩이의 비밀! 증발 vs 끓음" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP07</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U2_EP07_evaporate_boil/ebook/assets/cover_art.png" alt="사라진 웅덩이의 비밀! 증발 vs 끓음" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP07_evaporate_boil/ebook/assets/cover_art.png" alt="사라진 웅덩이의 비밀! 증발 vs 끓음" loading="lazy" /></div>
                           <div class="book-title">사라진 웅덩이의 비밀! 증발 vs 끓음</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -273,13 +686,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U2_EP08_condensation/ebook/index.html" style="--spine:#15536b; --accent:#7be0ff;">
+                        <a class="book-card ready" href="episodes/S1_U2_EP08_condensation/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 물의 상태 변화 물질 s1_u2_ep08 무인도에서 물 만들기! 응결과 물의 소중함" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP08</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U2_EP08_condensation/ebook/assets/cover_art.png" alt="무인도에서 물 만들기! 응결과 물의 소중함" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U2_EP08_condensation/ebook/assets/cover_art.png" alt="무인도에서 물 만들기! 응결과 물의 소중함" loading="lazy" /></div>
                           <div class="book-title">무인도에서 물 만들기! 응결과 물의 소중함</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -290,19 +703,19 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#3a2c60; border-color:#f4b96a;">지구와 우주</span>
                     <h3>3. 땅의 변화</h3>
                   </div>
                   <div class="shelf-row">
-                        <a class="book-card ready" href="episodes/S1_U3_EP09_river_landforms/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S1_U3_EP09_river_landforms/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 땅의 변화 지구와 우주 s1_u3_ep09 강물이 조각한 지구! 침식·운반·퇴적" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP09</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U3_EP09_river_landforms/ebook/assets/cover_art.png" alt="강물이 조각한 지구! 침식·운반·퇴적" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U3_EP09_river_landforms/ebook/assets/cover_art.png" alt="강물이 조각한 지구! 침식·운반·퇴적" loading="lazy" /></div>
                           <div class="book-title">강물이 조각한 지구! 침식·운반·퇴적</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -310,13 +723,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U3_EP10_volcano/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S1_U3_EP10_volcano/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 땅의 변화 지구와 우주 s1_u3_ep10 부글부글 마그마 대폭발! 화산과 화성암" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP10</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U3_EP10_volcano/ebook/assets/cover_art.png" alt="부글부글 마그마 대폭발! 화산과 화성암" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U3_EP10_volcano/ebook/assets/cover_art.png" alt="부글부글 마그마 대폭발! 화산과 화성암" loading="lazy" /></div>
                           <div class="book-title">부글부글 마그마 대폭발! 화산과 화성암</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -324,13 +737,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U3_EP11_earthquake/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S1_U3_EP11_earthquake/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 땅의 변화 지구와 우주 s1_u3_ep11 땅이 흔들린다! 지진의 원리와 안전 대피" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP11</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U3_EP11_earthquake/ebook/assets/cover_art.png" alt="땅이 흔들린다! 지진의 원리와 안전 대피" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U3_EP11_earthquake/ebook/assets/cover_art.png" alt="땅이 흔들린다! 지진의 원리와 안전 대피" loading="lazy" /></div>
                           <div class="book-title">땅이 흔들린다! 지진의 원리와 안전 대피</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -338,13 +751,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U3_EP12_living_with_earth/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S1_U3_EP12_living_with_earth/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 땅의 변화 지구와 우주 s1_u3_ep12 위험하지만 고마운 땅! 화산·지진과 공존하기" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP12</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U3_EP12_living_with_earth/ebook/assets/cover_art.png" alt="위험하지만 고마운 땅! 화산·지진과 공존하기" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U3_EP12_living_with_earth/ebook/assets/cover_art.png" alt="위험하지만 고마운 땅! 화산·지진과 공존하기" loading="lazy" /></div>
                           <div class="book-title">위험하지만 고마운 땅! 화산·지진과 공존하기</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -355,19 +768,19 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#1d5543; border-color:#8de6be;">생명</span>
                     <h3>4. 다양한 생물과 우리 생활</h3>
                   </div>
                   <div class="shelf-row">
-                        <a class="book-card ready" href="episodes/S1_U4_EP13_fungi/ebook/index.html" style="--spine:#1d5543; --accent:#8de6be;">
+                        <a class="book-card ready" href="episodes/S1_U4_EP13_fungi/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 다양한 생물과 우리 생활 생명 s1_u4_ep13 식물이 아니라고? 버섯과 곰팡이의 정체" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP13</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U4_EP13_fungi/ebook/assets/cover_art.png" alt="식물이 아니라고? 버섯과 곰팡이의 정체" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U4_EP13_fungi/ebook/assets/cover_art.png" alt="식물이 아니라고? 버섯과 곰팡이의 정체" loading="lazy" /></div>
                           <div class="book-title">식물이 아니라고? 버섯과 곰팡이의 정체</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -375,13 +788,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U4_EP14_protists/ebook/index.html" style="--spine:#1d5543; --accent:#8de6be;">
+                        <a class="book-card ready" href="episodes/S1_U4_EP14_protists/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 다양한 생물과 우리 생활 생명 s1_u4_ep14 물방울 속 작은 우주! 해캄과 짚신벌레" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP14</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U4_EP14_protists/ebook/assets/cover_art.png" alt="물방울 속 작은 우주! 해캄과 짚신벌레" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U4_EP14_protists/ebook/assets/cover_art.png" alt="물방울 속 작은 우주! 해캄과 짚신벌레" loading="lazy" /></div>
                           <div class="book-title">물방울 속 작은 우주! 해캄과 짚신벌레</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -389,13 +802,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U4_EP15_bacteria/ebook/index.html" style="--spine:#1d5543; --accent:#8de6be;">
+                        <a class="book-card ready" href="episodes/S1_U4_EP15_bacteria/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 다양한 생물과 우리 생활 생명 s1_u4_ep15 눈에 안 보이는 초능력자! 세균의 두 얼굴" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP15</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U4_EP15_bacteria/ebook/assets/cover_art.png" alt="눈에 안 보이는 초능력자! 세균의 두 얼굴" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U4_EP15_bacteria/ebook/assets/cover_art.png" alt="눈에 안 보이는 초능력자! 세균의 두 얼굴" loading="lazy" /></div>
                           <div class="book-title">눈에 안 보이는 초능력자! 세균의 두 얼굴</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -403,13 +816,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S1_U4_EP16_biotech/ebook/index.html" style="--spine:#1d5543; --accent:#8de6be;">
+                        <a class="book-card ready" href="episodes/S1_U4_EP16_biotech/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 1학기 다양한 생물과 우리 생활 생명 s1_u4_ep16 미생물이 만드는 미래! 첨단 생명과학" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP16</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S1_U4_EP16_biotech/ebook/assets/cover_art.png" alt="미생물이 만드는 미래! 첨단 생명과학" /></div>
+                          <div class="book-cover-img"><img src="episodes/S1_U4_EP16_biotech/ebook/assets/cover_art.png" alt="미생물이 만드는 미래! 첨단 생명과학" loading="lazy" /></div>
                           <div class="book-title">미생물이 만드는 미래! 첨단 생명과학</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -422,25 +835,25 @@
                 
             </div>
             
-            <div class="season-block">
+            <div class="season-block" data-grade="4" data-subject="science">
               <div class="season-banner">
-                <h2>SEASON 2 · 4학년 2학기</h2>
-                <span>2022 개정 초등학교 4학년 과학</span>
+                <h2>🔬 4학년 · 4학년 2학기 과학</h2>
+                <span>3D 양장 전자책 + AI 영상 · 2022 개정 초등학교 4학년 과학</span>
               </div>
               
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#3a2c60; border-color:#f4b96a;">지구와 우주</span>
                     <h3>1. 밤하늘 관찰</h3>
                   </div>
                   <div class="shelf-row">
-                        <a class="book-card ready" href="episodes/S2_U1_EP17_moon_phases/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S2_U1_EP17_moon_phases/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 밤하늘 관찰 지구와 우주 s2_u1_ep17 달토끼는 어디에? 달의 표면과 모양 변화" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP17</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S2_U1_EP17_moon_phases/ebook/assets/cover_art.png" alt="달토끼는 어디에? 달의 표면과 모양 변화" /></div>
+                          <div class="book-cover-img"><img src="episodes/S2_U1_EP17_moon_phases/ebook/assets/cover_art.png" alt="달토끼는 어디에? 달의 표면과 모양 변화" loading="lazy" /></div>
                           <div class="book-title">달토끼는 어디에? 달의 표면과 모양 변화</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -448,13 +861,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S2_U1_EP18_solar_system/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S2_U1_EP18_solar_system/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 밤하늘 관찰 지구와 우주 s2_u1_ep18 태양계 행성 대탐험! 수금지화목토천해" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP18</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S2_U1_EP18_solar_system/ebook/assets/cover_art.png" alt="태양계 행성 대탐험! 수금지화목토천해" /></div>
+                          <div class="book-cover-img"><img src="episodes/S2_U1_EP18_solar_system/ebook/assets/cover_art.png" alt="태양계 행성 대탐험! 수금지화목토천해" loading="lazy" /></div>
                           <div class="book-title">태양계 행성 대탐험! 수금지화목토천해</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -462,13 +875,13 @@
                           </div>
                         </a>
                         
-                        <a class="book-card ready" href="episodes/S2_U1_EP19_constellations/ebook/index.html" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <a class="book-card ready" href="episodes/S2_U1_EP19_constellations/ebook/index.html" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 밤하늘 관찰 지구와 우주 s2_u1_ep19 별을 이으면 이야기가! 별과 별자리" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP19</span>
                             <span class="state-pill ready">읽기 가능</span>
                           </div>
-                          <div class="book-cover-img"><img src="episodes/S2_U1_EP19_constellations/ebook/assets/cover_art.png" alt="별을 이으면 이야기가! 별과 별자리" /></div>
+                          <div class="book-cover-img"><img src="episodes/S2_U1_EP19_constellations/ebook/assets/cover_art.png" alt="별을 이으면 이야기가! 별과 별자리" loading="lazy" /></div>
                           <div class="book-title">별을 이으면 이야기가! 별과 별자리</div>
                           <div class="book-bottom">
                             <span class="vid-pill">🎬 라이브 컷 4편</span>
@@ -476,11 +889,11 @@
                           </div>
                         </a>
                         
-                        <div class="book-card planned" style="--spine:#3a2c60; --accent:#f4b96a;">
+                        <div class="book-card draft" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 밤하늘 관찰 지구와 우주 s2_u1_ep20 밤하늘의 나침반! 북극성 찾기 대작전" style="--spine:#3a2c60; --accent:#f4b96a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP20</span>
-                            <span class="state-pill planned">제작 예정</span>
+                            <span class="state-pill draft">대본 준비됨</span>
                           </div>
                           <div class="book-placeholder">
                             <span>📖</span>
@@ -492,13 +905,13 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#1d5543; border-color:#8de6be;">생명</span>
                     <h3>2. 생물과 환경</h3>
                   </div>
                   <div class="shelf-row">
-                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 생물과 환경 생명 s2_u2_ep21 숲속은 거대한 팀워크! 생태계 구성 요소" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP21</span>
@@ -511,7 +924,7 @@
                           <div class="book-title">숲속은 거대한 팀워크! 생태계 구성 요소</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 생물과 환경 생명 s2_u2_ep22 먹고 먹히는 연결망! 먹이사슬과 먹이그물" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP22</span>
@@ -524,7 +937,7 @@
                           <div class="book-title">먹고 먹히는 연결망! 먹이사슬과 먹이그물</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 생물과 환경 생명 s2_u2_ep23 사막 여우와 북극 여우! 환경과 생물의 적응" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP23</span>
@@ -537,7 +950,7 @@
                           <div class="book-title">사막 여우와 북극 여우! 환경과 생물의 적응</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#1d5543; --accent:#8de6be;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 생물과 환경 생명 s2_u2_ep24 생태계 sos! 환경 오염과 생물 보전" style="--spine:#1d5543; --accent:#8de6be;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP24</span>
@@ -553,13 +966,13 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#15536b; border-color:#7be0ff;">물질</span>
                     <h3>3. 여러 가지 기체</h3>
                   </div>
                   <div class="shelf-row">
-                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 여러 가지 기체 물질 s2_u3_ep25 불을 키우는 산소 vs 불을 끄는 이산화탄소" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP25</span>
@@ -572,7 +985,7 @@
                           <div class="book-title">불을 키우는 산소 vs 불을 끄는 이산화탄소</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 여러 가지 기체 물질 s2_u3_ep26 찌그러진 탁구공 부활! 온도와 기체 부피" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP26</span>
@@ -585,7 +998,7 @@
                           <div class="book-title">찌그러진 탁구공 부활! 온도와 기체 부피</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 여러 가지 기체 물질 s2_u3_ep27 주사기 속 투명 스프링! 압력과 기체 부피" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP27</span>
@@ -598,7 +1011,7 @@
                           <div class="book-title">주사기 속 투명 스프링! 압력과 기체 부피</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#15536b; --accent:#7be0ff;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 여러 가지 기체 물질 s2_u3_ep28 공기 속 숨은 히어로들! 생활 속 기체 활용" style="--spine:#15536b; --accent:#7be0ff;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP28</span>
@@ -614,13 +1027,13 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#5c3138; border-color:#ffb38a;">과학과 사회</span>
                     <h3>4. 기후변화와 우리 생활</h3>
                   </div>
                   <div class="shelf-row">
-                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 기후변화와 우리 생활 과학과 사회 s2_u4_ep29 녹아내리는 빙하! 북극곰의 구조 신호" style="--spine:#5c3138; --accent:#ffb38a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP29</span>
@@ -633,7 +1046,7 @@
                           <div class="book-title">녹아내리는 빙하! 북극곰의 구조 신호</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 기후변화와 우리 생활 과학과 사회 s2_u4_ep30 지구를 덮은 이불! 인간 활동과 온실가스" style="--spine:#5c3138; --accent:#ffb38a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP30</span>
@@ -646,7 +1059,7 @@
                           <div class="book-title">지구를 덮은 이불! 인간 활동과 온실가스</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 기후변화와 우리 생활 과학과 사회 s2_u4_ep31 바다가 높아진다! 해수면 상승과 우리 생활" style="--spine:#5c3138; --accent:#ffb38a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP31</span>
@@ -659,7 +1072,7 @@
                           <div class="book-title">바다가 높아진다! 해수면 상승과 우리 생활</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 기후변화와 우리 생활 과학과 사회 s2_u4_ep32 푸른지구 지킴이 출동! 탄소 중립 실천 미션" style="--spine:#5c3138; --accent:#ffb38a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">EP32</span>
@@ -675,13 +1088,13 @@
                   <div class="wood-plank"></div>
                 </section>
                 
-                <section class="unit-shelf">
+                <section class="unit-shelf" data-grade="4" data-subject="science">
                   <div class="unit-header">
                     <span class="domain-chip" style="background:#5c3138; border-color:#ffb38a;">과학과 사회</span>
                     <h3>5. [보완] 감염병과 건강한 생활</h3>
                   </div>
                   <div class="shelf-row">
-                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 [보완] 감염병과 건강한 생활 과학과 사회 s2_sp01 침입자 경보! 감염병은 어떻게 퍼질까?" style="--spine:#5c3138; --accent:#ffb38a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">SP01</span>
@@ -694,7 +1107,7 @@
                           <div class="book-title">침입자 경보! 감염병은 어떻게 퍼질까?</div>
                         </div>
                         
-                        <div class="book-card planned" style="--spine:#5c3138; --accent:#ffb38a;">
+                        <div class="book-card planned" data-grade="4" data-subject="science" data-search="4학년 과학 4학년 2학기 [보완] 감염병과 건강한 생활 과학과 사회 s2_sp02 철벽 방어 작전! 손 씻기와 건강한 습관" style="--spine:#5c3138; --accent:#ffb38a;">
                           <div class="book-spine-edge"></div>
                           <div class="book-top">
                             <span class="vol-pill">SP02</span>
@@ -713,5 +1126,188 @@
             </div>
             
   </main>
+
+  <!-- 풀스크린 수학 코믹 뷰어 -->
+  <div class="reader-modal" id="mathModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-top">
+      <div class="reader-title-wrap">
+        <strong id="readerTitle"></strong>
+        <span id="readerSub"></span>
+      </div>
+      <div class="reader-actions">
+        <a id="readerPdf" class="r-btn" target="_blank" rel="noopener">🖨️ PDF 열기</a>
+        <button type="button" class="r-btn primary" onclick="closeMathReader()">닫기 (Esc)</button>
+      </div>
+    </div>
+    <div class="reader-stage" id="readerStage">
+      <button type="button" class="r-nav prev" id="prevBtn" onclick="stepMath(-1)" aria-label="이전 페이지">‹</button>
+      <img id="readerImg" src="" alt="수학 학습만화 페이지" />
+      <button type="button" class="r-nav next" id="nextBtn" onclick="stepMath(1)" aria-label="다음 페이지">›</button>
+    </div>
+    <div class="reader-foot" id="readerFoot"></div>
+  </div>
+
+<script>
+  const MATH_BOOKS = [{"id": "M1_U01", "mumuId": "large-numbers", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "01", "title": "큰 수", "comicTitle": "만부터 조까지 여는 네 자리 비밀번호", "summary": "만, 억, 조의 자릿값과 큰 수의 크기를 알아봐요.", "pages": ["math_g4/comics/M1_U01_large_numbers/page_01.jpg", "math_g4/comics/M1_U01_large_numbers/page_02.jpg", "math_g4/comics/M1_U01_large_numbers/page_03.jpg", "math_g4/comics/M1_U01_large_numbers/page_04.jpg", "math_g4/comics/M1_U01_large_numbers/page_05.jpg", "math_g4/comics/M1_U01_large_numbers/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U01_large_numbers/M1_U01_large_numbers.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U02", "mumuId": "angles", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "02", "title": "각도", "comicTitle": "벌어진 정도로 푸는 각도와 도형의 비밀", "summary": "각도를 재고 어림하며 각의 합과 차를 구해요.", "pages": ["math_g4/comics/M1_U02_angles/page_01.jpg", "math_g4/comics/M1_U02_angles/page_02.jpg", "math_g4/comics/M1_U02_angles/page_03.jpg", "math_g4/comics/M1_U02_angles/page_04.jpg", "math_g4/comics/M1_U02_angles/page_05.jpg", "math_g4/comics/M1_U02_angles/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U02_angles/M1_U02_angles.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U03", "mumuId": "multiply-divide", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "03", "title": "곱셈과 나눗셈", "comicTitle": "묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈", "summary": "큰 수의 곱셈과 두 자리 수로 나누는 계산을 해요.", "pages": ["math_g4/comics/M1_U03_multiply_divide/page_01.jpg", "math_g4/comics/M1_U03_multiply_divide/page_02.jpg", "math_g4/comics/M1_U03_multiply_divide/page_03.jpg", "math_g4/comics/M1_U03_multiply_divide/page_04.jpg", "math_g4/comics/M1_U03_multiply_divide/page_05.jpg", "math_g4/comics/M1_U03_multiply_divide/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U03_multiply_divide/M1_U03_multiply_divide.pdf", "qaBadge": "QA 통과"}, {"id": "M1_U04", "mumuId": "movement", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "04", "title": "평면도형의 이동", "comicTitle": "밀고 뒤집고 돌려 만드는 무늬의 비밀", "summary": "도형을 밀고 뒤집고 돌려 봐요.", "pages": ["math_g4/comics/M1_U04_movement/page_01.jpg", "math_g4/comics/M1_U04_movement/page_02.jpg", "math_g4/comics/M1_U04_movement/page_03.jpg", "math_g4/comics/M1_U04_movement/page_04.jpg", "math_g4/comics/M1_U04_movement/page_05.jpg", "math_g4/comics/M1_U04_movement/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U04_movement/M1_U04_movement.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U05", "mumuId": "bar-graphs", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "05", "title": "막대그래프", "comicTitle": "속지 않고 읽는 막대그래프", "summary": "자료를 막대그래프로 나타내고 비교해요.", "pages": ["math_g4/comics/M1_U05_bar_graphs/page_01.jpg", "math_g4/comics/M1_U05_bar_graphs/page_02.jpg", "math_g4/comics/M1_U05_bar_graphs/page_03.jpg", "math_g4/comics/M1_U05_bar_graphs/page_04.jpg", "math_g4/comics/M1_U05_bar_graphs/page_05.jpg", "math_g4/comics/M1_U05_bar_graphs/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U05_bar_graphs/M1_U05_bar_graphs.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U06", "mumuId": "patterns", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "06", "title": "규칙 찾기", "comicTitle": "규칙과 균형으로 푸는 비밀 암호", "summary": "수, 도형, 계산식의 배열에서 규칙을 찾아요.", "pages": ["math_g4/comics/M1_U06_patterns/page_01.jpg", "math_g4/comics/M1_U06_patterns/page_02.jpg", "math_g4/comics/M1_U06_patterns/page_03.jpg", "math_g4/comics/M1_U06_patterns/page_04.jpg", "math_g4/comics/M1_U06_patterns/page_05.jpg", "math_g4/comics/M1_U06_patterns/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U06_patterns/M1_U06_patterns.pdf", "qaBadge": "수정 반영"}, {"id": "M2_U01", "mumuId": "fractions", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "01", "title": "분수의 덧셈과 뺄셈", "comicTitle": "분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈", "summary": "분모가 같은 분수를 더하고 빼요.", "pages": ["math_g4/comics/M2_U01_fractions/page_01.jpg", "math_g4/comics/M2_U01_fractions/page_02.jpg", "math_g4/comics/M2_U01_fractions/page_03.jpg", "math_g4/comics/M2_U01_fractions/page_04.jpg", "math_g4/comics/M2_U01_fractions/page_05.jpg", "math_g4/comics/M2_U01_fractions/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U01_fractions/M2_U01_fractions.pdf", "qaBadge": "QA 통과"}, {"id": "M2_U02", "mumuId": "triangles", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "02", "title": "삼각형", "comicTitle": "변과 각으로 찾는 삼각형의 진짜 이름", "summary": "변과 각을 기준으로 삼각형을 분류해요.", "pages": ["math_g4/comics/M2_U02_triangles/page_01.jpg", "math_g4/comics/M2_U02_triangles/page_02.jpg", "math_g4/comics/M2_U02_triangles/page_03.jpg", "math_g4/comics/M2_U02_triangles/page_04.jpg", "math_g4/comics/M2_U02_triangles/page_05.jpg", "math_g4/comics/M2_U02_triangles/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U02_triangles/M2_U02_triangles.pdf", "qaBadge": "수정 반영"}, {"id": "M2_U03", "mumuId": "decimals", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "03", "title": "소수의 덧셈과 뺄셈", "comicTitle": "소수점 줄 맞추고 빈 자리엔 0!", "summary": "소수의 자릿값을 알고 소수를 더하고 빼요.", "pages": ["math_g4/comics/M2_U03_decimals/page_01.jpg", "math_g4/comics/M2_U03_decimals/page_02.jpg", "math_g4/comics/M2_U03_decimals/page_03.jpg", "math_g4/comics/M2_U03_decimals/page_04.jpg", "math_g4/comics/M2_U03_decimals/page_05.jpg", "math_g4/comics/M2_U03_decimals/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U03_decimals/M2_U03_decimals.pdf", "qaBadge": "QA 통과"}, {"id": "M2_U04", "mumuId": "quadrilaterals", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "04", "title": "사각형", "comicTitle": "수직과 평행으로 푸는 사각형 족보", "summary": "수직과 평행을 살펴 사각형의 성질을 알아봐요.", "pages": ["math_g4/comics/M2_U04_quadrilaterals/page_01.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_02.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_03.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_04.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_05.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U04_quadrilaterals/M2_U04_quadrilaterals.pdf", "qaBadge": "QA 통과"}, {"id": "M2_U05", "mumuId": "line-graphs", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "05", "title": "꺾은선그래프", "comicTitle": "변화를 한눈에! 꺾은선그래프 탐험", "summary": "시간에 따라 달라지는 자료를 읽고 나타내요.", "pages": ["math_g4/comics/M2_U05_line_graphs/page_01.jpg", "math_g4/comics/M2_U05_line_graphs/page_02.jpg", "math_g4/comics/M2_U05_line_graphs/page_03.jpg", "math_g4/comics/M2_U05_line_graphs/page_04.jpg", "math_g4/comics/M2_U05_line_graphs/page_05.jpg", "math_g4/comics/M2_U05_line_graphs/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U05_line_graphs/M2_U05_line_graphs.pdf", "qaBadge": "수정 반영"}, {"id": "M2_U06", "mumuId": "polygons", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "06", "title": "다각형", "comicTitle": "알쏭달쏭 다각형 대모험", "summary": "다각형과 정다각형, 대각선의 성질을 알아봐요.", "pages": ["math_g4/comics/M2_U06_polygons/page_01.jpg", "math_g4/comics/M2_U06_polygons/page_02.jpg", "math_g4/comics/M2_U06_polygons/page_03.jpg", "math_g4/comics/M2_U06_polygons/page_04.jpg", "math_g4/comics/M2_U06_polygons/page_05.jpg", "math_g4/comics/M2_U06_polygons/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U06_polygons/M2_U06_polygons.pdf", "qaBadge": "QA 통과"}];
+  let curGrade = 'all';
+  let curSubject = 'all';
+  let curBook = null;
+  let curPage = 0;
+
+  function syncUrl() {
+    const params = new URLSearchParams(window.location.search);
+    if (curGrade === 'all') params.delete('grade'); else params.set('grade', curGrade);
+    if (curSubject === 'all') params.delete('subject'); else params.set('subject', curSubject);
+    if (!curBook) params.delete('book'); else params.set('book', curBook.id);
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }
+
+  function setGrade(g) {
+    curGrade = g;
+    document.querySelectorAll('[data-grade-btn]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.gradeBtn === g);
+    });
+    applyFilters();
+    syncUrl();
+  }
+
+  function setSubject(s) {
+    curSubject = s;
+    document.querySelectorAll('[data-subject-btn]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.subjectBtn === s);
+    });
+    applyFilters();
+    syncUrl();
+  }
+
+  function jumpShelf(g, s) {
+    curGrade = g;
+    curSubject = s;
+    document.querySelectorAll('[data-grade-btn]').forEach(btn => btn.classList.toggle('active', btn.dataset.gradeBtn === g));
+    document.querySelectorAll('[data-subject-btn]').forEach(btn => btn.classList.toggle('active', btn.dataset.subjectBtn === s));
+    applyFilters();
+    syncUrl();
+    document.getElementById('shelfRoot').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function resetFilters() {
+    document.getElementById('searchInput').value = '';
+    setGrade('all');
+    setSubject('all');
+  }
+
+  function applyFilters() {
+    const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    let visibleCards = 0;
+
+    document.querySelectorAll('.book-card').forEach(card => {
+      const matchGrade = curGrade === 'all' || card.dataset.grade === curGrade;
+      const matchSubject = curSubject === 'all' || card.dataset.subject === curSubject;
+      const matchQuery = !q || (card.dataset.search || '').includes(q);
+      const show = matchGrade && matchSubject && matchQuery;
+      card.classList.toggle('hidden', !show);
+      if (show) visibleCards++;
+    });
+
+    document.querySelectorAll('.unit-shelf').forEach(unit => {
+      const hasVisible = !!unit.querySelector('.book-card:not(.hidden)');
+      unit.classList.toggle('hidden', !hasVisible);
+    });
+
+    document.querySelectorAll('.season-block').forEach(season => {
+      const hasVisible = !!season.querySelector('.unit-shelf:not(.hidden)');
+      season.classList.toggle('hidden', !hasVisible);
+    });
+
+    document.getElementById('emptyState').style.display = visibleCards === 0 ? 'block' : 'none';
+  }
+
+  function openMathReader(bookIdOrSlug) {
+    const found = MATH_BOOKS.find(b => b.id === bookIdOrSlug || b.mumuId === bookIdOrSlug);
+    if (!found) return;
+    curBook = found;
+    curPage = 0;
+    document.getElementById('readerTitle').textContent = `${found.grade} ${found.semester} · ${parseInt(found.unitNo, 10)}단원 ${found.title}`;
+    document.getElementById('readerSub').textContent = `${found.comicTitle} (${found.qaBadge})`;
+    const pdfEl = document.getElementById('readerPdf');
+    if (found.pdfUrl) {
+      pdfEl.href = found.pdfUrl;
+      pdfEl.style.display = 'inline-block';
+    } else {
+      pdfEl.style.display = 'none';
+    }
+    updateMathPage();
+    document.getElementById('mathModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    syncUrl();
+  }
+
+  function updateMathPage() {
+    if (!curBook) return;
+    const total = curBook.pages.length;
+    document.getElementById('readerImg').src = curBook.pages[curPage];
+    document.getElementById('prevBtn').disabled = curPage <= 0;
+    document.getElementById('nextBtn').disabled = curPage >= total - 1;
+    // 다음 페이지 미리 불러오기
+    if (curPage + 1 < total) {
+      const pre = new Image();
+      pre.src = curBook.pages[curPage + 1];
+    }
+    const dots = curBook.pages.map((_, idx) =>
+      `<button type="button" class="dot-btn ${idx === curPage ? 'active' : ''}" onclick="goMathPage(${idx})">${idx + 1}</button>`
+    ).join('');
+    document.getElementById('readerFoot').innerHTML = `${dots}<span class="pager-label">${curPage + 1} / ${total} 페이지 (←/→ 키 · 스와이프)</span>`;
+  }
+
+  function goMathPage(idx) {
+    if (!curBook) return;
+    curPage = Math.max(0, Math.min(curBook.pages.length - 1, idx));
+    updateMathPage();
+  }
+
+  function stepMath(delta) { goMathPage(curPage + delta); }
+
+  function closeMathReader() {
+    document.getElementById('mathModal').classList.remove('open');
+    document.body.style.overflow = '';
+    curBook = null;
+    syncUrl();
+  }
+
+  document.addEventListener('keydown', e => {
+    if (!document.getElementById('mathModal').classList.contains('open')) return;
+    if (e.key === 'ArrowRight') stepMath(1);
+    else if (e.key === 'ArrowLeft') stepMath(-1);
+    else if (e.key === 'Escape') closeMathReader();
+  });
+
+  // 모바일 터치 스와이프 지원
+  let touchStartX = null;
+  const stage = document.getElementById('readerStage');
+  stage.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+  stage.addEventListener('touchend', e => {
+    if (touchStartX === null) return;
+    const dx = e.changedTouches[0].screenX - touchStartX;
+    if (dx < -45) stepMath(1);
+    else if (dx > 45) stepMath(-1);
+    touchStartX = null;
+  }, { passive: true });
+
+  // URL 파라미터 자동 적용 (무무클래스 딥링크)
+  (function initFromUrl() {
+    const p = new URLSearchParams(window.location.search);
+    const g = p.get('grade');
+    const s = p.get('subject');
+    const b = p.get('book');
+    if (g) curGrade = g;
+    if (s) curSubject = s;
+    document.querySelectorAll('[data-grade-btn]').forEach(btn => btn.classList.toggle('active', btn.dataset.gradeBtn === curGrade));
+    document.querySelectorAll('[data-subject-btn]').forEach(btn => btn.classList.toggle('active', btn.dataset.subjectBtn === curSubject));
+    applyFilters();
+    if (b) openMathReader(b);
+  })();
+</script>
 </body>
 </html>
