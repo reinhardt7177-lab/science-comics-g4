@@ -1,0 +1,308 @@
+{
+  "episode_id": "S2_U2_EP21",
+  "slug": "S2_U2_EP21_ecosystem",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 생물과 환경 (4학년 2학기)",
+  "title": "숲속은 거대한 팀워크! 생태계 구성 요소",
+  "subtitle": "생산자·소비자·분해자와 비생물 요소의 환상 순환 팀워크!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "생태계는 살아 있는 생물 요소와 생물을 둘러싼 햇빛·물·공기·흙·온도 같은 비생물 요소가 서로 영향을 주고받으며 이루는 공동체이다",
+    "생물 요소는 양분을 얻는 방법에 따라 스스로 양분을 만드는 생산자(식물), 다른 생물을 먹는 소비자(동물), 죽은 생물과 배설물을 분해하는 분해자(세균·곰팡이·버섯)로 나뉜다",
+    "숲·연못·갯벌 같은 모든 생태계에서 생물 요소와 비생물 요소는 서로 돕고 연결되어 균형을 이룬다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Morning Birch Forest Footbridge — Welcome to the Living Forest",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "아침 햇살이 하얀 자작나무 사이로 쏟아지는 숲속 나무다리! 다람쥐·이끼·맑은 시냇물을 보고 하루가 '와, 숲속이 완전 살아 있어!' 감탄한다!",
+      "caption": "2단원 생물과 환경 | 아침 자작나무 숲길",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와! 다람쥐에 꽃에 시냇물까지 다 함께 살고 있네?!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "반짝!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT MORNING WHITE BIRCH FOREST WOODEN FOOTBRIDGE — crisp golden dawn light filtering through shimmering silver-white birch trunks and emerald leaves over a sparkling clear mountain brook! A cute red squirrel nibbles an acorn on a mossy boulder while tiny wildflowers and blue butterflies flutter beside the bridge. NO text! Haru (left) leans excitedly over the wooden railing pointing at the squirrel wide-eyed, while Seoyun (right) smiles brightly holding her field notebook looking warmly at the stream.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime morning forest motion with locked camera. Warm golden sunbeams softly shimmer through swaying white birch leaves above a gently rippling crystal stream; a tiny blue butterfly drifts past while Haru smiles wide pointing gently and Seoyun nods warmly holding her notebook. Crisp 2D anime style, soft morning forest birdsong and gentle brook trickle only, no dialogue, no speech, no text.",
+      "narration_ko": "나무와 꽃, 다람쥐와 물고기, 그리고 햇빛과 맑은 물까지! 숲속의 모든 것은 서로 연결된 하나의 거대한 팀이랍니다."
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Emerald Wetland Boardwalk Lookout — What Is an Ecosystem?",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "탁 트인 초록 습지 나무 데크 전망대! 코미가 홀로그램으로 생물과 햇빛·물·공기·흙을 가리키며 **생태계**의 뜻을 알려 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "생물 요소와 비생물 요소가 어우러진 곳이 바로 생태계야!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "띠링!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT EMERALD WETLAND WOODEN BOARDWALK LOOKOUT under a crisp sky with puffy white clouds — NO birch bridge! Lush green reeds, blooming lotus pads, a graceful white egret wading in calm mirror-like water, and gentle hills in the distance. Hovering Komi (upper-right) beams projecting subtle translucent glowing icon orbs (a tiny green leaf, golden sun, blue water drop, swirling air breeze, and brown soil — strictly icons, NO text!). Haru (left) nods fascinated, Seoyun (right) watches attentively taking notes.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Sunbeam Canopy Gorge — Ecosystem Teamwork Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "황금빛 햇살이 원시림 계곡을 가로지르는 장대한 파노라마! **햇빛·물·공기·흙** 속에서 **식물·동물·버섯**이 하나로 빛나는 대표 표지!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "살아 있는 생물도, 햇빛·물·공기·흙도 모두 한 팀!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "우와아~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli SUNBEAM CANOPY GORGE ECOSYSTEM wide hero shot — COMPLETELY NEW TOWERING EMERALD FOREST VALLEY with a sparkling turquoise waterfall brook winding through moss-covered stones, soaring golden sunlight beams piercing the lush canopy! Vibrant biodiversity fills the scene harmoniously: blooming green ferns and wildflowers, a curious red squirrel and fluttering swallowtail butterflies, tiny glittering stream fish, and cute spotted woodland mushrooms growing on a sunlit mossy log! Haru (bottom-left, arms open amazed), Seoyun (bottom-right, sparkling joyful smile), and hovering Komi (upper-right, glowing happy aura) celebrate nature's teamwork! Generous clear bright sky/canopy headroom in top-left 25%. NO text anywhere!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime valley panorama motion with locked camera. Golden sunrise shafts softly breathe through the lush forest canopy while the turquoise waterfall sparkles gently and tiny golden pollen motes float lazily above wildflowers; Haru, Seoyun, and hovering Komi smile warmly gazing across the living valley. Crisp 2D anime style, soft uplifting forest ambiance and gentle waterfall murmur only, no dialogue, no speech, no text.",
+      "narration_ko": "숲속은 거대한 팀워크! 스스로 양분을 만드는 식물, 먹는 동물, 분해하는 버섯과 햇빛·물·공기·흙이 어우러져 생태계를 이룹니다."
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Sunlit Victorian Glasshouse Botanical Dome — Producers Make Food",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇빛이 쨍쨍 비치는 투명 유리 온실 식물원! 서윤이가 잎사귀에서 반짝이는 빛 알갱이를 보며 **생산자(식물)**의 역할을 설명한다!",
+      "caption": "생물 요소 ① | 생산자 (식물)",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "식물은 햇빛·물·공기로 스스로 양분을 만드는 생산자야!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "오! 요리사처럼 스스로 양분을 뚝딱 만드는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT VICTORIAN ARCHED GLASSHOUSE BOTANICAL CONSERVATORY — soaring white iron glass roof glowing with bright warm sunlight, terraced wooden planters overflowing with sunflowers, lush ferns, young saplings, and water plants! Delicate golden sun rays enter green leaves turning into tiny sparkling green energy bubbles rising gently upward (showing photosynthesis visually, NO text or arrows with letters!). Seoyun (right) points gently at a glowing sunlit fern leaf smiling wisely, and Haru (left) watches amazed cupping his chin.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Wildflower Sunlit Meadow Hill — Consumers Eat Other Organisms",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "들꽃이 파도처럼 출렁이는 탁 트인 초원 언덕! 풀을 뜯는 토끼·메뚜기, 벌레를 잡는 개구리와 하늘을 나는 매가 **소비자(동물)**임을 확인한다!",
+      "caption": "생물 요소 ② | 소비자 (동물)",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "토끼와 메뚜기는 풀을 먹고, 개구리와 매는 동물을 먹네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "폴짝!", "position": "bottom-right", "angle": -8 },
+      "image_prompt": "COMPLETELY NEW EXPANSIVE SUNLIT WILDFLOWER MEADOW HILL rolling toward soft distant blue mountains under bright clear skies — NO glasshouse or wetland! In the vibrant foreground meadow, a cute fluffy wild rabbit nibbles fresh green clover, a bright green grasshopper perches on a grass blade, a tiny green tree frog sits alert on a flat stone near a puddle, and high in the sunny sky a graceful brown hawk glides on wide wings! NO text! Haru (left) crouches happily pointing gently toward the meadow wildlife, while Seoyun (right) smiles brightly holding binoculars around her neck.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime meadow hill motion with locked camera. Gentle summer breeze sweeps ripples across bright wildflowers and green grass; the fluffy rabbit's ears twitch softly, a tiny butterfly flutters near the grasshopper, and a distant hawk glides calmly across the blue sky while Haru and Seoyun smile peacefully observing nature. Crisp 2D anime style, gentle meadow wind and soft distant birdsong only, no dialogue, no speech, no text.",
+      "narration_ko": "스스로 양분을 만들지 못하는 동물들은 식물이나 다른 동물을 먹어 양분을 얻는 소비자랍니다."
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Mossy Autumn Forest Floor Micro-View — Decomposers Recycle Life",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "촉촉한 이끼와 낙엽이 쌓인 숲 그늘! 버섯과 곰팡이, 눈에 보이지 않는 세균이 낙엽을 분해해 비옥한 **흙(양분)**으로 돌려보낸다!",
+      "caption": "생물 요소 ③ | 분해자 (버섯·곰팡이·세균)",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "버섯·곰팡이·세균은 낙엽을 분해해 흙으로 돌려보내!",
+          "position": "top-left",
+          "tail": "none"
+        },
+        {
+          "speaker": "하루",
+          "text": "숲속 최고의 청소부이자 재활용 마법사네!",
+          "position": "bottom-right",
+          "tail": "up-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW COZY DAMP MOSSY AUTUMN FOREST FLOOR MICRO-VIEW beneath warm amber maple canopies — NO open meadow! Close foreground shows a weathered fallen log covered in lush green moss, vibrant orange and cream woodland mushrooms, delicate soft white mycelium threads, curling brown autumn leaves softening into rich dark fertile soil, plus one faint translucent holographic magnifying bubble near Komi revealing tiny cute smiling spherical bacteria sparkles (strictly clean cute science illustration, NO creepy monsters, NO text!). Haru (left) kneels fascinated holding a magnifying glass, Seoyun (right) smiles nodding warmly, and hovering Komi (upper-right) beams happily.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Split Half-Underwater Crystal Pond — Aquatic Ecosystem",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "윗부분은 맑은 하늘과 수련, 아랫부분은 투명한 연못 속! 물속에서도 **수초(생산자)·물고기(소비자)·세균(분해자)**과 물·흙·햇빛이 완벽한 팀워크!",
+      "caption": "연못 생태계 | 물속도 똑같은 팀워크!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "연못 속에도 수초, 물고기, 분해자와 물·햇빛이 함께 있어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "첨벙!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BREATHTAKING SPLIT HALF-UNDERWATER CRYSTAL POND CROSS-SECTION VIEW — crisp bright daytime! Above the sparkling waterline: pink blooming water lilies, tall green cattails, a hovering blue dragonfly, and warm sunshine beaming down; Haru (left) and Seoyun (right) kneel happily on a smooth sunlit shoreline bank peering down into the water! Below the crystal waterline: glowing golden sunbeams slicing through clear turquoise water illuminating lush green underwater pondweeds (producers), cute darting orange-gold minnows and little tadpoles (consumers), and gentle sparkling nutrient particles settling over sandy pebble pondbed soil (decomposers/abiotic). NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Golden Sunset Mudflat Tidal Shore — Abiotic Factors Power Life",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "붉은 노을이 반짝이는 서해안 갯벌! **햇빛·물·공기·흙·온도** 같은 비생물 요소가 갯벌의 게·조개·갈매기와 찰떡 호흡을 맞춘다!",
+      "caption": "비생물 요소 | 햇빛·물·공기·흙·온도",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "갯벌 게랑 갈매기도 물이랑 흙, 햇빛 덕분에 사는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "사각사각!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW EXPANSIVE GOLDEN-HOUR SUNSET KOREAN MUDFLAT TIDAL SHORE (getbol) — warm apricot-orange sun dipping over glistening mirror-wet tidal mudflats laced with winding shallow seawater channels! NO forest or pond! Cute tiny red fiddler crabs scurry near smooth clam shells, silvery salt-marsh reeds sway by the shore, and peaceful white seagulls glide softly against warm rose-gold clouds. Haru (left) and Seoyun (right) wear rolled-up cuffs and cheerful rubber boots standing carefully at the wooden coastal edge waving in delight, while hovering Komi (upper-right) glows warmly.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Canopy Suspension Bridge — Ecosystem Cycle Diagram",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "초록 숲 위를 건너는 멋진 나무 현수교! 코미가 띄운 투명 홀로그램으로 **비생물 요소** 위에서 **생산자 → 소비자 → 분해자**가 끝없이 순환하는 원리를 한눈에!",
+      "caption": "핵심 도해 | 생태계 순환 팀워크",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "생산자 → 소비자 → 분해자! 비생물 요소가 든든히 받쳐 줘!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW HIGH-ALTITUDE SUNLIT FOREST CANOPY WOODEN SUSPENSION BRIDGE — wide crisp daytime vista above rolling emerald treetops! Floating cleanly in the open bright sky center is a sleek translucent circular holographic cycle diagram with 3 crisp glowing curved arrows connecting THREE pure icon medallions (NO text, NO letters anywhere!): a lush green sprouting plant medallion (top-left), a cute brown rabbit medallion (right), and colorful woodland mushrooms medallion (bottom-left), all resting inside a warm shimmering golden-cyan ring representing sun, water drop, breeze, soil, and warmth icons! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) look admiringly at the glowing cycle!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime canopy bridge motion with locked camera. High above softly swaying emerald treetops, a sleek translucent glowing circular ecosystem hologram gently pulses with golden light along its three smooth curved cycle arrows; Haru, Seoyun, and hovering Komi smile warmly looking at the floating diagram. Crisp 2D anime style, soft airy forest breeze and delicate crystal chime only, no dialogue, no speech, no text.",
+      "narration_ko": "햇빛·물·공기·흙·온도가 생물들을 받쳐 주고, 생산자에서 소비자, 분해자로 양분이 순환하며 생태계가 건강하게 유지돼요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Rainy Cedar Cabin Porch — Biotic & Abiotic Interaction",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "시원한 소나기가 내리는 산속 삼나무 오두막 처마 밑! 비(물)가 내리자 꽃잎이 탱글탱글 살아나고 땅속 지렁이가 쏙 기어 나온다!",
+      "caption": "상호작용 | 비생물 ↔ 생물",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "비가 오니까 꽃도 촉촉해지고 지렁이도 흙 밖으로 나왔어!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "주룩주룩~", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW COZY RAINY CEDAR MOUNTAIN CABIN WOODEN PORCH — gentle silver summer rain falling outside the warm wooden eaves! Fresh sparkling raindrops bead on vibrant green hydrangea leaves and purple wildflowers; on the damp garden soil edge right beside the porch steps, a cute pink earthworm emerges peacefully on moist pebbles. Warm lantern glow accents the dry porch shelter. Haru (left) and Seoyun (right) sit safely under the wooden awning holding warm cocoa mugs, smiling delightedly watching the living rain-soaked garden. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Rainbow Lakeside Picnic Deck — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "비가 갠 뒤 무지개가 뜬 산속 호숫가 나무 데크! 하루·서윤·코미가 오늘 배운 **생태계 구성 요소 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "생물 3총사(생산·소비·분해)와 비생물 5요소의 팀워크, 완벽해!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "반짝!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW POST-RAIN CRYSTAL MOUNTAIN LAKESIDE WOODEN PICNIC DECK with a radiant full arched RAINBOW stretching across glistening teal lake water and bright green hills! Warm sparkling sunshine breaks through clearing white clouds. Haru (left) gives a cheerful thumbs-up smiling wide, Seoyun (right) holds up her beautifully illustrated field notebook happily (tiny abstract leaf/fish/mushroom doodles, NO readable text!), and hovering Komi (center-right) celebrates with sparkling tiny rainbow confetti!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Golden Ginkgo Trailhead — Food Chain Teaser for EP22",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "노란 은행잎이 흩날리는 숲속 탐험 길목! 풀 → 메뚜기 → 개구리 → 매로 이어지는 황금빛 연결선이 나타나며 **다음 화(먹이사슬과 먹이그물)**를 예고한다!",
+      "caption": "다음 화 예고 | 먹고 먹히는 먹이사슬!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "어?! 풀이 메뚜기랑 개구리, 매까지 쭉 이어졌어!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음은 EP22! 먹고 먹히는 먹이사슬과 먹이그물 탐험!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW GOLDEN AUTUMN GINKGO TREE FOREST TRAIL glowing with swirling golden-yellow fan leaves under crisp clear afternoon sky — NO rainbow lake or cabin! Ahead along the winding sunlit path, a magical translucent glowing golden food-chain arc hovers gently connecting four vivid wildlife silhouettes/illustrations in order: green meadow grass → bright grasshopper → cheerful green frog → soaring brown hawk (NO text or letters!). Haru (left) points eagerly ahead wide-eyed, Seoyun (right) smiles excitedly adjusting her glasses, and hovering Komi (upper-right) cheers leading the way forward!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "생태계는 살아 있는 생물 요소와 이를 둘러싼 햇빛·물·공기·흙·온도 같은 비생물 요소가 서로 영향을 주고받는 공동체입니다.",
+    "생물 요소는 양분을 얻는 방법에 따라 생산자(식물), 소비자(동물), 분해자(버섯·곰팡이·세균)로 나뉩니다.",
+    "숲·연못·갯벌처럼 다양한 곳에서 생물 요소와 비생물 요소는 서로 돕고 순환하며 균형을 이룹니다."
+  ],
+  "quiz": [
+    {
+      "question": "다음 중 생태계의 '비생물 요소'만으로 바르게 묶은 것은 무엇인가요?",
+      "context": "햇살 가득한 숲속과 갯벌에서 생물들을 든든하게 받쳐 주던 환경을 떠올려 보세요!",
+      "options": [
+        "다람쥐, 버섯, 토끼",
+        "햇빛, 물, 공기, 흙, 온도",
+        "해바라기, 수초, 개구리",
+        "메뚜기, 곰팡이, 햇빛"
+      ],
+      "answer": "2번 (햇빛, 물, 공기, 흙, 온도)",
+      "explanation": "햇빛·물·공기·흙·온도는 살아 있지 않지만 생물이 살아가는 데 꼭 필요한 비생물 요소입니다."
+    },
+    {
+      "question": "양분을 얻는 방법에 따라 분류할 때, 숲속에서 낙엽이나 죽은 생물을 분해해 흙으로 돌려보내는 '분해자'는 누구인가요?",
+      "context": "촉촉한 이끼와 낙엽 바닥에서 하루가 돋보기로 관찰한 숲속 청소부를 기억해 보세요!",
+      "options": [
+        "초록 잎사귀와 해바라기",
+        "풀을 먹는 토끼와 메뚜기",
+        "버섯, 곰팡이, 세균",
+        "하늘을 나는 매와 갈매기"
+      ],
+      "answer": "3번 (버섯, 곰팡이, 세균)",
+      "explanation": "버섯·곰팡이·세균은 죽은 생물이나 배설물을 분해해 자연의 양분으로 돌려보내는 분해자입니다."
+    },
+    {
+      "question": "생물 요소와 비생물 요소가 서로 영향을 주고받는(상호작용하는) 예로 가장 알맞은 것은?",
+      "context": "산속 오두막 처마 밑에서 시원한 소나기를 바라보던 장면을 떠올려 보세요!",
+      "options": [
+        "비가 내려 흙이 촉촉해지자 꽃이 생기를 되찾고 지렁이가 밖으로 나왔다",
+        "토끼는 햇빛·물·공기 없이도 혼자서 영원히 살아갈 수 있다",
+        "연못에는 햇빛과 물이 있지만 생물은 살지 않는다",
+        "식물은 다른 동물을 잡아먹어야만 양분을 만들 수 있다"
+      ],
+      "answer": "1번 (비가 내려 흙이 촉촉해지자 꽃이 생기를 되찾고 지렁이가 밖으로 나왔다)",
+      "explanation": "비(물)라는 비생물 요소가 변하자 식물과 지렁이 같은 생물 요소가 바로 반응하는 것이 생태계의 상호작용입니다."
+    }
+  ]
+}

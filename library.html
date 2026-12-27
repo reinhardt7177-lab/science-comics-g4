@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>무무 학습만화 서재 | 학년·과목별 교과서 코믹스</title>
 <meta property="og:title" content="무무 학습만화 서재 | 학년·과목별 교과서 코믹스" />
-<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(3D 전자책·AI 영상) & 수학 12권(NotebookLM 코믹스)을 학년·과목 책장에서 바로 만나보세요." />
+<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(3D 양장 전자책·AI 영상·문해력 퀴즈) 디지털 서재입니다." />
 <meta property="og:image" content="https://comics.mumuworld.com/og-cover.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -299,55 +299,29 @@
     <div>
       <span class="hero-badge">2022 개정 초등 교과서 코믹스 · 학년·과목 통합 디지털 서재</span>
       <h1>📚 무무 학습만화 서재</h1>
-      <p>학년과 과목 책장을 골라 3D 양장 그림책 · 살아 움직이는 애니메이션 컷 · NotebookLM 풀컬러 학습만화를 바로 열어보세요.</p>
+      <p>단원별 책을 골라 3D 양장 그림책 · 살아 움직이는 AI 애니메이션 컷 · 문해력 퀴즈를 바로 열어보세요.</p>
     </div>
     <div class="stats">
-      <div class="stat-pill"><strong>32 / 46</strong><span>완성된 학습만화</span></div>
+      <div class="stat-pill"><strong>20 / 34</strong><span>완성된 전자책</span></div>
       <div class="stat-pill"><strong>81편</strong><span>살아 움직이는 컷</span></div>
-      <div class="stat-pill"><strong>4학년</strong><span>과학 · 수학 수록</span></div>
+      <div class="stat-pill"><strong>8+1단원</strong><span>4학년 과학 전 범위</span></div>
     </div>
   </header>
 
-  <nav class="shelf-nav-wrap" aria-label="학년 및 과목 책장 필터">
+  <nav class="shelf-nav-wrap" aria-label="검색">
     <div class="shelf-nav">
       <div class="filter-groups">
-        <div class="filter-group" id="gradeFilters">
-          <span class="group-label">학년</span>
-          <button type="button" class="chip active" data-grade-btn="all" onclick="setGrade('all')">전체</button>
-          <button type="button" class="chip" data-grade-btn="4" onclick="setGrade('4')">4학년</button>
-        </div>
         <div class="filter-group" id="subjectFilters">
-          <span class="group-label">과목</span>
-          <button type="button" class="chip active" data-subject-btn="all" onclick="setSubject('all')">전체</button>
-          <button type="button" class="chip sci" data-subject-btn="science" onclick="setSubject('science')">🔬 과학 (20/34)</button>
-          <button type="button" class="chip math" data-subject-btn="math" onclick="setSubject('math')">🔢 수학 (12/12)</button>
+          <span class="group-label">책장</span>
+          <button type="button" class="chip sci active" data-subject-btn="science" onclick="setSubject('science')">🔬 4학년 과학 (20/34)</button>
         </div>
       </div>
       <label class="search-box">
         <span>🔎</span>
-        <input type="search" id="searchInput" placeholder="단원명·제목 검색 (예: 자석, 큰 수, 분수)" oninput="applyFilters()" />
+        <input type="search" id="searchInput" placeholder="단원명·제목 검색 (예: 자석, 별자리, 생태계)" oninput="applyFilters()" />
       </label>
     </div>
   </nav>
-
-  <section class="shelf-directory" aria-label="학년·과목 책장 바로가기">
-    <button type="button" class="dir-card sci" onclick="jumpShelf('4', 'science')">
-      <span class="dir-icon">🔬</span>
-      <div class="dir-text">
-        <strong>4학년 · 과학 책장</strong>
-        <small>3D 양장 전자책 · AI 라이브 영상 · 문해력 퀴즈</small>
-      </div>
-      <span class="dir-count">20/34권</span>
-    </button>
-    <button type="button" class="dir-card math" onclick="jumpShelf('4', 'math')">
-      <span class="dir-icon">🔢</span>
-      <div class="dir-text">
-        <strong>4학년 · 수학 책장</strong>
-        <small>NotebookLM 풀컬러 코믹스 · 72p 완간 · PDF</small>
-      </div>
-      <span class="dir-count">12/12권</span>
-    </button>
-  </section>
 
   <main class="container" id="shelfRoot">
     <div class="empty-state" id="emptyState">
@@ -355,217 +329,6 @@
       <p style="margin:0 0 14px;">학년·과목 필터나 검색어를 초기화해 보세요.</p>
       <button type="button" class="chip active" onclick="resetFilters()">전체 책장 보기</button>
     </div>
-    
-            <div class="season-block" data-grade="4" data-subject="math">
-              <div class="season-banner math-banner">
-                <h2>🔢 4학년 · 4학년 1학기 수학</h2>
-                <span>NotebookLM Studio 코믹스 · 하루·서윤·코미 풀컬러 6p · PDF 지원</span>
-              </div>
-              <section class="unit-shelf" data-grade="4" data-subject="math">
-                <div class="unit-header">
-                  <span class="domain-chip" style="background:#134e4a; border-color:#ffe08a;">NotebookLM 코믹스</span>
-                  <h3>4학년 1학기 전 단원 (6권)</h3>
-                </div>
-                <div class="shelf-row math-row">
-                    <a class="book-card ready" href="math_g4/books/M1_U01_large_numbers/index.html" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 1단원 큰 수 만부터 조까지 여는 네 자리 비밀번호 만, 억, 조의 자릿값과 큰 수의 크기를 알아봐요. m1_u01 단행본 70쪽 연재 평가 황금트로피" style="--spine:#0f5132; --accent:#ffe08a;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-1 · 01 ★ v2</span>
-                        <span class="state-pill ready">연재 단행본</span>
-                      </div>
-                      <div class="book-cover-img"><img src="math_g4/engine/units/M1_U01_large_numbers/comics/ep01/page_01.jpg" alt="큰 수" loading="lazy" /></div>
-                      <div class="book-title">1. 큰 수</div>
-                      <div class="book-sub">사라진 황금 트로피와 54,321번째 관중의 비밀</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📚 6화 70쪽</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.location.href='math_g4/books/M1_U01_large_numbers/index.html?view=exam'">📝 평가</button>
-                      </div>
-                    </a>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U02')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 2단원 각도 벌어진 정도로 푸는 각도와 도형의 비밀 각도를 재고 어림하며 각의 합과 차를 구해요. m1_u02" style="--spine:#134e4a; --accent:#ffe08a;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-1 · 02</span>
-                        <span class="state-pill math-ready">수정 반영</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U02_angles/page_01.jpg" alt="각도" loading="lazy" /></div>
-                      <div class="book-title">2. 각도</div>
-                      <div class="book-sub">벌어진 정도로 푸는 각도와 도형의 비밀</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U02_angles/M1_U02_angles.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U03')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 3단원 곱셈과 나눗셈 묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈 큰 수의 곱셈과 두 자리 수로 나누는 계산을 해요. m1_u03" style="--spine:#134e4a; --accent:#ffe08a;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-1 · 03</span>
-                        <span class="state-pill math-ready">QA 통과</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U03_multiply_divide/page_01.jpg" alt="곱셈과 나눗셈" loading="lazy" /></div>
-                      <div class="book-title">3. 곱셈과 나눗셈</div>
-                      <div class="book-sub">묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U03_multiply_divide/M1_U03_multiply_divide.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U04')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 4단원 평면도형의 이동 밀고 뒤집고 돌려 만드는 무늬의 비밀 도형을 밀고 뒤집고 돌려 봐요. m1_u04" style="--spine:#134e4a; --accent:#ffe08a;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-1 · 04</span>
-                        <span class="state-pill math-ready">수정 반영</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U04_movement/page_01.jpg" alt="평면도형의 이동" loading="lazy" /></div>
-                      <div class="book-title">4. 평면도형의 이동</div>
-                      <div class="book-sub">밀고 뒤집고 돌려 만드는 무늬의 비밀</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U04_movement/M1_U04_movement.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U05')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 5단원 막대그래프 속지 않고 읽는 막대그래프 자료를 막대그래프로 나타내고 비교해요. m1_u05" style="--spine:#134e4a; --accent:#ffe08a;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-1 · 05</span>
-                        <span class="state-pill math-ready">수정 반영</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U05_bar_graphs/page_01.jpg" alt="막대그래프" loading="lazy" /></div>
-                      <div class="book-title">5. 막대그래프</div>
-                      <div class="book-sub">속지 않고 읽는 막대그래프</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U05_bar_graphs/M1_U05_bar_graphs.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M1_U06')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 1학기 1학기 6단원 규칙 찾기 규칙과 균형으로 푸는 비밀 암호 수, 도형, 계산식의 배열에서 규칙을 찾아요. m1_u06" style="--spine:#134e4a; --accent:#ffe08a;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-1 · 06</span>
-                        <span class="state-pill math-ready">수정 반영</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M1_U06_patterns/page_01.jpg" alt="규칙 찾기" loading="lazy" /></div>
-                      <div class="book-title">6. 규칙 찾기</div>
-                      <div class="book-sub">규칙과 균형으로 푸는 비밀 암호</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M1_U06_patterns/M1_U06_patterns.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    </div>
-                <div class="wood-plank"></div>
-              </section>
-            </div>
-            
-            <div class="season-block" data-grade="4" data-subject="math">
-              <div class="season-banner math-banner">
-                <h2>🔢 4학년 · 4학년 2학기 수학</h2>
-                <span>NotebookLM Studio 코믹스 · 하루·서윤·코미 풀컬러 6p · PDF 지원</span>
-              </div>
-              <section class="unit-shelf" data-grade="4" data-subject="math">
-                <div class="unit-header">
-                  <span class="domain-chip" style="background:#1e3a5f; border-color:#7dd3fc;">NotebookLM 코믹스</span>
-                  <h3>4학년 2학기 전 단원 (6권)</h3>
-                </div>
-                <div class="shelf-row math-row">
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U01')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 1단원 분수의 덧셈과 뺄셈 분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈 분모가 같은 분수를 더하고 빼요. m2_u01" style="--spine:#1e3a5f; --accent:#7dd3fc;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-2 · 01</span>
-                        <span class="state-pill math-ready">QA 통과</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U01_fractions/page_01.jpg" alt="분수의 덧셈과 뺄셈" loading="lazy" /></div>
-                      <div class="book-title">1. 분수의 덧셈과 뺄셈</div>
-                      <div class="book-sub">분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U01_fractions/M2_U01_fractions.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U02')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 2단원 삼각형 변과 각으로 찾는 삼각형의 진짜 이름 변과 각을 기준으로 삼각형을 분류해요. m2_u02" style="--spine:#1e3a5f; --accent:#7dd3fc;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-2 · 02</span>
-                        <span class="state-pill math-ready">수정 반영</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U02_triangles/page_01.jpg" alt="삼각형" loading="lazy" /></div>
-                      <div class="book-title">2. 삼각형</div>
-                      <div class="book-sub">변과 각으로 찾는 삼각형의 진짜 이름</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U02_triangles/M2_U02_triangles.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U03')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 3단원 소수의 덧셈과 뺄셈 소수점 줄 맞추고 빈 자리엔 0! 소수의 자릿값을 알고 소수를 더하고 빼요. m2_u03" style="--spine:#1e3a5f; --accent:#7dd3fc;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-2 · 03</span>
-                        <span class="state-pill math-ready">QA 통과</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U03_decimals/page_01.jpg" alt="소수의 덧셈과 뺄셈" loading="lazy" /></div>
-                      <div class="book-title">3. 소수의 덧셈과 뺄셈</div>
-                      <div class="book-sub">소수점 줄 맞추고 빈 자리엔 0!</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U03_decimals/M2_U03_decimals.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U04')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 4단원 사각형 수직과 평행으로 푸는 사각형 족보 수직과 평행을 살펴 사각형의 성질을 알아봐요. m2_u04" style="--spine:#1e3a5f; --accent:#7dd3fc;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-2 · 04</span>
-                        <span class="state-pill math-ready">QA 통과</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U04_quadrilaterals/page_01.jpg" alt="사각형" loading="lazy" /></div>
-                      <div class="book-title">4. 사각형</div>
-                      <div class="book-sub">수직과 평행으로 푸는 사각형 족보</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U04_quadrilaterals/M2_U04_quadrilaterals.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U05')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 5단원 꺾은선그래프 변화를 한눈에! 꺾은선그래프 탐험 시간에 따라 달라지는 자료를 읽고 나타내요. m2_u05" style="--spine:#1e3a5f; --accent:#7dd3fc;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-2 · 05</span>
-                        <span class="state-pill math-ready">수정 반영</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U05_line_graphs/page_01.jpg" alt="꺾은선그래프" loading="lazy" /></div>
-                      <div class="book-title">5. 꺾은선그래프</div>
-                      <div class="book-sub">변화를 한눈에! 꺾은선그래프 탐험</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U05_line_graphs/M2_U05_line_graphs.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    
-                    <button type="button" class="book-card ready math-card" onclick="openMathReader('M2_U06')" data-grade="4" data-subject="math" data-search="4학년 수학 4학년 2학기 2학기 6단원 다각형 알쏭달쏭 다각형 대모험 다각형과 정다각형, 대각선의 성질을 알아봐요. m2_u06" style="--spine:#1e3a5f; --accent:#7dd3fc;">
-                      <div class="book-spine-edge"></div>
-                      <div class="book-top">
-                        <span class="vol-pill">4-2 · 06</span>
-                        <span class="state-pill math-ready">QA 통과</span>
-                      </div>
-                      <div class="book-cover-img math-cover"><img src="math_g4/comics/M2_U06_polygons/page_01.jpg" alt="다각형" loading="lazy" /></div>
-                      <div class="book-title">6. 다각형</div>
-                      <div class="book-sub">알쏭달쏭 다각형 대모험</div>
-                      <div class="book-bottom">
-                        <span class="vid-pill math-pill">📘 6페이지</span>
-                        <button type="button" class="mini-link" onclick="event.preventDefault();event.stopPropagation();window.open('math_g4/comics/M2_U06_polygons/M2_U06_polygons.pdf','_blank','noopener')">🖨️ PDF</button>
-                      </div>
-                    </button>
-                    </div>
-                <div class="wood-plank"></div>
-              </section>
-            </div>
-            
     
             <div class="season-block" data-grade="4" data-subject="science">
               <div class="season-banner">
@@ -1149,7 +912,7 @@
   </div>
 
 <script>
-  const MATH_BOOKS = [{"id": "M1_U02", "mumuId": "angles", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "02", "title": "각도", "comicTitle": "벌어진 정도로 푸는 각도와 도형의 비밀", "summary": "각도를 재고 어림하며 각의 합과 차를 구해요.", "pages": ["math_g4/comics/M1_U02_angles/page_01.jpg", "math_g4/comics/M1_U02_angles/page_02.jpg", "math_g4/comics/M1_U02_angles/page_03.jpg", "math_g4/comics/M1_U02_angles/page_04.jpg", "math_g4/comics/M1_U02_angles/page_05.jpg", "math_g4/comics/M1_U02_angles/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U02_angles/M1_U02_angles.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U03", "mumuId": "multiply-divide", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "03", "title": "곱셈과 나눗셈", "comicTitle": "묶어서 뚝딱! 세 자리 수 곱셈과 나눗셈", "summary": "큰 수의 곱셈과 두 자리 수로 나누는 계산을 해요.", "pages": ["math_g4/comics/M1_U03_multiply_divide/page_01.jpg", "math_g4/comics/M1_U03_multiply_divide/page_02.jpg", "math_g4/comics/M1_U03_multiply_divide/page_03.jpg", "math_g4/comics/M1_U03_multiply_divide/page_04.jpg", "math_g4/comics/M1_U03_multiply_divide/page_05.jpg", "math_g4/comics/M1_U03_multiply_divide/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U03_multiply_divide/M1_U03_multiply_divide.pdf", "qaBadge": "QA 통과"}, {"id": "M1_U04", "mumuId": "movement", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "04", "title": "평면도형의 이동", "comicTitle": "밀고 뒤집고 돌려 만드는 무늬의 비밀", "summary": "도형을 밀고 뒤집고 돌려 봐요.", "pages": ["math_g4/comics/M1_U04_movement/page_01.jpg", "math_g4/comics/M1_U04_movement/page_02.jpg", "math_g4/comics/M1_U04_movement/page_03.jpg", "math_g4/comics/M1_U04_movement/page_04.jpg", "math_g4/comics/M1_U04_movement/page_05.jpg", "math_g4/comics/M1_U04_movement/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U04_movement/M1_U04_movement.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U05", "mumuId": "bar-graphs", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "05", "title": "막대그래프", "comicTitle": "속지 않고 읽는 막대그래프", "summary": "자료를 막대그래프로 나타내고 비교해요.", "pages": ["math_g4/comics/M1_U05_bar_graphs/page_01.jpg", "math_g4/comics/M1_U05_bar_graphs/page_02.jpg", "math_g4/comics/M1_U05_bar_graphs/page_03.jpg", "math_g4/comics/M1_U05_bar_graphs/page_04.jpg", "math_g4/comics/M1_U05_bar_graphs/page_05.jpg", "math_g4/comics/M1_U05_bar_graphs/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U05_bar_graphs/M1_U05_bar_graphs.pdf", "qaBadge": "수정 반영"}, {"id": "M1_U06", "mumuId": "patterns", "grade": "4학년", "semester": "4학년 1학기", "unitNo": "06", "title": "규칙 찾기", "comicTitle": "규칙과 균형으로 푸는 비밀 암호", "summary": "수, 도형, 계산식의 배열에서 규칙을 찾아요.", "pages": ["math_g4/comics/M1_U06_patterns/page_01.jpg", "math_g4/comics/M1_U06_patterns/page_02.jpg", "math_g4/comics/M1_U06_patterns/page_03.jpg", "math_g4/comics/M1_U06_patterns/page_04.jpg", "math_g4/comics/M1_U06_patterns/page_05.jpg", "math_g4/comics/M1_U06_patterns/page_06.jpg"], "pdfUrl": "math_g4/comics/M1_U06_patterns/M1_U06_patterns.pdf", "qaBadge": "수정 반영"}, {"id": "M2_U01", "mumuId": "fractions", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "01", "title": "분수의 덧셈과 뺄셈", "comicTitle": "분모는 그대로! 술술 풀리는 분수 덧셈과 뺄셈", "summary": "분모가 같은 분수를 더하고 빼요.", "pages": ["math_g4/comics/M2_U01_fractions/page_01.jpg", "math_g4/comics/M2_U01_fractions/page_02.jpg", "math_g4/comics/M2_U01_fractions/page_03.jpg", "math_g4/comics/M2_U01_fractions/page_04.jpg", "math_g4/comics/M2_U01_fractions/page_05.jpg", "math_g4/comics/M2_U01_fractions/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U01_fractions/M2_U01_fractions.pdf", "qaBadge": "QA 통과"}, {"id": "M2_U02", "mumuId": "triangles", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "02", "title": "삼각형", "comicTitle": "변과 각으로 찾는 삼각형의 진짜 이름", "summary": "변과 각을 기준으로 삼각형을 분류해요.", "pages": ["math_g4/comics/M2_U02_triangles/page_01.jpg", "math_g4/comics/M2_U02_triangles/page_02.jpg", "math_g4/comics/M2_U02_triangles/page_03.jpg", "math_g4/comics/M2_U02_triangles/page_04.jpg", "math_g4/comics/M2_U02_triangles/page_05.jpg", "math_g4/comics/M2_U02_triangles/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U02_triangles/M2_U02_triangles.pdf", "qaBadge": "수정 반영"}, {"id": "M2_U03", "mumuId": "decimals", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "03", "title": "소수의 덧셈과 뺄셈", "comicTitle": "소수점 줄 맞추고 빈 자리엔 0!", "summary": "소수의 자릿값을 알고 소수를 더하고 빼요.", "pages": ["math_g4/comics/M2_U03_decimals/page_01.jpg", "math_g4/comics/M2_U03_decimals/page_02.jpg", "math_g4/comics/M2_U03_decimals/page_03.jpg", "math_g4/comics/M2_U03_decimals/page_04.jpg", "math_g4/comics/M2_U03_decimals/page_05.jpg", "math_g4/comics/M2_U03_decimals/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U03_decimals/M2_U03_decimals.pdf", "qaBadge": "QA 통과"}, {"id": "M2_U04", "mumuId": "quadrilaterals", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "04", "title": "사각형", "comicTitle": "수직과 평행으로 푸는 사각형 족보", "summary": "수직과 평행을 살펴 사각형의 성질을 알아봐요.", "pages": ["math_g4/comics/M2_U04_quadrilaterals/page_01.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_02.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_03.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_04.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_05.jpg", "math_g4/comics/M2_U04_quadrilaterals/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U04_quadrilaterals/M2_U04_quadrilaterals.pdf", "qaBadge": "QA 통과"}, {"id": "M2_U05", "mumuId": "line-graphs", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "05", "title": "꺾은선그래프", "comicTitle": "변화를 한눈에! 꺾은선그래프 탐험", "summary": "시간에 따라 달라지는 자료를 읽고 나타내요.", "pages": ["math_g4/comics/M2_U05_line_graphs/page_01.jpg", "math_g4/comics/M2_U05_line_graphs/page_02.jpg", "math_g4/comics/M2_U05_line_graphs/page_03.jpg", "math_g4/comics/M2_U05_line_graphs/page_04.jpg", "math_g4/comics/M2_U05_line_graphs/page_05.jpg", "math_g4/comics/M2_U05_line_graphs/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U05_line_graphs/M2_U05_line_graphs.pdf", "qaBadge": "수정 반영"}, {"id": "M2_U06", "mumuId": "polygons", "grade": "4학년", "semester": "4학년 2학기", "unitNo": "06", "title": "다각형", "comicTitle": "알쏭달쏭 다각형 대모험", "summary": "다각형과 정다각형, 대각선의 성질을 알아봐요.", "pages": ["math_g4/comics/M2_U06_polygons/page_01.jpg", "math_g4/comics/M2_U06_polygons/page_02.jpg", "math_g4/comics/M2_U06_polygons/page_03.jpg", "math_g4/comics/M2_U06_polygons/page_04.jpg", "math_g4/comics/M2_U06_polygons/page_05.jpg", "math_g4/comics/M2_U06_polygons/page_06.jpg"], "pdfUrl": "math_g4/comics/M2_U06_polygons/M2_U06_polygons.pdf", "qaBadge": "QA 통과"}];
+  const MATH_BOOKS = [];
   let curGrade = 'all';
   let curSubject = 'all';
   let curBook = null;

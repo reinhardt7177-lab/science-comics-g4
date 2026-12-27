@@ -279,11 +279,11 @@ def main() -> None:
     sci_curriculum = json.loads((root_dir / "docs" / "curriculum_g4_sci.json").read_text(encoding="utf-8"))
 
     sci_html, sci_done, sci_total, sci_videos = build_science_shelf(root_dir, sci_curriculum)
-    math_html, math_done, math_total, reader_books = build_math_shelf(root_dir)
+    math_html, math_done, math_total, reader_books = "", 0, 0, []
 
-    total_done = sci_done + math_done
-    total_all = sci_total + math_total
-    reader_json = json.dumps(reader_books, ensure_ascii=False)
+    total_done = sci_done
+    total_all = sci_total
+    reader_json = "[]"
 
     doc = f"""<!DOCTYPE html>
 <html lang="ko">
@@ -292,7 +292,7 @@ def main() -> None:
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>무무 학습만화 서재 | 학년·과목별 교과서 코믹스</title>
 <meta property="og:title" content="무무 학습만화 서재 | 학년·과목별 교과서 코믹스" />
-<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(3D 전자책·AI 영상) & 수학 12권(NotebookLM 코믹스)을 학년·과목 책장에서 바로 만나보세요." />
+<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(3D 양장 전자책·AI 영상·문해력 퀴즈) 디지털 서재입니다." />
 <meta property="og:image" content="https://comics.mumuworld.com/og-cover.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -586,55 +586,29 @@ def main() -> None:
     <div>
       <span class="hero-badge">2022 개정 초등 교과서 코믹스 · 학년·과목 통합 디지털 서재</span>
       <h1>📚 무무 학습만화 서재</h1>
-      <p>학년과 과목 책장을 골라 3D 양장 그림책 · 살아 움직이는 애니메이션 컷 · NotebookLM 풀컬러 학습만화를 바로 열어보세요.</p>
+      <p>단원별 책을 골라 3D 양장 그림책 · 살아 움직이는 AI 애니메이션 컷 · 문해력 퀴즈를 바로 열어보세요.</p>
     </div>
     <div class="stats">
-      <div class="stat-pill"><strong>{total_done} / {total_all}</strong><span>완성된 학습만화</span></div>
+      <div class="stat-pill"><strong>{total_done} / {total_all}</strong><span>완성된 전자책</span></div>
       <div class="stat-pill"><strong>{sci_videos}편</strong><span>살아 움직이는 컷</span></div>
-      <div class="stat-pill"><strong>4학년</strong><span>과학 · 수학 수록</span></div>
+      <div class="stat-pill"><strong>8+1단원</strong><span>4학년 과학 전 범위</span></div>
     </div>
   </header>
 
-  <nav class="shelf-nav-wrap" aria-label="학년 및 과목 책장 필터">
+  <nav class="shelf-nav-wrap" aria-label="검색">
     <div class="shelf-nav">
       <div class="filter-groups">
-        <div class="filter-group" id="gradeFilters">
-          <span class="group-label">학년</span>
-          <button type="button" class="chip active" data-grade-btn="all" onclick="setGrade('all')">전체</button>
-          <button type="button" class="chip" data-grade-btn="4" onclick="setGrade('4')">4학년</button>
-        </div>
         <div class="filter-group" id="subjectFilters">
-          <span class="group-label">과목</span>
-          <button type="button" class="chip active" data-subject-btn="all" onclick="setSubject('all')">전체</button>
-          <button type="button" class="chip sci" data-subject-btn="science" onclick="setSubject('science')">🔬 과학 ({sci_done}/{sci_total})</button>
-          <button type="button" class="chip math" data-subject-btn="math" onclick="setSubject('math')">🔢 수학 ({math_done}/{math_total})</button>
+          <span class="group-label">책장</span>
+          <button type="button" class="chip sci active" data-subject-btn="science" onclick="setSubject('science')">🔬 4학년 과학 ({sci_done}/{sci_total})</button>
         </div>
       </div>
       <label class="search-box">
         <span>🔎</span>
-        <input type="search" id="searchInput" placeholder="단원명·제목 검색 (예: 자석, 큰 수, 분수)" oninput="applyFilters()" />
+        <input type="search" id="searchInput" placeholder="단원명·제목 검색 (예: 자석, 별자리, 생태계)" oninput="applyFilters()" />
       </label>
     </div>
   </nav>
-
-  <section class="shelf-directory" aria-label="학년·과목 책장 바로가기">
-    <button type="button" class="dir-card sci" onclick="jumpShelf('4', 'science')">
-      <span class="dir-icon">🔬</span>
-      <div class="dir-text">
-        <strong>4학년 · 과학 책장</strong>
-        <small>3D 양장 전자책 · AI 라이브 영상 · 문해력 퀴즈</small>
-      </div>
-      <span class="dir-count">{sci_done}/{sci_total}권</span>
-    </button>
-    <button type="button" class="dir-card math" onclick="jumpShelf('4', 'math')">
-      <span class="dir-icon">🔢</span>
-      <div class="dir-text">
-        <strong>4학년 · 수학 책장</strong>
-        <small>NotebookLM 풀컬러 코믹스 · 72p 완간 · PDF</small>
-      </div>
-      <span class="dir-count">{math_done}/{math_total}권</span>
-    </button>
-  </section>
 
   <main class="container" id="shelfRoot">
     <div class="empty-state" id="emptyState">
@@ -642,7 +616,6 @@ def main() -> None:
       <p style="margin:0 0 14px;">학년·과목 필터나 검색어를 초기화해 보세요.</p>
       <button type="button" class="chip active" onclick="resetFilters()">전체 책장 보기</button>
     </div>
-    {math_html}
     {sci_html}
   </main>
 
@@ -836,7 +809,7 @@ def main() -> None:
     (root_dir / "index.html").write_text(doc, encoding="utf-8")
     print(
         f"Built Mumu Learning Comics Library -> {out} & index.html "
-        f"(과학 {sci_done}/{sci_total}권 · 영상 {sci_videos}편 | 수학 {math_done}/{math_total}권)"
+        f"(과학 {sci_done}/{sci_total}권 · 영상 {sci_videos}편)"
     )
 
 

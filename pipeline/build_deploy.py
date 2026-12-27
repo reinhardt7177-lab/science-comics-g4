@@ -170,6 +170,8 @@ def build_dist() -> None:
                 copied += 1
 
     episodes_dir = ROOT / "episodes"
+    # Math shelf intentionally disabled while focusing on completing Science EP01~EP34.
+    # (Markdown scripts/assessments remain archived locally in math_g4/engine/ for future Style-B rebuild.)
     copied_eps = 0
     for ep_dir in sorted(episodes_dir.iterdir()):
         if not ep_dir.is_dir():
@@ -193,12 +195,7 @@ def build_dist() -> None:
                 copied += sync_tree(panels_src, comic_dst / "panels", expected)
         copied_eps += 1
 
-    math_copied, math_books, math_pdfs = sync_math_comics(expected)
-    copied += math_copied
-    v2_copied, v2_books = sync_engine_v2_books(expected)
-    copied += v2_copied
-
-    # Remove stale files no longer in source
+    # Remove stale files no longer in source (also clears previously deployed math_g4/ files)
     removed = 0
     for existing in list(DIST.rglob("*")):
         if existing.is_file() and existing not in expected:
@@ -209,7 +206,7 @@ def build_dist() -> None:
     total_mb = sum(p.stat().st_size for p in all_files) / (1024 * 1024)
     oversized = [p for p in all_files if p.stat().st_size > MAX_CF_FILE_BYTES]
     print(f"Built clean Cloudflare Pages dist -> {DIST} (incremental: +{copied} copied, -{removed} removed)")
-    print(f"Science episodes: {copied_eps} | Math books: {math_books} ({math_pdfs} PDFs) | Engine v2 books: {v2_books}")
+    print(f"Science episodes: {copied_eps}")
     print(f"Files: {len(all_files)}, Total size: {total_mb:.2f} MB, >24MiB: {len(oversized)}")
     if oversized:
         for p in oversized:
