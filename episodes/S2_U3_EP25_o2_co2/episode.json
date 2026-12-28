@@ -1,0 +1,222 @@
+{
+  "episode_id": "S2_U3_EP25",
+  "slug": "S2_U3_EP25_o2_co2",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 여러 가지 기체 (4학년 2학기)",
+  "title": "불을 키우는 산소 vs 불을 끄는 이산화탄소",
+  "subtitle": "투명한 공기 속 서로 정반대 초능력을 가진 두 기체 대결!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "산소는 색깔과 냄새가 없고 다른 물질이 잘 타도록 돕는 기체이다",
+    "이산화탄소는 색깔과 냄새가 없고 물질이 타는 것을 막아 불을 끄며, 석회수를 뿌옇게 흐리게 한다",
+    "과산화수소수+이산화망가니즈로 산소를, 탄산수소나트륨+식초로 이산화탄소를 안전하게 만들 수 있다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright Elementary Science Lab — Two Mysterious Clear Jars",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 가득한 과학실! 똑같이 투명해 보이는 두 집기병 앞에 선 하루가 '둘 다 그냥 공기 아니야?!' 궁금해한다!",
+      "caption": "3단원 여러 가지 기체 | 투명한 두 기체!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어라? 둘 다 투명한데 어떻게 구별하지?!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "갸우뚱?", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT ELEMENTARY SCIENCE LABORATORY with big sparkling windows, clean wooden lab bench, safety goggles resting beside two spotless clear glass gas-collecting jars covered with glass plates! Haru (left) leans over peeking puzzled closely at the identical clear invisible jars, Seoyun (right) smiles knowingly holding her science notebook. Clean luminous Shinkai x Ghibli 2D anime style, NO text, NO letters!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D anime science lab motion with locked camera. Bright sunlight softly shifts through clean window panes glinting across two clear glass gas jars; Haru blinks curiously looking between the jars while Seoyun smiles warmly. Crisp 2D anime style, gentle quiet room ambiance only, no dialogue, no speech, no text.",
+      "narration_ko": "눈에도 보이지 않고 냄새도 없는 똑같이 투명한 두 병! 과연 그 속에 들어 있는 기체는 서로 어떤 정반대 초능력을 갖고 있을까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Safe Gas-Collecting Glass Apparatus — Making Oxygen",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "안전한 기체 발생 장치! 코미가 **과산화수소수 + 이산화망가니즈** 반응으로 뽀글뽀글 모이는 **산소(O₂)** 기포를 소개한다!",
+      "caption": "산소 만들기 | 기포가 뽀글뽀글!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "기체를 물로 밀어내 모으면 순수한 산소가 쏙 모여!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "뽀글뽀글~", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN SCHOOL SCIENCE BENCH displaying a safe classic water-displacement gas-collection setup: clear glass flask with gentle white-silver oxygen bubbles flowing through a curved clear rubber tube into an inverted clear glass jar inside a bright blue water trough! Haru (left) and Seoyun (right) wear cheerful clear safety goggles watching the rising shimmering bubbles delightedly, hovering Komi (upper-right) beams happily. NO text, NO labels!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Split Flame vs Cool Bubbles — O2 vs CO2 Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "눈부신 **산소 vs 이산화탄소 대결 표지**! 왼쪽 병에선 꺼져 가던 불씨가 활활! 오른쪽 병에선 푸른 거품이 불을 쏙 꺼 버린다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "산소는 불을 활활! 이산화탄소는 불을 쏙 꺼 버려!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "화르륵! 칙!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy wide hero shot — sunlit modern science observatory room! In the center sit two gleaming giant clear glass gas jars side-by-side: LEFT jar glows warm radiant amber-gold as a tiny ember bursts into a bright clean magical golden flame surrounded by sparkling oxygen stars; RIGHT jar shimmers cool serene cyan-blue as gentle swirling fizzing CO2 bubbles softly extinguish a glowing ember into a tiny neat white puff! Haru (bottom-left cheering wide-eyed), Seoyun (bottom-right smiling sparkling eyes), and hovering Komi (upper-right glowing) celebrate the amazing contrast! Generous airy headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime science hero motion with locked camera. Left glass jar's warm golden flame flickers cleanly with gentle sparkles while right glass jar's cool cyan bubbles drift softly upward extinguishing a tiny ember; Haru, Seoyun, and Komi smile happily. Crisp 2D anime style, soft magical chime only, no dialogue, no speech, no text.",
+      "narration_ko": "불이 타도록 힘껏 돕는 산소, 그리고 불을 조용히 끄는 이산화탄소! 똑같이 투명해도 성질은 완전히 정반대랍니다."
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Glowing Incense Stick in Oxygen Jar — Bright Re-ignition",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "꺼져 가던 향불을 **산소 병**에 넣자 순간적으로 눈부시게 밝아지며 활활 타오른다!",
+      "caption": "산소 확인 | 꺼져 가던 불씨가 활활!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "산소 병에 넣으니까 꺼져 가던 향불이 확 밝아졌어!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "우와! 산소는 불을 잘 타게 돕는 기체구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW CLOSE-UP SCIENCE EXPERIMENT TABLE — Seoyun (right, wearing clear safety goggles) carefully holds a long slender wooden incense splint dipped into a spotless clear glass jar of oxygen, and its tip blazes brightly with a dazzling warm golden star-like glow! Haru (left, clear safety goggles) jumps back slightly clapping in amazed joy. Warm clean classroom background, strictly safe cartoon experiment, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Fizzing Vinegar & Baking Soda — Making CO2",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "투명 플라스크에 **탄산수소나트륨 + 식초**를 섞자 하얀 거품이 부글부글! 바로 **이산화탄소(CO₂)** 탄생!",
+      "caption": "이산화탄소 만들기 | 거품이 부글부글!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "식초를 넣으니까 하얀 거품이 마구 올라와!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "부글부글!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNNY HOME-STYLE SCIENCE KITCHEN BENCH — clear glass beaker with cheerful sparkling white fizzing bubbles overflowing gently inside a safe steel tray as Seoyun (right, clear goggles) pours a tiny splash of clear vinegar from a small pitcher onto white baking soda powder! Haru (left, clear goggles) watches amazed smiling wide. Bright cozy anime daylight, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Candle Extinguished in CO2 Jar — Instant Out",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "활활 타던 향불을 **이산화탄소 병**에 넣자 단숨에 '칙!' 꺼져 버린다!",
+      "caption": "이산화탄소 확인 ① | 불이 쏙 꺼져!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "이산화탄소는 불이 타는 걸 막아 줘서 바로 꺼져!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "칙~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CLEAN EXPERIMENTAL DESK SCENE — Seoyun (right, goggles) gently lowers a smoking extinguished wooden splint into a cool cyan-tinted spotless clear glass jar of CO2; a tiny delicate curl of clean white smoke rises softly showing the ember went right out! Haru (left, goggles) watches wide-eyed impressed, hovering Komi (upper-right) nods happily with a glowing blue bubble icon. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Cloudy Limewater Test — Secret Detective Check",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "투명하던 **석회수**에 이산화탄소를 넣고 흔들자 순식간에 우유처럼 **뿌옇게 흐려지는** 마법의 감정 실험!",
+      "caption": "이산화탄소 확인 ② | 석회수가 뿌옇게!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "투명하던 석회수가 이산화탄소를 만나 우유처럼 뿌얘졌어!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "흐릿!", "position": "bottom-left", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT LAB SIDE-BY-SIDE GLASS TEST BEAKER COMPARISON on white lab mat — LEFT jar remains crystal clear transparent water-like limewater; RIGHT jar swirls soft milky-white cloudy limewater after gentle shaking! Seoyun (right, goggles) gently shakes the cloudy beaker smiling triumphantly, Haru (left, goggles) leans close pointing amazed at the color change. NO text, NO labels!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Firefighter Safety Station — CO2 Fire Extinguisher",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "어린이 안전체험관! 빨간 **소화기** 속에 든 **이산화탄소**가 불을 덮어 산소를 막아 주는 원리를 배운다!",
+      "caption": "생활 속 활용 | 불을 끄는 소화기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "아하! 소화기가 불을 끄는 것도 이산화탄소 덕분이구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "슈욱~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT FRIENDLY CHILDREN'S FIRE SAFETY MUSEUM EXHIBIT — sleek bright red safety fire extinguisher display spraying a clean harmless puffy white mist toward a cartoon training screen (NO dangerous real fire!), clean checkered floor and sunny skylights. Haru (left) nods brightly saluting playfully, Seoyun (right) smiles taking notes, hovering Komi (upper-right) wears a cute tiny red toy firefighter helmet! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Glowing Comparison Chart Board — O2 vs CO2 Table",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "밝은 과학관 중앙홀! 코미가 띄운 **투명 비교 카드**로 산소(불 활활·숨 쉬기) vs 이산화탄소(불 끄기·석회수 뿌옇게) 한눈에 정리!",
+      "caption": "핵심 비교 | 산소 vs 이산화탄소",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "둘 다 투명하지만 불꽃과 석회수로 딱 구별할 수 있어!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN SCIENCE MUSEUM ATRIUM with tall glass skylights! Floating cleanly between Haru (bottom-left) and Seoyun (bottom-right) are 2 sleek glowing glass comparison cards (STRICTLY pure icons, NO text!): LEFT warm amber card shows bright flame icon + happy lungs breathing icon (oxygen); RIGHT cool cyan card shows extinguished flame icon + cloudy milky beaker icon + fizzy soda bubble icon (CO2)! Hovering Komi (upper-right) gestures proudly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime museum atrium motion with locked camera. Sunbeams softly shift across the bright hall while two glowing comparison icon cards pulse gently in amber (left) and cyan (right); Haru, Seoyun, and hovering Komi smile warmly. Crisp 2D anime style, soft crystal chime only, no dialogue, no speech, no text.",
+      "narration_ko": "산소는 불을 활활 타게 돕고 숨 쉬는 데 꼭 필요해요. 이산화탄소는 불을 끄고 석회수를 뿌옇게 흐리게 만든답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Sunny Outdoor Picnic Table — Fizzy Sparkling Soda",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 좋은 공원 피크닉 테이블! 톡 쏘는 **탄산음료** 속 뽀글뽀글 기포가 바로 **이산화탄소**라는 사실에 하루가 신난다!",
+      "caption": "일상 속 발견 | 톡 쏘는 탄산음료!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와! 내가 좋아하는 사이다 거품도 이산화탄소였어?!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "톡톡~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW CHEERFUL SUNLIT PARK PICNIC TABLE under leafy green shade trees — two sparkling clear glasses of fizzy lemon-lime soda brimming with tiny rising effervescent bubbles and fresh lemon slices! Haru (left) grins delighted watching the rising bubbles sparkle in the sun, Seoyun (right) laughs softly raising her glass cheerfully. NO text, NO brand logos!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sunlit Conservatory Courtyard — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "맑은 유리 천장 과학 정원! 하루·서윤·코미가 오늘 배운 **산소 vs 이산화탄소 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "산소는 불을 돕고! 이산화탄소는 불을 끄고 석회수를 흐리게 해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "완벽!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNLIT GLASS-ROOFED SCIENCE GARDEN TERRACE surrounded by cheerful potted ferns and sky-blue banners! Haru (left) gives a cheerful thumbs-up, Seoyun (right) holds up her open science journal (tiny flame & fizzy bubble doodles, NO text!), hovering Komi (center-right) celebrates with sparkling gold and cyan stars! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Ping-Pong Table with Warm Water Bowl — EP26 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "신나는 탁구장 실험! 찌그러진 탁구공을 **따뜻한 물**에 쏙 넣자 '뽕!' 되살아나는 **온도와 기체 부피** 예고!",
+      "caption": "다음 화 예고 | 찌그러진 탁구공 부활!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어?! 찌그러진 탁구공이 뜨거운 물에서 뽕 펴졌어!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP26! 온도와 기체 부피의 비밀 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNNY RECREATION ROOM TABLE-TENNIS CORNER — a dented orange ping-pong ball magically popping back round inside a clear steaming glass bowl of warm water (tiny upward expansion arrow sparkle, NO text!) right beside wooden paddles! Haru (left) points wide-eyed thrilled, Seoyun (right) smiles amazed, hovering Komi (upper-right) cheers happily! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "산소는 색깔과 냄새가 없으며, 다른 물질이 잘 타도록 돕는 기체입니다.",
+    "이산화탄소는 색깔과 냄새가 없으며, 불을 끄고 투명한 석회수를 뿌옇게 흐리게 합니다.",
+    "소화기는 이산화탄소의 성질을 이용하고, 톡 쏘는 탄산음료 거품에도 이산화탄소가 들어 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "꺼져 가던 향불을 넣었을 때 불꽃이 다시 밝게 활활 타오르게 돕는 기체는 무엇인가요?",
+      "context": "과학실에서 두 투명한 집기병에 향불을 넣어 보던 실험을 떠올려 보세요!",
+      "options": ["산소", "이산화탄소", "수증기", "질소"],
+      "answer": "1번 (산소)",
+      "explanation": "산소는 물질이 잘 타도록 돕는 성질이 있어 꺼져 가던 향불을 다시 밝게 타오르게 합니다."
+    },
+    {
+      "question": "투명한 '석회수'를 우유처럼 뿌옇게 흐리게 만드는 기체는 무엇인가요?",
+      "context": "서윤이가 비커를 흔들자 맑던 액체가 흐려지던 장면을 기억해 보세요!",
+      "options": ["산소", "이산화탄소", "헬륨", "수소"],
+      "answer": "2번 (이산화탄소)",
+      "explanation": "이산화탄소는 투명한 석회수와 만나 뿌옇게 흐리게 만드는 성질로 쉽게 구별할 수 있습니다."
+    },
+    {
+      "question": "다음 중 '이산화탄소'의 성질을 생활 속에서 활용한 예로 알맞은 것은?",
+      "context": "어린이 안전체험관의 빨간 소화기와 공원의 톡 쏘는 음료를 떠올려 보세요!",
+      "options": [
+        "소화기로 불을 끄고 탄산음료에 톡 쏘는 거품을 만든다",
+        "잠수부가 물속에서 숨을 쉬기 위해 메고 들어간다",
+        "캠프파이어 장작불을 더 크게 키우기 위해 넣는다",
+        "추운 겨울에 얼음을 더 단단하게 얼린다"
+      ],
+      "answer": "1번 (소화기로 불을 끄고 탄산음료에 톡 쏘는 거품을 만든다)",
+      "explanation": "이산화탄소는 불을 끄는 소화기나 물에 녹여 톡 쏘는 탄산음료에 널리 활용됩니다."
+    }
+  ]
+}

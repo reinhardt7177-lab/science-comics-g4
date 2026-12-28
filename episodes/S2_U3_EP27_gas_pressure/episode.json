@@ -1,0 +1,227 @@
+{
+  "episode_id": "S2_U3_EP27",
+  "slug": "S2_U3_EP27_gas_pressure",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 여러 가지 기체 (4학년 2학기)",
+  "title": "주사기 속 투명 스프링! 압력과 기체 부피",
+  "subtitle": "누르면 줄어들고 놓으면 튕겨 나오는 탄성 기체의 힘!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "기체에 압력(누르는 힘)을 크게 가하면 부피가 작아지고, 압력을 줄이면 부피가 커진다",
+    "액체나 고체와 달리 기체는 손으로 눌렀을 때 쉽게 줄어들었다가 놓으면 원래대로 돌아오는 성질이 있다",
+    "에어캡(뽁뽁이), 공기 펌프, 잠수부 방울, 높은 산 과자 봉지 모두 압력과 기체 부피의 원리이다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright Physics Bench — Pushing a Capped Syringe",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "투명한 주사기(바늘 없음!)의 앞구멍을 손가락으로 막고 피스톤을 누르자 쑥 들어갔다가 놓자 '통!' 튕겨 나온다!",
+      "caption": "압력과 기체 부피 | 누르면 쑥, 놓으면 통!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와! 물도 없는데 투명 스프링처럼 튕겨 나와!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "통~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT ELEMENTARY PHYSICS LAB BENCH — Haru (left) presses the plunger of a large clear needle-free plastic syringe tightly sealed at the tip with a small blue cap; cute glowing translucent cyan spring rings faintly glint inside the air pocket! Seoyun (right) smiles brightly pointing closely at the volume markings. Clean luminous Shinkai x Ghibli 2D anime style, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D anime physics bench motion with locked camera. Subtle cyan spring sparkles shimmer softly inside the clear sealed syringe as Haru smiles curiously testing it alongside Seoyun. Crisp 2D anime style, soft clean room ambiance only, no dialogue, no speech, no text.",
+      "narration_ko": "눈에 보이지 않는 공기인데, 주사기 속을 눌러 보면 마치 투명한 스프링이 들어 있는 것처럼 탄력 있게 밀어낸답니다!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Syringe Side-by-Side Comparison — Water vs Air",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "왼쪽은 **물(액체)** 주사기(안 눌림!), 오른쪽은 **공기(기체)** 주사기(쑥 줄어듦!) — 압력에 반응하는 차이를 한눈에!",
+      "caption": "비교 실험 | 물 vs 공기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "물은 거의 안 줄어들지만 공기는 압력을 주면 쑥 줄어들어!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "꾹!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CLEAN EXPERIMENTAL DESK displaying TWO identical clear needle-free syringes side-by-side capped at the tips: LEFT syringe filled with clear blue water barely moves under gentle force; RIGHT syringe filled with clear air compresses noticeably halfway with shimmering cyan compression sparkle! Haru (left) looks surprised, Seoyun (right) smiles nodding, hovering Komi (upper-right) beams happily. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Deep Sea Rising Bubbles — Pressure Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "햇살 쏟아지는 푸른 바닷속! 깊은 곳에선 작던 공기 방울이 수면으로 올라올수록 압력이 약해져 점점 **커다랗게** 변한다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "압력이 약해지면 기체 부피는 쑥 커져!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "보글~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli CRYSTAL OCEAN UNDERWATER OBSERVATORY wide hero shot — radiant golden sunbeams slicing down into turquoise sea water! A graceful rising trail of transparent air bubbles grows progressively BIGGER from tiny spheres deep down to giant shimmering globes near the sparkling surface! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) watch wide-eyed inside a sleek dry panoramic glass viewing dome! Generous headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime ocean dome motion with locked camera. Sunbeams shimmer gently through turquoise water as clean air bubbles rise gracefully expanding softly toward the bright surface; Haru, Seoyun, and hovering Komi smile admiringly. Crisp 2D anime style, soft gentle underwater chime only, no dialogue, no speech, no text.",
+      "narration_ko": "깊은 바닷속에서는 물의 무게 때문에 압력이 커서 방울이 작지만, 위로 올라올수록 압력이 작아져 방울이 점점 커져요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "High Mountain Summit — Puffed-Up Snack Bag!",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "시원한 높은 산 정상! 산 아래보다 **공기 압력(기압)이 낮아져서** 배낭 속 과자 봉지가 빵빵하게 부풀어 올랐다!",
+      "caption": "산 정상 관찰 | 빵빵해진 과자 봉지!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "높은 산은 누르는 공기 힘이 약해서 봉지가 빵빵해져!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "우와! 곧 터질 것처럼 통통해졌네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW CRISP SUNLIT HIGH MOUNTAIN SUMMIT OVERLOOK above fluffy white clouds! Seoyun (right) holds up a brightly colored foil snack pouch noticeably puffed out rounded and plump (NO text or logos!), while Haru (left) points laughing in delighted surprise beside hiking backpacks. Bright alpine daylight, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Microscopic Particle Compression — Squeeze vs Release",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 **마법 홀로그램**! 기체 알갱이 사이엔 넓은 빈틈이 많아서 누르면 촘촘해지고, 놓으면 다시 넓어진다!",
+      "caption": "알갱이 비밀 | 넓은 빈틈이 쏙!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "기체 알갱이 사이가 넓어서 압력을 주면 가까워져!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "쏙!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CLEAN MODERN SCIENCE STUDIO — floating cleanly in bright daylight are two translucent cylinder diagrams (NO text!): LEFT cylinder pressed down tightly shows tiny glowing blue air dots packed closer together; RIGHT cylinder released tall shows the same dots spread comfortably wide apart! Haru (left), Seoyun (right), and hovering Komi (upper-right) examine happily.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Cozy Wrapping Station — Protective Bubble Wrap",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "물건을 안전하게 싸는 **에어캡(뽁뽁이)**! 충격(압력)을 받으면 작은 공기 주머니가 쏙 줄어들며 충격을 흡수한다!",
+      "caption": "생활 속 활용 ① | 충격을 막는 에어캡!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "택배 속 뽁뽁이가 그릇을 지키는 것도 공기 쿠션 덕분!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "폭신!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT CRAFT & SHIPPING TABLE — Haru (left) cheerfully wraps a cute painted ceramic mug in crisp transparent bubble wrap smiling brightly, Seoyun (right) gently presses one sparkling air pocket smiling warmly. Bright wooden table, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Sunny School Playground — Bouncy Air Cushion Mat",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "운동장 매트와 운동화 에어쿠션! 쿵 뛰어도 공기층이 쏙 줄어들었다가 통통 튕겨 무릎을 지켜 준다!",
+      "caption": "생활 속 활용 ② | 푹신한 에어쿠션!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "운동화 밑창의 공기 주머니도 같은 투명 스프링이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "통통!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNNY SCHOOL SPORTS PLAYGROUND — Haru (left) playfully hops lightly onto a safe thick puffy sky-blue gymnastic air-cushion landing mat smiling wide, Seoyun (right) smiles showing off her sneaker's tiny translucent glowing heel air-pocket cushion, hovering Komi (upper-right) cheers! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sunny Balcony Pool Toy — Squeezing a Beach Ball",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "두 손으로 꽉 누른 **비치볼**! 누르면 찌그러졌다가 손을 떼면 금세 동그란 모양으로 되돌아온다!",
+      "caption": "손으로 확인 | 눌렀다 놓으면 원상복구!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "누를 땐 줄어들고, 손을 놓으면 바로 원래 모양으로!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "탱글!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNNY GARDEN LAWN TERRACE — Seoyun (right) gently squeezes a bright striped pastel beach ball between her palms slightly flattening the sides, while Haru (left) laughs eagerly watching it bounce right back round! Sparkling sunlight, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Science Plaza Hologram — Pressure vs Volume Seesaw",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "과학 광장 홀로그램! **압력 ↑ → 부피 ↓**, **압력 ↓ → 부피 ↑** 서로 반대로 움직이는 관계를 한눈에 정리!",
+      "caption": "핵심 공식 | 압력과 부피는 반대!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "압력이 커지면 부피는 작아지고! 압력이 작아지면 커져!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN SCIENCE PLAZA with geometric glass arches and lush green planters! Floating cleanly in the open sky center is a sleek glowing balanced glass diagram (NO text, NO letters!): a cute heavy weight icon pressing a cylinder DOWN → small compressed air space (left), versus a lifted weight icon → tall expanded air space (right)! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) admire the clear visual relationship!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime plaza motion with locked camera. Sunlight softly drifts across glass arches while the glowing pressure-volume comparison diagram gently pulses; Haru, Seoyun, and hovering Komi smile nodding. Crisp 2D anime style, soft airy chime only, no dialogue, no speech, no text.",
+      "narration_ko": "압력이 커지면 기체의 부피는 작아지고, 압력이 작아지면 부피는 커져요. 둘은 언제나 반대로 움직인답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Botanical Garden Fountain — Water-Rocket Air Pressure",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "잔디 광장 안전 과학 체험! 페트병 속에 **공기를 꾹꾹 눌러 넣자** 물이 시원하게 뿜어져 나가며 물로켓이 하늘로 슝!",
+      "caption": "재미있는 활용 | 공기 힘으로 발사!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "꾹꾹 압축한 공기가 밀어내니까 물로켓이 하늘로 슝!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "슝~!", "position": "bottom-right", "angle": -7 },
+      "image_prompt": "COMPLETELY NEW EXPANSIVE SUNNY PARK LAWN — a cheerful clear plastic water rocket arcs gracefully upward trailing a sparkling white spray of cool water droplets against bright blue skies! Haru (left) pumps the safe launch foot-pump laughing wildly excited, Seoyun (right) claps cheering upward! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sunny Coastal Lighthouse Overlook — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "푸른 바다가 보이는 등대 전망대! 하루·서윤·코미가 **압력과 기체 부피 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "압력 UP → 부피 DOWN! 압력 DOWN → 부피 UP! 완벽해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "완벽!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT COASTAL WHITE LIGHTHOUSE OVERLOOK overlooking sparkling sapphire ocean and bright white clouds! Haru (left) gives a cheerful thumbs-up, Seoyun (right) holds up her open notebook (tiny syringe & sea-bubble doodle, NO readable text!), hovering Komi (center-right) celebrates with bright golden sparkles! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Floating Colorful Balloons Festival — EP28 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "다음 화 예고! **산소·이산화탄소·질소·헬륨** 공기 속 숨은 히어로들이 총출동하는 **생활 속 기체 활용**!",
+      "caption": "다음 화 예고 | 공기 속 숨은 히어로들!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와! 둥실둥실 풍선과 과자 봉지 속에도 다른 기체가?!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP28! 3단원 완결! 생활 속 기체 히어로 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW FESTIVE SUNLIT PARK PLAZA teeming with bright floating pastel helium balloons rising gently, a glowing stainless scuba tank icon, a sparkling snack bag, and cheerful festive sky streamers! Haru (left) jumps cheering holding balloon ribbons, Seoyun (right) smiles brightly waving, hovering Komi (upper-right) cheers surrounded by rainbow sparkles! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "기체에 압력(누르는 힘)을 크게 가하면 부피가 작아지고, 압력을 줄이면 부피가 커집니다.",
+    "기체는 알갱이 사이 빈틈이 넓어 물이나 고체와 달리 쉽게 눌렸다가 다시 원래대로 돌아옵니다.",
+    "주사기, 에어캡(뽁뽁이), 운동화 에어쿠션, 높은 산의 과자 봉지는 모두 압력과 기체 부피의 원리입니다."
+  ],
+  "quiz": [
+    {
+      "question": "앞구멍을 막은 주사기 피스톤을 힘껏 눌렀을 때 주사기 속 공기의 부피는 어떻게 변하나요?",
+      "context": "물 주사기와 공기 주사기를 나란히 눌러 보던 실험을 떠올려 보세요!",
+      "options": ["부피가 작아진다", "부피가 2배로 커진다", "전혀 변하지 않는다", "색깔이 빨갛게 변한다"],
+      "answer": "1번 (부피가 작아진다)",
+      "explanation": "기체는 압력이 커지면 알갱이 사이 거리가 가까워지며 부피가 작아집니다."
+    },
+    {
+      "question": "높은 산 정상에 가져간 과자 봉지가 빵빵하게 부풀어 오르는 까닭은?",
+      "context": "산 정상 전망대에서 서윤이가 든 통통한 과자 봉지를 기억해 보세요!",
+      "options": [
+        "높은 곳으로 갈수록 바깥에서 누르는 공기 압력이 약해져 봉지 속 기체가 커지기 때문이다",
+        "산 위에서는 과자가 갑자기 물을 머금기 때문이다",
+        "산 위에서는 압력이 100배 더 세지기 때문이다",
+        "햇빛이 봉지 색깔을 바꿨기 때문이다"
+      ],
+      "answer": "1번 (높은 곳으로 갈수록 바깥에서 누르는 공기 압력이 약해져 봉지 속 기체가 커지기 때문이다)",
+      "explanation": "높은 산은 공기 압력(기압)이 낮아서 봉지 속 기체의 부피가 커져 빵빵해집니다."
+    },
+    {
+      "question": "물건을 안전하게 감싸는 에어캡(뽁뽁이)이 충격을 흡수하는 원리는?",
+      "context": "공기 주머니를 손으로 꾹 눌렀다가 놓던 장면을 떠올려 보세요!",
+      "options": [
+        "충격을 받으면 공기 주머니 속 기체의 부피가 줄어들며 충격을 흡수하기 때문이다",
+        "에어캡이 자석으로 물건을 공중에 띄우기 때문이다",
+        "에어캡 속에 딱딱한 돌멩이가 들어 있기 때문이다",
+        "온도를 영하로 낮춰 물건을 얼리기 때문이다"
+      ],
+      "answer": "1번 (충격을 받으면 공기 주머니 속 기체의 부피가 줄어들며 충격을 흡수하기 때문이다)",
+      "explanation": "기체는 탄력 있게 눌렸다가 되돌아오는 성질이 있어 에어캡과 운동화 에어쿠션의 충격 흡수재로 쓰입니다."
+    }
+  ]
+}

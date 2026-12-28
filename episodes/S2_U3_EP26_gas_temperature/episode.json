@@ -1,0 +1,227 @@
+{
+  "episode_id": "S2_U3_EP26",
+  "slug": "S2_U3_EP26_gas_temperature",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 여러 가지 기체 (4학년 2학기)",
+  "title": "찌그러진 탁구공 부활! 온도와 기체 부피",
+  "subtitle": "뜨거워지면 커지고 차가워지면 작아지는 기체의 변신 마법!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "기체는 온도가 높아지면 부피가 커지고, 온도가 낮아지면 부피가 작아진다",
+    "찌그러진 탁구공을 따뜻한 물에 넣으면 공 속의 공기가 데워져 부피가 커지며 원래대로 펴진다",
+    "풍선을 씌운 페트병을 뜨거운 물과 얼음물에 넣으면 부피 변화를 눈으로 쉽게 확인할 수 있다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Sunny School Gym Ping-Pong Table — Dented Ball Tragedy",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "학교 체육관 탁구대! 밟혀서 푹 찌그러진 주황색 탁구공을 들고 울상인 하루에게 서윤이가 '따뜻한 물로 살려 볼까?' 제안한다!",
+      "caption": "온도와 기체 부피 | 찌그러진 탁구공!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "으앙! 탁구공이 푹 찌그러져서 못 쓰게 됐어!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "푹!", "position": "bottom-right", "angle": -7 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNNY SCHOOL GYMNASIUM with polished maple wood floors and blue ping-pong table! Haru (left) holds a visibly dented orange ping-pong ball looking comically sad, while Seoyun (right) smiles confidently holding a wooden paddle pointing toward a cheerful thermos cup. NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D anime school gym motion with locked camera. Warm morning light glints across the polished wooden floor while Haru sighs looking at a dented orange ping-pong ball and Seoyun smiles cheerfully. Crisp 2D anime style, soft gym ambiance only, no dialogue, no speech, no text.",
+      "narration_ko": "푹 찌그러져 버린 탁구공! 버리기 전에 따뜻한 물 속에 넣어 보세요. 눈앞에서 놀라운 부활 마법이 펼쳐진답니다!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Warm Steaming Glass Bowl — Pop! Back to Round!",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "따뜻한 물이 담긴 유리 그릇에 넣자 푹 찌그러졌던 탁구공이 '뽕!' 소리처럼 동그랗게 되살아난다!",
+      "caption": "부활 성공 | 공 속 공기가 커졌어!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "공 속 공기가 따뜻해져서 부피가 커지며 밀어낸 거야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "뽕~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW CLOSE-UP SUNLIT SCIENCE COUNTER — clear glass bowl of warm steaming water with a perfectly round bright orange ping-pong ball popping happily afloat surrounded by cheerful golden sparkle rings! Haru (left) cheers ecstatic eyes wide, Seoyun (right) claps warmly, hovering Komi (upper-right) beams beaming lightbulb aura. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Hot-Air Balloon Sunrise Valley — Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "아침 햇살 속 드넓은 계곡 위를 떠오르는 거대한 **열기구**! 데워진 공기가 부풀어 하늘로 두둥실 오르는 대표 표지!",
+      "bubbles": [
+        { "speaker": "코미", "text": "온도가 오르면 기체가 커져! 열기구도 같은 원리야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "두둥실~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli SUNRISE HOT-AIR BALLOON FESTIVAL VALLEY wide hero shot — dazzling colorful striped hot-air balloons ascending gracefully through golden dawn clouds over lush green rolling hills! Warm soft flame glows neatly inside the balloon mouth showing heated expanding air! Haru (bottom-left waving excitedly from scenic hilltop deck), Seoyun (bottom-right smiling delighted), and hovering Komi (upper-right glowing) marvel at the soaring balloons! Generous sky headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime sunrise balloon valley motion with locked camera. Vibrant hot-air balloons gently bob softly in golden dawn light above rolling green hills as warm clouds drift peacefully; Haru, Seoyun, and Komi smile waving upward. Crisp 2D anime style, soft uplifting wind chime only, no dialogue, no speech, no text.",
+      "narration_ko": "뜨거워지면 기체의 부피가 커지고, 차가워지면 작아져요! 거대한 열기구가 하늘로 떠오르는 것도 바로 이 원리랍니다."
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Warm Water vs Ice Water Balloon Bottle — Clear Proof",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "풍선을 씌운 투명 페트병 실험! **뜨거운 물**에선 풍선이 빵빵하게 커지고, **얼음물**에선 홀쭉하게 쪼그라든다!",
+      "caption": "페트병 실험 | 뜨거움 UP · 차가움 DOWN!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "뜨거운 물에선 빵빵! 얼음물에선 쏙 줄어들었지?", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "우와! 기체가 온도에 따라 크기가 확 달라지네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN LAB TABLE side-by-side experiment — LEFT clear water tub of steaming warm water holds a clear plastic bottle topped with a big plump inflated bright yellow balloon; RIGHT clear icy blue tub packed with ice cubes holds an identical plastic bottle topped with a deflated drooping blue balloon! Seoyun (right) points clearly comparing both, Haru (left) nods amazed wide-eyed. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Microscopic Bouncing Gas Molecules — Warm vs Cold",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 **마법 현미경 홀로그램**! 뜨거울 땐 기체 알갱이가 신나게 뛰어다니며 넓게 퍼지고, 차가울 땐 옹기종기 모인다!",
+      "caption": "알갱이 비밀 | 뜨거울수록 활발!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "온도가 높으면 알갱이가 쌩쌩 움직여 자리가 넓어져!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "쌩쌩!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW HIGH-TECH PASTEL OBSERVATORY GALLERY — floating clearly in the bright air are two cute glowing magnifying bubbles side-by-side (NO text!): LEFT warm coral-amber bubble shows tiny happy golden air-molecule spheres bouncing fast and spread wide apart with motion trails; RIGHT cool ice-blue bubble shows identical spheres calmly huddled closer together moving gently! Haru (left), Seoyun (right), and hovering Komi (upper-right) watch delighted.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Glass Tube Water-Drop Thermometer — Visual Gauge",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "가는 유리관 속 파란 물방울 마개! 손바닥으로 병을 감싸 데우자 공기가 팽창하며 물방울이 스르르 위로 올라간다!",
+      "caption": "손바닥 실험 | 물방울이 쑥!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어?! 손만 댔는데 유리관 속 물방울이 위로 올라가!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "스르르~", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT WINDOW BENCH SCENE — Haru (left) gently cups his warm hands around a clear glass Erlenmeyer flask fitted with a narrow vertical glass tube containing a small bright blue water bead rising steadily upward (tiny upward sparkle indicator, NO text!). Seoyun (right) smiles brightly pointing closely at the rising bead. Crisp bright anime lighting, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Cold Winter Backyard — Shrunken Birthday Balloon",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "눈 내리는 겨울 아침 마당! 어제 집 안에선 빵빵하던 풍선이 밖에 나오자 추위 때문에 쭈글쭈글 작아졌다!",
+      "caption": "겨울철 관찰 | 추우면 쭈글쭈글!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "바람이 샌 게 아니라, 추워서 공기가 작아진 거야!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "오들오들!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CRISP WINTER SNOWY BACKYARD PATIO with warm glowing house window behind! Haru (left, cozy scarf) holds a slightly shriveled wrinkly red balloon by its string puzzled, while Seoyun (right, cozy scarf) smiles reassuringly pointing back toward the warm cozy living room window. Soft falling snowflakes, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Cozy Sunny Bakery Kitchen — Fluffy Rising Bread",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "고소한 빵 냄새 가득한 베이커리! 오븐 속 빵 반죽 안의 **기체 방울**이 열을 받아 커지며 폭신폭신 부풀어 오른다!",
+      "caption": "생활 속 과학 | 폭신폭신 빵 부풀기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "오븐이 뜨거워지면 반죽 속 기체가 커져 빵이 폭신해져!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "폭신~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW WARM GOLDEN ARTISAN BAKERY WINDOW KITCHEN — glowing oven glass shows adorable round golden bread rolls puffing up fluffy and tall with tiny warm airy sparkle dots! Haru (left) and Seoyun (right) press smiling delighted noses near the bakery counter tray, hovering Komi (upper-right) wears a cute tiny white chef hat! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Summer Bicycle Shop — Tire Safety Check",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "한여름 햇볕 아래 자전거 가게! 더울 때 **자전거 타이어**나 **과자 봉지**가 빵빵해지는 이유도 온도 때문이다!",
+      "caption": "생활 속 주의 | 한여름 빵빵한 타이어!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "한여름엔 타이어 속 공기가 팽창하니까 적당히 넣어야 해!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT SUMMER BICYCLE REPAIR SHOP COURTYARD under striped awning! A cheerful bright blue kids' bicycle stands beside a neat air-pump gauge; a slightly puffed shiny snack bag sits nearby on a wooden bench illustrating summer heat expansion (pure clean visuals, NO text or brands!). Haru (left) nods thoughtfully checking the tire gently, Seoyun (right) smiles agreeing, hovering Komi (upper-right) holds a tiny thermometer icon!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime bicycle shop courtyard motion with locked camera. Warm summer light glints off the bright blue bicycle while striped awning sways slightly in the gentle breeze; Haru, Seoyun, and Komi smile happily. Crisp 2D anime style, soft summer cicada hum far away only, no dialogue, no speech, no text.",
+      "narration_ko": "온도가 높아지면 기체 부피가 커지기 때문에 한여름 자전거 타이어는 너무 빵빵하지 않게 넣는 것이 안전해요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Bright Kitchen Counter — Open Lid Trick",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "따뜻한 물에 잼 유리병 뚜껑을 살짝 담그면 뚜껑 속 공기도 데워지고 살짝 팽창해 '톡!' 쉽게 열린다!",
+      "caption": "꿀팁 | 기체 팽창으로 톡!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "오! 과학을 알면 생활 속 작은 문제도 척척 풀리네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "톡!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT HOME KITCHEN COUNTER — sparkling strawberry jam glass jar resting briefly in a shallow dish of warm water as Haru (left) easily twists off the shiny lid triumphantly grinning wide! Seoyun (right) smiles clapping happily beside fresh toast plates. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Pastel Sky Balloon Meadow — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "열기구가 뜬 푸른 언덕! 하루·서윤·코미가 **온도와 기체 부피 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "온도 올라가면 기체 부피 UP! 내려가면 DOWN! 완벽해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "최고!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT PASTEL HILLTOP MEADOW with distant gentle floating hot-air balloons under radiant blue sky! Haru (left) gives a happy thumbs-up, Seoyun (right) holds up her open notebook (tiny balloon & thermometer doodle, NO readable text!), hovering Komi (center-right) celebrates with sparkling golden stars! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Clean Syringe Compression Lab — EP27 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "다음 화 예고! 입구를 막은 **주사기 피스톤**을 힘껏 누르자 스프링처럼 튕겨 나오는 **압력과 기체 부피** 탐험!",
+      "caption": "다음 화 예고 | 주사기 속 투명 스프링!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어?! 주사기 입구를 막고 누르니까 탱탱하게 밀려 나와!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP27! 압력과 기체 부피의 비밀 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT SCIENCE TABLE CLOSE-UP — a large clean transparent plastic syringe (NO needle!) capped tightly at the tip with a rubber stopper; glowing translucent cyan coil-spring sparkles faintly inside the compressed air chamber! Haru (left) pushes the plunger amazed smiling wide, Seoyun (right) observes intently, hovering Komi (upper-right) cheers! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "기체는 온도가 높아지면 부피가 커지고, 온도가 낮아지면 부피가 작아집니다.",
+    "온도가 높을수록 기체 알갱이들이 더 활발하게 움직이며 넓은 공간을 차지합니다.",
+    "탁구공 부활, 열기구, 오븐 속 빵 부풀기, 겨울철 쭈글해진 풍선은 모두 이 원리 때문입니다."
+  ],
+  "quiz": [
+    {
+      "question": "기체의 온도가 높아질 때 기체의 부피는 어떻게 변하나요?",
+      "context": "따뜻한 물에 넣은 탁구공과 뜨거운 물 위 페트병 풍선을 떠올려 보세요!",
+      "options": ["커진다", "작아진다", "변하지 않는다", "딱딱한 얼음이 된다"],
+      "answer": "1번 (커진다)",
+      "explanation": "기체는 온도가 높아지면 알갱이 움직임이 활발해져 부피가 커집니다."
+    },
+    {
+      "question": "추운 겨울날 따뜻한 집 안에서 빵빵하던 풍선을 밖에 들고 나가면 쭈글쭈글해지는 까닭은?",
+      "context": "눈 내리는 마당에서 하루가 쭈글해진 풍선을 바라보던 장면을 기억해 보세요!",
+      "options": [
+        "기체의 온도가 낮아져 풍선 속 공기의 부피가 작아졌기 때문이다",
+        "풍선 바깥에 갑자기 구멍이 100개 생겼기 때문이다",
+        "기체가 눈송이로 변해 떨어졌기 때문이다",
+        "온도가 낮아지면 기체의 부피가 무한히 커지기 때문이다"
+      ],
+      "answer": "1번 (기체의 온도가 낮아져 풍선 속 공기의 부피가 작아졌기 때문이다)",
+      "explanation": "온도가 낮아지면 기체의 부피가 작아져 풍선이 쭈글쭈글해집니다. 다시 따뜻한 곳에 두면 원래 크기로 돌아옵니다."
+    },
+    {
+      "question": "다음 중 온도에 따른 기체 부피 변화를 활용한 예가 아닌 것은?",
+      "context": "열기구·빵 오븐·탁구공 부활을 떠올려 보세요!",
+      "options": [
+        "찌그러진 탁구공을 따뜻한 물에 넣어 펴기",
+        "공기를 데워 하늘로 떠오르는 열기구",
+        "뜨거운 오븐 속에서 폭신하게 부풀어 오르는 빵",
+        "자석으로 철로 된 클립을 끌어당기기"
+      ],
+      "answer": "4번 (자석으로 철로 된 클립을 끌어당기기)",
+      "explanation": "자석이 클립을 당기는 것은 자석의 힘(자기력)이며, 기체 부피 변화와는 관련이 없습니다."
+    }
+  ]
+}

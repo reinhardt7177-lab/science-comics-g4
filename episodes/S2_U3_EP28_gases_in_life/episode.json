@@ -1,0 +1,222 @@
+{
+  "episode_id": "S2_U3_EP28",
+  "slug": "S2_U3_EP28_gases_in_life",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "3단원. 여러 가지 기체 (4학년 2학기 · 3단원 완결)",
+  "title": "공기 속 숨은 히어로들! 생활 속 기체 활용",
+  "subtitle": "질소·산소·이산화탄소·헬륨! 우리를 돕는 기체 어벤져스!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "우리가 숨 쉬는 공기는 질소(약 78%), 산소(약 21%), 이산화탄소와 기타 기체(약 1%)가 섞여 있다",
+    "질소는 과자 봉지 충전재로 음식 산화를 막고, 헬륨은 공기보다 가벼워 풍선·비행선에 쓰인다",
+    "산소는 호흡·의료·잠수, 이산화탄소는 소화기·탄산음료처럼 각 기체는 성질에 맞게 다양하게 활용된다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright Air Pie-Chart Observatory — What Is Air Made Of?",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "탁 트인 하늘 전망대! 공기가 **산소** 하나만 있는 게 아니라 **질소(약 78%)**가 제일 많다는 사실에 하루가 깜짝 놀란다!",
+      "caption": "3단원 완결 | 공기의 성분!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "헉! 공기 속에 질소가 제일 많다고?! 산소만 있는 줄!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "깜짝!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT SKY OBSERVATORY TERRACE above bright white clouds! Floating cleanly in the open air between Haru (left) and Seoyun (right) is a sleek translucent glowing circular PIE CHART (strictly color segments, NO text or numbers!): huge calm sky-blue segment (~78%, nitrogen), medium warm golden-amber segment (~21%, oxygen), tiny mint-green sliver (~1%, CO2 & other gases)! Haru (left) looks amazed wide-eyed, Seoyun (right) smiles nodding knowingly. NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime sky observatory motion with locked camera. Clouds drift softly behind a gently glowing translucent circular pie chart; Haru and Seoyun smile curiously admiring the luminous air breakdown. Crisp 2D anime style, soft gentle breeze only, no dialogue, no speech, no text.",
+      "narration_ko": "우리가 숨 쉬는 투명한 공기는 여러 기체 히어로들이 모여 이룬 팀이에요! 질소·산소·이산화탄소·헬륨까지 모두 만나 볼까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Cheerful Snack Factory Tour — Nitrogen Keeps Chips Crisp!",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "과자 봉지 속 빵빵한 공기! 사실 **질소**를 채워 과자가 바삭하고 부서지지 않게 지켜 준다는 비밀!",
+      "caption": "히어로 ① | 질소 (과자 봉지 지킴이!)",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "과자 봉지 속 질소가 눅눅해지는 걸 막고 충격을 흡수해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "바삭!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT FRIENDLY SNACK PACKING GALLERY — clean conveyor carrying plump shiny pastel potato-chip pouches filled protectively with cushiony air (NO text or logos!) seen through bright glass! Haru (left) grins delighted holding a crispy chip, Seoyun (right) smiles admiringly, hovering Komi (upper-right) beams happily! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Sky Festival Gas Heroes — Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "푸른 하늘 축제 광장! **질소(바삭 과자)·산소(호흡·잠수)·이산화탄소(탄산·소화기)·헬륨(풍선·비행선)** 기체 히어로 총출동!",
+      "bubbles": [
+        { "speaker": "코미", "text": "각자 다른 성질로 우리 생활을 돕는 기체 히어로들이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "출동~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli SKY SCIENCE FESTIVAL wide hero shot — bright blue skies packed with floating colorful helium balloons and a cheerful sleek blimp above a sparkling plaza featuring friendly visual icons of gases: scuba diver oxygen bubble, crisp snack pouch, sparkling fizzy soda glass, and soaring balloon! Haru (bottom-left waving wide-eyed), Seoyun (bottom-right smiling radiant), and hovering Komi (upper-right glowing) celebrate Unit 3 finale! Generous sky headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime sky festival motion with locked camera. Colorful helium balloons and a sleek friendly blimp float peacefully across sunlit blue clouds while sparkling streamers sway; Haru, Seoyun, and hovering Komi wave happily. Crisp 2D anime style, soft uplifting chime only, no dialogue, no speech, no text.",
+      "narration_ko": "질소·산소·이산화탄소·헬륨! 성질은 저마다 다르지만, 모두 우리 생활을 더 안전하고 즐겁게 만들어 주는 기체 히어로랍니다!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Clear Hospital & Diving Station — Oxygen Saves Lives",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "바닷속 탐사선과 병원 구급실! **산소 통** 덕분에 숨 쉬기 어려운 환자도, 깊은 바닷속 잠수부도 안전하게 숨을 쉰다!",
+      "caption": "히어로 ② | 산소 (생명 지킴이!)",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "산소는 바다 탐험에도, 아픈 사람을 돕는 데도 꼭 필요해!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "우리 몸과 생명을 지켜 주는 진짜 히어로구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT COASTAL DIVING PIER — friendly smiling scuba explorer preparing clean shiny scuba oxygen tanks beside turquoise sea water and sunny wooden deck! Haru (left) gives an impressed salute, Seoyun (right) smiles pointing thoughtfully at the shiny tank. Bright cheerful daylight, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Sunny Park Balloon Stand — Helium Floats High!",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "공원 풍선 가게! **헬륨**은 공기보다 가볍고 불이 붙지 않아 안전하게 하늘로 둥실둥실 풍선을 띄운다!",
+      "caption": "히어로 ③ | 헬륨 (안전하게 둥실!)",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "헬륨 풍선은 공기보다 가볍고 불도 안 붙어서 안전해!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "둥실~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CHARMING SUNNY PARK BALLOON KIOSK bursting with shiny pastel star and heart helium balloons tugging cheerfully skyward on curled ribbons! Haru (left) holds a floating yellow star balloon smiling wide, Seoyun (right) holds a pastel mint balloon laughing softly. Bright blue sky, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Outdoor Café Soda & Fire Extinguisher Corner — CO2 Twice",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "카페 테라스! 시원하게 톡 쏘는 **탄산음료**와 벽면의 든든한 **이산화탄소 소화기**, 둘 다 이산화탄소 히어로!",
+      "caption": "히어로 ④ | 이산화탄소 (톡톡·안전!)",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "시원한 탄산 거품도, 든든한 소화기도 이산화탄소야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "톡!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW COZY SUNNY OUTDOOR GARDEN CAFÉ PATIO — sparkling clear glass of fizzy berry soda with tiny rising bubbles on a wooden bistro table, plus a clean tidy bright red fire extinguisher mounted safely on the cozy brick pillar nearby! Haru (left), Seoyun (right), and hovering Komi (upper-right) wave cheerfully. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Neon Evening Science Street — Glow of Neon & Argon",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "해 질 녘 반짝이는 과학 거리! 전구에 넣는 **아르곤**과 빛을 내는 **네온** 기체 덕분에 밤거리도 안전하고 예쁘게 빛난다!",
+      "caption": "깜짝 히어로 | 네온 & 아르곤!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "예쁘게 빛나는 간판과 전구 속에도 특별한 기체가 있어!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "번쩍~!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CHARMING TWILIGHT SCIENCE AVENUE lit softly with playful pastel coral, cyan, and gold geometric glowing glass neon art shapes (strictly stars, moons, lightning icons — NO readable text or store names!) reflecting softly on clean cobblestone walkway. Haru (left) and Seoyun (right) gaze up admiringly smiling warmly. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Safety First Gas Rules — Ventilate & Check",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "우리 모두 지키는 **기체 안전 수칙**! 창문을 열어 환기하고, 가스 밸브와 안전 수칙을 꼼꼼히 확인해요!",
+      "caption": "안전 수칙 | 환기하고 조심해요!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "실험할 땐 꼭 환기! 고마운 기체도 안전하게 써야 해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "살랑~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT FRESH CLASSROOM WINDOW — wide open casement windows letting crisp bright morning breeze and drifting green leaves flow smoothly inside! Haru (left) gently opens the window latch smiling brightly, Seoyun (right) nods holding a cheerful green check gesture, hovering Komi (upper-right) beams happily! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Gas Heroes 4-Card Museum Wall — Quick Review",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "과학관 중앙 벽! **질소(과자), 산소(호흡·잠수), 이산화탄소(소화기·탄산), 헬륨(풍선·비행선)** 4총사 카드로 완벽 정리!",
+      "caption": "핵심 도해 | 기체 4총사 총정리!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "각 기체의 성질에 딱 맞게 쓰니 정말 멋지지?", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT FUTURISTIC SCIENCE MUSEUM ATRIUM — floating cleanly across the luminous bright space are 4 sleek translucent glowing glass icon cards (STRICTLY pure icons, NO text!): (1) crisp chip pouch (nitrogen), (2) scuba oxygen tank + breathing lungs (oxygen), (3) fire extinguisher + fizzy soda glass (CO2), (4) floating colorful balloons + blimp (helium)! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) cheer proudly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime museum motion with locked camera. Four glowing translucent gas-hero icon cards softly shimmer under warm skylight beams while Haru, Seoyun, and hovering Komi smile proudly nodding. Crisp 2D anime style, soft bright chime only, no dialogue, no speech, no text.",
+      "narration_ko": "질소·산소·이산화탄소·헬륨! 각각의 특별한 성질 덕분에 우리 일상과 안전이 더욱 풍성해졌답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Sunny School Science Fair Booth — Friends Explain",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "즐거운 학교 과학 축제 부스! 하루와 서윤이가 직접 만든 풍선·소다·에어캡 모형을 친구들에게 멋지게 소개한다!",
+      "caption": "과학 축제 | 우리가 기체 박사!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "이제 우리도 여러 가지 기체 박사가 된 것 같아!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "야호!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CHEERFUL SCHOOL SCIENCE FAIR COURTYARD BOOTH decorated with pastel bunting flags! On the neat tablecloth stand a sparkling balloon bouquet, clean sealed syringe model, tiny bubble-wrap display, and fizzy soda beaker. Haru (left) and Seoyun (right) beam waving happily side-by-side! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Golden Sunset Hilltop Blimp Terrace — Unit 3 Complete",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "3단원 `여러 가지 기체` 완결! 하루·서윤·코미가 **공기 성분 · 기체 부피 · 생활 속 활용**을 멋지게 정리하며 축배!",
+      "bubbles": [
+        { "speaker": "코미", "text": "3단원 여러 가지 기체 완결! 다음은 마지막 4단원이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "완결!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW GOLDEN SUNSET HILLTOP OBSERVATORY TERRACE with a serene glowing pastel blimp cruising gracefully across warm apricot clouds! Haru (left) gives a triumphant thumbs-up jumping playfully, Seoyun (right) holds up her completed science notebook radiant smiling, hovering Komi (center-right) showers golden sparkles! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Melting Arctic Iceberg with Cute Polar Bear — EP29 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "마지막 **4단원 `기후변화와 우리 생활`** 예고! 녹아내리는 빙하 위 작은 **북극곰**의 구조 신호!",
+      "caption": "다음 단원 예고 | 4단원 기후변화!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "앗! 빙하가 녹아서 북극곰이 설 자리가 작아지고 있어!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP29! 기후변화와 푸른지구 지킴이 출동!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW POIGNANT BRIGHT ARCTIC OCEAN TEASER — sparkling turquoise sea under crisp sky with melting sunlit ice floes and one cute gentle white polar bear standing thoughtfully on a small ice chunk looking hopeful toward Haru (left), Seoyun (right), and hovering Komi (upper-right) gazing determined to help! Child-friendly gentle hopeful anime style, NO scary disaster, NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "공기에는 질소(약 78%)가 가장 많고, 산소(약 21%), 이산화탄소와 기타 기체(약 1%)가 섞여 있습니다.",
+    "질소는 과자 봉지 충전재, 산소는 호흡·의료·잠수, 이산화탄소는 소화기·탄산음료, 헬륨은 풍선·비행선에 쓰입니다.",
+    "기체의 성질을 잘 이해하고 환기와 안전 수칙을 지키며 슬기롭게 활용합니다."
+  ],
+  "quiz": [
+    {
+      "question": "우리가 숨 쉬는 공기 속에 가장 많은 양(약 78%)을 차지하는 기체는 무엇인가요?",
+      "context": "하늘 전망대에서 본 커다란 원그래프를 떠올려 보세요!",
+      "options": ["질소", "산소", "이산화탄소", "헬륨"],
+      "answer": "1번 (질소)",
+      "explanation": "공기 중에는 질소가 약 78%로 가장 많고, 산소가 약 21%, 그 밖에 이산화탄소와 기타 기체가 약 1% 들어 있습니다."
+    },
+    {
+      "question": "과자 봉지를 빵빵하게 채워 과자가 눅눅해지거나 부서지지 않게 지켜 주는 기체는?",
+      "context": "과자 공장에서 본 바삭한 과자 봉지 충전재를 기억해 보세요!",
+      "options": ["질소", "수증기", "불을 붙이는 기체", "연기"],
+      "answer": "1번 (질소)",
+      "explanation": "질소는 다른 물질과 잘 반응하지 않는 성질이 있어 음식물의 변질을 막고 과자를 보호하는 데 쓰입니다."
+    },
+    {
+      "question": "다음 중 기체와 그 활용이 바르게 짝지어진 것은?",
+      "context": "기체 4총사 정리 벽면의 4개 아이콘 카드를 떠올려 보세요!",
+      "options": [
+        "헬륨 — 공기보다 가볍고 불이 붙지 않아 풍선·비행선에 쓰인다",
+        "이산화탄소 — 잠수부가 물속에서 숨 쉴 때 쓰인다",
+        "산소 — 불을 끄는 소화기에만 쓰인다",
+        "질소 — 풍선을 하늘 높이 띄우는 데 쓰인다"
+      ],
+      "answer": "1번 (헬륨 — 공기보다 가볍고 불이 붙지 않아 풍선·비행선에 쓰인다)",
+      "explanation": "헬륨은 가볍고 불이 붙지 않아 안전하게 풍선·비행선을 띄우는 데 사용됩니다."
+    }
+  ]
+}
