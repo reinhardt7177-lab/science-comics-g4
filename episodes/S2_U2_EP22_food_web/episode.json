@@ -1,0 +1,305 @@
+{
+  "episode_id": "S2_U2_EP22",
+  "slug": "S2_U2_EP22_food_web",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 생물과 환경 (4학년 2학기)",
+  "title": "먹고 먹히는 연결망! 먹이사슬과 먹이그물",
+  "subtitle": "한 줄 사슬에서 거미줄처럼 엮인 숲속 먹이그물의 비밀!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "생물들이 먹고 먹히는 관계가 사슬처럼 한 줄로 이어진 것을 먹이사슬이라고 한다",
+    "실제 생태계에서는 한 생물이 여러 생물을 먹거나 먹히므로 먹이사슬이 그물처럼 복잡하게 얽힌 먹이그물을 이룬다",
+    "먹이그물이 복잡하고 생물이 다양할수록 한 생물의 수가 변해도 다른 생물로 균형이 유지되어 생태계가 건강하다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Golden Meadow Grass-Level Macro Trail — The Chain Begins",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "아침 이슬이 반짝이는 푸른 풀밭! 풀잎을 갉아먹던 **메뚜기**가 **개구리**를 보고 화들짝 뛴다! 먹고 먹히는 먹이사슬의 시작!",
+      "caption": "먹이사슬 시작 | 누가 누구를 먹을까?",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "앗! 풀을 먹던 메뚜기를 개구리가 노리고 있어!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "화들짝!", "position": "bottom-right", "angle": -7 },
+      "image_prompt": "COMPLETELY NEW LOW-ANGLE SUNLIT MORNING CLOVER AND TALL GRASS MEADOW — sparkling dew drops clinging to vibrant emerald blades under bright sky! In the vivid foreground along a natural line: a bright green grasshopper nibbling a fresh grass blade, while a sneaky cute green tree frog crouches ready on a mossy pebble nearby. Haru (left) kneels wide-eyed whispering pointing in surprise, Seoyun (right) smiles holding her binoculars watching intently. Clean luminous Shinkai x Ghibli 2D anime style, NO text, NO letters, NO speech bubbles!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime morning meadow motion with locked camera. Sparkling dew glints on gently swaying grass blades while the grasshopper's antennae twitch and the green frog blinks attentively; Haru and Seoyun smile watching quietly. Crisp 2D anime style, soft morning breeze and gentle grass rustle only, no dialogue, no speech, no text.",
+      "narration_ko": "풀잎을 먹는 메뚜기, 그리고 메뚜기를 노리는 개구리! 숲속의 생물들은 서로 먹고 먹히는 관계로 이어져 있답니다."
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Sun-Dappled Bamboo Grove Clearing — One-Line Food Chain",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "초록 대나무 숲 공터! 코미가 띄운 **황금빛 한 줄 사슬**로 **벼 → 메뚜기 → 개구리 → 뱀 → 매** 먹이사슬을 한눈에 보여 준다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "먹고 먹히는 관계가 한 줄로 이어지면 먹이사슬이야!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "주르륵~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUN-DAPPLED EMERALD BAMBOO GROVE CLEARING — crisp sunlight filtering through tall green bamboo stalks! Hovering Komi (upper-right) beams projecting a sleek horizontal glowing golden chain hologram linking 5 pure wildlife medallions strictly LEFT TO RIGHT with bright arrows pointing right: golden rice plant → green grasshopper → cute green frog → small banded snake → soaring brown hawk (strictly icons, NO text, NO letters!). Haru (left) points counting amazed, Seoyun (right) sketches neatly in her notebook.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Cliffside Eagle Overlook — Interlocking Food Web Cover",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "드넓은 산골짜기가 내려다보이는 탁 트인 절벽 전망대! 수많은 **빛나는 연결선**이 하늘과 숲·강을 거미줄처럼 엮으며 **먹이그물**의 장관을 펼친다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "진짜 숲속에선 여러 사슬이 얽혀 먹이그물을 이뤄!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "번쩍~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli CLIFFSIDE VALLEY PANORAMA wide hero shot — sunlit emerald forests, winding turquoise river, blooming meadows stretching to distant sunlit peaks under bright azure skies with puffy clouds! Delicate glowing translucent golden web lines gracefully arc across the valley connecting tiny glowing wildlife medallions in a harmonious food web (grass, berries, rabbit, squirrel, grasshopper, frog, fish, owl, hawk — strictly clean icons, NO text anywhere!). Haru (bottom-left, arms open amazed), Seoyun (bottom-right, joyful sparkling eyes), and hovering Komi (upper-right, glowing aura) marvel at the living web! Generous clear sky headroom top-left 25%.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime valley cliff overlook motion with locked camera. Warm golden web lines shimmer gently above the sunlit emerald forest valley while a distant hawk glides smoothly across bright blue clouds; Haru, Seoyun, and hovering Komi smile gazing in wonder. Crisp 2D anime style, uplifting gentle breeze and soft distant chime only, no dialogue, no speech, no text.",
+      "narration_ko": "한 줄짜리 먹이사슬들이 서로 겹치고 얽히면, 거미줄처럼 튼튼하고 정교한 생태계 먹이그물이 완성돼요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Terraced Golden Rice Paddy Ridge — One Eater, Many Meals",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "황금빛 벼가 출렁이는 시골 다랑논 길! 서윤이가 벼 하나를 두고 **참새·메뚜기·들쥐**가 모두 먹는 장면을 짚어 준다!",
+      "caption": "먹이사슬 → 먹이그물 | 여러 갈래로!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "벼를 먹는 건 메뚜기뿐 아니라 참새도 있고 들쥐도 있어!",
+          "position": "top-right",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "하루",
+          "text": "아하! 그래서 한 줄이 아니라 여러 갈래로 퍼지는구나!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT KOREAN TERRACED GOLDEN RICE PADDY HILLSIDE (다랑논) with winding dirt ridge path under bright crisp autumn skies — NO bamboo or cliff! Ripe golden rice stalks wave softly as three cute wildlife creatures gather nearby: a plump brown sparrow perched on a rice ear, a bright green grasshopper clinging to a stem, and a tiny field mouse peeking beside a stone! Delicate faint golden curved lines branch from the golden rice stalk toward each of the three animals (NO text!). Seoyun (right) points smiling brightly explaining, Haru (left) nods snapping his fingers in realization.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Riverside Pebble Shoal — Aquatic Food Chain",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "맑은 시냇물 자갈밭! 물속의 **수초·플랑크톤 → 송사리 → 큰 물고기 → 백로**로 이어지는 물속 먹이사슬을 관찰한다!",
+      "caption": "물속 먹이사슬 | 강물에도 사슬이!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "강물 속 송사리를 큰 물고기가 먹고, 위엔 백로가 있네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "첨벙!", "position": "bottom-right", "angle": -7 },
+      "image_prompt": "COMPLETELY NEW SUNLIT CLEAR MOUNTAIN RIVER PEBBLE SHOAL — crystal shallow turquoise stream flowing past smooth round river stones and willow branches! A graceful white egret wades alertly watching a sleek trout chasing tiny sparkling minnows darting near lush green river weeds! Haru (left) and Seoyun (right) sit on a flat sunlit boulder peering happily into the clear water. NO text, NO letters, NO speech bubbles!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Twilight Oak Tree Hollow — Night Hunters Join the Web",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "보랏빛 황혼이 내려앉는 오래된 참나무 숲! 밤이 되자 **부엉이·박쥐·너구리**가 깨어나 먹이그물의 밤 교대 근무를 시작한다!",
+      "caption": "밤의 먹이그물 | 24시간 돌아가!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "밤에는 부엉이와 박쥐, 너구리가 먹이그물을 이어받아!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "부엉~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW PEACEFUL TWILIGHT ANCIENT OAK TREE FOREST glowing under soft lavender-indigo dusk sky with a slender crescent moon and twinkling first stars! A wise round-eyed brown owl perches silently on an oak branch hollow, tiny friendly silhouettes of night bats flutter above glowing fireflies, and a cute fluffy raccoon peers curiously near fallen acorns. Haru (left) holds a dim warm flashlight smiling quietly in awe, Seoyun (right) watches peacefully, hovering Komi (upper-right) glows softly. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Wooden Forest Ranger Tower — Interactive Web Balance Board",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "높다란 숲속 산림 감시탑 데크! 코미가 **거대한 투명 먹이그물 보드**를 띄워 **'개구리가 갑자기 사라진다면?'** 시뮬레이션을 시작한다!",
+      "caption": "실험 | 한 생물이 사라지면?",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "만약 먹이그물에서 개구리가 싹 사라지면 어떻게 될까?",
+          "position": "top-left",
+          "tail": "none"
+        },
+        {
+          "speaker": "하루",
+          "text": "으악! 메뚜기는 너무 많아지고, 뱀은 배고파질 것 같아!",
+          "position": "bottom-right",
+          "tail": "up-center"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT OPEN-AIR WOODEN FOREST RANGER WATCHTOWER DECK overlooking sweeping treetops! Floating cleanly in the sunny center sky is a crisp glowing translucent network diagram of 7 wildlife medallions (plant, rice, grasshopper, rabbit, frog, snake, hawk) joined by glowing cyan web lines, with the FROG medallion in the middle gently dimmed/fading out with a soft amber pulsing warning ring (pure visual icon, NO text or letters!). Haru (left) reacts surprised scratching his head, Seoyun (right) studies thoughtfully, hovering Komi (upper-right) gestures to the glowing diagram.",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime watchtower motion with locked camera. Gently swaying treetops surround the open deck while the floating translucent food-web hologram pulses softly with amber light around the central frog icon; Haru reacts surprised while Seoyun thinks curiously and Komi hovers calmly. Crisp 2D anime style, soft gentle wind chime only, no dialogue, no speech, no text.",
+      "narration_ko": "먹이사슬에서 어느 한 생물이 갑자기 사라지면, 그 아래는 너무 많아지고 위는 먹이가 줄어 균형이 흔들리게 돼요."
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Split Comparison Garden Pavilion — Simple Chain vs Complex Web",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 좋은 목조 정자! 왼쪽은 **단순한 먹이사슬(쉽게 끊어짐)**, 오른쪽은 **복잡한 먹이그물(다른 길로 균형 유지!)** 비교를 한눈에!",
+      "caption": "핵심 원리 | 그물이 촘촘해야 튼튼!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "서윤",
+          "text": "먹이그물이 촘촘하면 한 줄이 끊겨도 다른 길로 버텨!",
+          "position": "top-right",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "든든!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT TRADITIONAL WOODEN GARDEN PAVILION with two glowing translucent holographic comparison frames side-by-side floating cleanly between Haru (left) and Seoyun (right) (STRICTLY visual diagrams, NO text, NO letters!): LEFT frame shows a fragile single horizontal chain of 4 dots/icons with one snapped red X link breaking apart; RIGHT frame shows a sturdy lush interconnected web of 7 glowing green-gold nodes where one faded dot is effortlessly bypassed by shining alternate web lines! Seoyun (right) smiles pointing confidently to the sturdy right web, Haru (left) beams giving an impressed thumbs-up.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Sunlit Alpine Meadow Balance Pyramid — Numbers of Organisms",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "시원한 바람이 부는 고산 초원! 코미의 **생태 피라미드**로 **생산자(가장 많음) > 1차 소비자 > 2차 소비자(가장 적음)** 균형을 보여 준다!",
+      "caption": "생태 피라미드 | 아래가 넓어야 튼튼!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "아래층 식물이 가장 많고 위로 갈수록 수가 적어져야 안전해!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW WIDE SUNLIT ALPINE MEADOW overlooking crisp blue mountain ridges! Floating brightly in the open sky center is a sleek glowing 3-tier translucent glass ECOSYSTEM PYRAMID (NO text, NO numbers!): WIDE lush emerald BOTTOM tier packed with lots of grass & flowers (producers), MEDIUM warm amber MIDDLE tier showing several cute rabbits & grasshoppers (primary consumers), and NARROW radiant sky-blue TOP tier with 1–2 graceful gliding hawks (top predator)! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) admire the balanced pyramid!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Community Butterfly & Pollinator Garden — Helping Diversity",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "동네 친구들이 가꾼 알록달록 꽃밭 정원! 다양한 풀과 꽃·곤충·새가 어우러질수록 먹이그물이 더욱 풍성하고 건강해진다!",
+      "caption": "우리의 역할 | 다양한 생물 지키기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "꽃과 나무를 다양하게 가꾸면 먹이그물도 더 튼튼해지네!",
+          "position": "top-left",
+          "tail": "down-center"
+        }
+      ],
+      "sfx": { "text": "살랑~", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW CHEERFUL COMMUNITY BUTTERFLY AND WILDFLOWER GARDEN with pastel wooden raised flower beds, charming birdhouses, blooming lavender, marigolds, daisies, fluttering colorful butterflies, buzzing cute honeybees, and a happy bluebird perched on a wooden fence! Haru (left) carefully waters wildflowers with a cute green watering can smiling brightly, Seoyun (right) gently smiles admiring a butterfly landing near a daisy. Bright warm daylight, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sunset Flower Hill Gazebo — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "노을빛이 물드는 꽃언덕 전망대! 하루·서윤·코미가 오늘 배운 **먹이사슬과 먹이그물 핵심 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        {
+          "speaker": "코미",
+          "text": "한 줄은 먹이사슬! 얽히면 먹이그물! 다양할수록 튼튼해!",
+          "position": "top-left",
+          "tail": "none"
+        }
+      ],
+      "sfx": { "text": "완벽!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW WARM GOLDEN SUNSET FLOWER HILL GAZEBO overlooking glowing pastel hills and sparkling sky! Haru (left) gives a joyful double thumbs-up grinning wide, Seoyun (right) holds up her open nature notebook (tiny colorful web-diagram doodle, NO readable text!) smiling warmly, and hovering Komi (center-right) celebrates with sparkling golden stars! Generous clean sky headroom top-left, NO text anywhere!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Split Desert Dunes & Snowy Tundra Portal — EP23 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "황금빛 **사막**과 새하얀 **북극 눈밭**이 반씩 펼쳐지는 마법의 갈림길! 큰 귀 **사막 여우**와 동그란 귀 **북극 여우**가 등장하며 **다음 화(환경과 적응)**를 예고한다!",
+      "caption": "다음 화 예고 | 사막 여우 vs 북극 여우!",
+      "caption_position": "top-right",
+      "bubbles": [
+        {
+          "speaker": "하루",
+          "text": "우와!! 사막 여우는 귀가 왕 크고 북극 여우는 털이 복슬복슬!",
+          "position": "top-left",
+          "tail": "down-center"
+        },
+        {
+          "speaker": "코미",
+          "text": "다음은 EP23! 환경에 딱 맞춘 생물의 적응 대탐험!",
+          "position": "bottom-right",
+          "tail": "none"
+        }
+      ],
+      "image_prompt": "COMPLETELY NEW DRAMATIC SPLIT BIOME HERO TEASER — LEFT side glows with warm golden SUNLIT SAND DUNES featuring an adorable big-eared fennec desert fox waving; RIGHT side sparkles with crisp icy BLUE-WHITE ARCTIC SNOW TUNDRA featuring a fluffy small-eared white arctic fox smiling! Haru (bottom-left in summer vest amazement), Seoyun (bottom-right smiling delighted), and hovering Komi (upper-center-right) cheer in the shimmering divide! Bright theatrical Makoto Shinkai x Studio Ghibli style, NO text, NO letters!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "생물들이 먹고 먹히는 관계가 사슬처럼 한 줄로 이어진 것을 먹이사슬이라고 합니다.",
+    "실제 생태계에서는 먹이사슬들이 서로 얽혀 그물처럼 복잡한 먹이그물을 이룹니다.",
+    "먹이그물이 촘촘하고 생물이 다양할수록 한 생물의 수가 변해도 생태계의 균형이 잘 유지됩니다."
+  ],
+  "quiz": [
+    {
+      "question": "생태계에서 '먹이사슬'과 '먹이그물'의 차이점으로 가장 알맞은 것은?",
+      "context": "대나무 숲의 한 줄 사슬과 절벽 전망대 위의 거대한 연결망을 떠올려 보세요!",
+      "options": [
+        "먹이사슬은 한 줄로 이어진 관계이고, 먹이그물은 여러 사슬이 그물처럼 얽힌 관계이다",
+        "먹이사슬은 물속에만 있고, 먹이그물은 육지에만 있다",
+        "먹이그물은 식물끼리만 연결된 그림이다",
+        "먹이사슬에는 생산자가 없고 소비자만 있다"
+      ],
+      "answer": "1번 (먹이사슬은 한 줄로 이어진 관계이고, 먹이그물은 여러 사슬이 그물처럼 얽힌 관계이다)",
+      "explanation": "한 줄로 단순하게 이은 것이 먹이사슬이며, 실제 숲속처럼 여러 먹이사슬이 겹치고 얽힌 것이 먹이그물입니다."
+    },
+    {
+      "question": "어느 숲의 먹이사슬 '벼 → 메뚜기 → 개구리 → 뱀'에서 개구리가 갑자기 사라진다면 어떤 일이 생길까요?",
+      "context": "숲속 산림 감시탑에서 개구리 아이콘이 깜빡이며 사라지던 시뮬레이션을 기억해 보세요!",
+      "options": [
+        "메뚜기 수가 급격히 늘어나고, 개구리를 먹던 뱀의 수는 줄어든다",
+        "메뚜기 수가 바로 0마리가 되고 벼만 무한히 자란다",
+        "뱀이 대신 벼를 먹으며 아무 변화도 없다",
+        "생태계 균형이 전보다 훨씬 더 튼튼해진다"
+      ],
+      "answer": "1번 (메뚜기 수가 급격히 늘어나고, 개구리를 먹던 뱀의 수는 줄어든다)",
+      "explanation": "중간 단계인 개구리가 사라지면 먹히던 메뚜기는 급증하고, 개구리를 먹던 뱀은 먹이 부족으로 수가 줄어 균형이 깨집니다."
+    },
+    {
+      "question": "먹이그물이 촘촘하고 생물이 다양할수록 생태계가 더 튼튼한 이유는 무엇인가요?",
+      "context": "정자에서 본 단순한 사슬과 복잡한 그물 비교를 떠올려 보세요!",
+      "options": [
+        "한 생물의 수가 변해도 다른 먹이 연결이 대신 받쳐 주어 균형이 유지되기 때문이다",
+        "생물이 다양하면 아무도 먹이를 먹지 않기 때문이다",
+        "생산자가 전혀 필요 없어지기 때문이다",
+        "분해자가 일을 쉬어도 되기 때문이다"
+      ],
+      "answer": "1번 (한 생물의 수가 변해도 다른 먹이 연결이 대신 받쳐 주어 균형이 유지되기 때문이다)",
+      "explanation": "먹이그물이 복잡할수록 대체 먹이가 많아, 어느 한 생물의 수가 변해도 전체 생태계가 쉽게 무너지지 않습니다."
+    }
+  ]
+}

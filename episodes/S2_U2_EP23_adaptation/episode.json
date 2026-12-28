@@ -1,0 +1,232 @@
+{
+  "episode_id": "S2_U2_EP23",
+  "slug": "S2_U2_EP23_adaptation",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 생물과 환경 (4학년 2학기)",
+  "title": "사막 여우와 북극 여우! 환경과 생물의 적응",
+  "subtitle": "뜨거운 사막부터 얼어붙은 북극까지! 살아남는 몸의 비밀!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "생물은 자신이 살아가는 환경의 온도·물·빛·먹이 조건에 알맞게 몸의 생김새와 생활 방식을 바꾸며 적응한다",
+    "더운 사막의 사막 여우는 큰 귀로 열을 식히고, 추운 북극의 북극 여우는 작은 귀와 두꺼운 털로 체온을 지킨다",
+    "선인장의 가시, 나뭇가지 벌레의 보호색, 겨울잠과 철새의 이동도 모두 환경에 적응한 지혜이다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Golden Sunlit Desert Sand Dunes — Big-Eared Fennec Fox",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "눈부신 황금빛 사막 모래언덕! 하루가 커다란 귀를 쫑긋거리는 **사막 여우**를 보고 '왜 귀가 얼굴만 하지?!' 깜짝 놀란다!",
+      "caption": "더운 사막 | 귀가 커다란 이유!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와! 사막 여우는 귀가 얼굴만큼 엄청 크네?!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "쫑긋!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW EXPANSIVE GOLDEN SAHARA SAND DUNES under bright azure sky with radiant sunshine! An adorable sandy-cream fennec desert fox with huge oversized ears peeks cheerfully beside a desert rock. Haru (left) wears a light sun cap and summer vest waving amazed pointing gently at the fox's big ears, Seoyun (right) smiles holding her notebook wiping her brow playfully in the warm breeze. NO text, NO letters!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D anime desert dune motion with locked camera. Gentle warm breeze wisps fine golden sand across curved dunes while the cute fennec fox's big ears twitch slightly; Haru and Seoyun smile peacefully observing. Crisp 2D anime style, soft desert wind only, no dialogue, no speech, no text.",
+      "narration_ko": "뜨거운 사막에 사는 사막 여우는 왜 귀가 이렇게 클까요? 바로 커다란 귀로 몸속 열을 빠르게 식히기 위해서랍니다!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Crisp Arctic Ice Snowfield — Fluffy Small-Eared Arctic Fox",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "반짝이는 새하얀 북극 눈밭! 동그랗고 작은 귀에 복슬복슬한 흰 털을 두른 **북극 여우**가 포근하게 눈 속에 웅크려 있다!",
+      "caption": "추운 북극 | 귀가 작고 털이 두꺼워!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "북극 여우는 귀를 작게 줄이고 두꺼운 털로 열을 지켜!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "폭신~", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SPARKLING CRISP ARCTIC SNOWFIELD under pale pastel-blue winter sky with shimmering snow crystals and gentle icebergs in the distance! A super cute fluffy snow-white arctic fox with tiny rounded ears and a big bushy tail curls warmly on sparkling snow. Haru (left) and Seoyun (right) wear cozy matching scarves over their outfits smiling amazed, hovering Komi (upper-right) beams warmly. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Split Biome World Comparison — Adaptation Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "왼쪽은 황금 사막(**사막 여우·선인장**), 오른쪽은 새하얀 설원(**북극 여우·북극곰**)! 환경에 딱 맞게 진화한 생물들의 장대한 표지 컷!",
+      "bubbles": [
+        { "speaker": "코미", "text": "환경에 딱 맞춘 몸과 생활! 이게 바로 적응이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "짜잔~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy SPLIT BIOME wide hero shot — LEFT half glows warm sunlit golden desert dunes with big-eared fennec fox and tall spiky green cactus; RIGHT half sparkles crisp icy blue-white arctic tundra with fluffy small-eared white arctic fox and gentle snowy pine/ice peaks! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-center-right) stand joyfully across the shimmering magical divide celebrating nature's adaptation! Generous clear headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime split-biome motion with locked camera. Left desert sun gently shimmers over golden sand while right arctic snow crystals softly sparkle in the crisp air; fennec fox and arctic fox blink peacefully as Haru, Seoyun, and Komi smile happily. Crisp 2D anime style, soft gentle ambient chime only, no dialogue, no speech, no text.",
+      "narration_ko": "사막과 북극, 숲과 바다까지! 생물들은 자신이 살아가는 환경에 알맞게 몸의 생김새와 생활 방식을 바꾸며 살아가요."
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Sunlit Desert Cactus Oasis — Leaves Turned to Spines",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "건조한 사막 오아시스 바위 옆! 서윤이가 뚱뚱한 줄기와 뾰족한 가시를 가진 **선인장**의 물 절약 비결을 알려 준다!",
+      "caption": "식물의 적응 | 잎이 가시로 변신!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "선인장은 잎을 가시로 줄여 물이 새는 걸 막아 줘!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "오! 뚱뚱한 줄기 안엔 물을 잔뜩 저장해 두는구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT SOUTHWEST DESERT CACTUS OASIS beside warm terracotta rocks and small sparkling spring pool! A plump green saguaro cactus with delicate sharp spines and a blooming coral-pink flower stands prominently; a subtle translucent blue water-droplet glow shines gently inside the thick green stem (NO text!). Seoyun (right) points gently smiling wisely, Haru (left) nods amazed admiring the cactus.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Mossy Forest Bark Macro — Camouflage Masters",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "오래된 참나무 껍질 클로즈업! **자벌레·대벌레·청개구리**가 주변 색깔과 똑같은 **보호색**으로 몸을 숨겨 천적을 피한다!",
+      "caption": "보호색의 비밀 | 숨바꼭질 천재!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어?! 나뭇가지인 줄 알았는데 대벌레가 움직였어!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "깜짝!", "position": "bottom-right", "angle": -7 },
+      "image_prompt": "COMPLETELY NEW DAPPLED GREEN FOREST TREE TRUNK CLOSE-UP — mossy brown bark and fresh green leaves! Cleverly blending right into the scenery: a slender brown stick insect disguised perfectly along a twig, and a bright leaf-green tree frog sitting on a matching green leaf! Haru (left) peers closely with a magnifying glass eyes wide in playful surprise, Seoyun (right) chuckles pointing kindly at the hidden insect. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Golden Autumn Reed Sky — Migrating Birds",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "노을빛 가을 갈대밭 하늘 위로 V자 대열을 이루며 남쪽으로 날아가는 **철새(기러기·제비)** 무리!",
+      "caption": "행동 적응 ① | 따뜻한 곳으로 이동!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "철새들은 먹이와 따뜻한 날씨를 찾아 계절마다 이동해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "훨훨~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW EXPANSIVE GOLDEN AUTUMN WETLAND REED MARSH beneath warm apricot-blue late afternoon sky! A graceful V-shaped flock of migrating wild geese soars high across luminous clouds over swaying silver-gold reeds reflecting in calm water. Haru (left) and Seoyun (right) gaze joyfully upward shielding their eyes against warm sunbeams, hovering Komi (upper-right) waves cheerily. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Cozy Snowy Pine Hollow — Winter Hibernation",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "하얀 눈이 소복한 겨울 소나무 숲 아래 아늑한 굴! **곰과 개구리, 다람쥐**가 추위와 먹이 부족을 피해 **겨울잠**을 잔다!",
+      "caption": "행동 적응 ② | 에너지를 아끼는 겨울잠!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "겨울엔 먹이가 부족해서 겨울잠을 자며 에너지를 아껴!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "쿨쿨~", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW COZY WINTER SNOWY PINE FOREST cross-section cutaway view! Above the snow drifts: frosty evergreen pines sparkling under pale morning sun; below the warm earthy root hollow: a peaceful sleeping brown bear curled softly on dry autumn leaves while a tiny sleepy frog rests safely tucked in soft deep soil beside buried acorns! Haru (left) and Seoyun (right) look quietly smiling gently outside the snow bank holding soft mittens. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Vibrant Coral Reef Lagoon — Water Adaptations",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "투명 유리 해저 터널 전망대! 유선형 몸과 지느러미의 **물고기**, 물갈퀴가 있는 **오리·개구리**처럼 물에 적응한 생김새를 본다!",
+      "caption": "물속 적응 | 물갈퀴와 지느러미!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "물갈퀴와 매끈한 지느러미 덕분에 물속에서도 슝슝!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "슝슝~!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW LUMINOUS GLASS UNDERWATER AQUARIUM OBSERVATION TUNNEL with radiant turquoise sea rays above swaying kelp and pastel corals! Streamlined shimmering tropical fish, a graceful sea turtle gliding effortlessly with flippers, and bright floating sunlight caustics surround Haru (left), Seoyun (right), and hovering Komi (upper-right) marveling happily inside the dry arched glass tunnel. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Botanical Observation Deck — Adaptation Comparison Board",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "산뜻한 나무 데크 위 투명 홀로그램! **더운 곳(큰 귀·가시)** vs **추운 곳(작은 귀·두꺼운 털)** vs **숨기/이동(보호색·철새·겨울잠)** 총정리!",
+      "caption": "핵심 도해 | 환경별 적응 전략!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "열을 식히고, 체온을 지키고, 숨고 이동하고! 완벽한 적응!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT OPEN WOODEN MOUNTAIN OBSERVATORY DECK! Floating cleanly across the bright blue sky are 3 balanced sleek translucent glass icon cards (STRICTLY clean illustrations, NO text!): Card 1 (warm amber border: big-eared fennec fox + cactus), Card 2 (cool sky-blue border: small-eared white arctic fox + warm fur icon), Card 3 (emerald border: camouflaged green leaf frog + flying goose silhouette + sleeping bear icon)! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) admire the clear visual chart!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime observatory deck motion with locked camera. Gentle mountain clouds drift behind three softly glowing translucent adaptation icon cards; Haru, Seoyun, and hovering Komi smile warmly nodding in agreement. Crisp 2D anime style, soft airy wind chime only, no dialogue, no speech, no text.",
+      "narration_ko": "더운 곳·추운 곳·물속·숲속마다 살아남기 위해 생물들이 만든 놀라운 맞춤 전략이 바로 적응이에요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Spring Blossom Botanical Trail — Changing Seasons",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "화사한 봄 벚꽃과 새싹이 돋아나는 공원 길! 겨울눈을 뚫고 피어난 꽃과 깨어난 개구리처럼 생물은 계절 변화에도 민첩하게 반응한다!",
+      "caption": "계절 적응 | 봄이 오면 다시 활짝!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "날씨가 따뜻해지니까 꽃도 피고 동물들도 깨어나네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "활짝!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SPRING CHERRY BLOSSOM PARK PATH swirling with delicate pink petals under warm sunlit blue sky! Lush fresh green sprouts bloom beside stepping stones, a cheerful frog greets spring beside a bright garden puddle, and butterflies dance in golden breeze. Haru (left) stretches happily smiling at drifting petals, Seoyun (right) snaps a cheerful photo with her small camera. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sunny Hilltop Wooden Windmill Terrace — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "하얀 풍차가 도는 탁 트인 언덕 테라스! 하루·서윤·코미가 오늘 배운 **환경과 생물의 적응 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "생김새도, 보호색도, 겨울잠·철새 이동도 모두 적응이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "반짝!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT EUROPEAN-STYLE HILLTOP GARDEN TERRACE with a charming white wooden windmill spinning softly over rolling emerald meadows and radiant blue skies! Haru (left) gives a cheerful thumbs-up, Seoyun (right) holds up her open nature notebook (tiny fennec fox & arctic fox doodles, NO readable text!), hovering Komi (center-right) celebrates with bright golden sparkles! NO text anywhere!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Stormy Littered Riverbank vs Sparkling Green Restoration — EP24 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "쓰레기와 뿌연 연기가 드리워진 오염된 강가 vs 맑게 되살아나는 푸른 숲! **다음 화(생태계 SOS! 환경 오염과 생물 보전)**를 예고한다!",
+      "caption": "다음 화 예고 | 생태계 SOS! 보전 작전!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "앗! 강가에 쓰레기가 쌓이면 생물들이 다치겠어!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP24! 생태계를 지키는 보전 대작전 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW DRAMATIC CONTRAST RIVERBANK TEASER — LEFT side hazy gloomy muted riverbank with scattered plastic bottles and wilted grass (child-friendly, not scary), transitioning dramatically RIGHT into sparkling clean turquoise river, lush wildflowers, jumping fish, and smiling bright sunlight! Haru (left) looks determined rolling up his sleeves, Seoyun (right) holds a reusable cloth cleanup tote smiling bravely, hovering Komi (upper-right) beams with a glowing green sprout badge! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "생물은 살아가는 환경의 온도·빛·물·먹이 조건에 알맞게 몸의 생김새와 생활 방식을 바꾸며 적응합니다.",
+    "더운 사막의 사막 여우는 큰 귀로 열을 식히고, 추운 북극의 북극 여우는 작은 귀와 두꺼운 털로 체온을 지킵니다.",
+    "선인장의 가시, 나뭇가지 벌레의 보호색, 겨울잠, 철새의 이동도 모두 환경에 적응한 생존 전략입니다."
+  ],
+  "quiz": [
+    {
+      "question": "사막 여우의 귀가 북극 여우보다 훨씬 큰 가장 큰 이유는 무엇인가요?",
+      "context": "뜨거운 사막 모래언덕과 얼어붙은 북극 눈밭의 두 여우를 떠올려 보세요!",
+      "options": [
+        "큰 귀로 몸속의 열을 밖으로 쉽게 내보내 체온을 식히기 위해서",
+        "사막에서는 눈을 가리는 우산으로 쓰기 위해서",
+        "하늘을 날아다니며 먹이를 찾기 위해서",
+        "겨울잠을 잘 때 베개로 쓰기 위해서"
+      ],
+      "answer": "1번 (큰 귀로 몸속의 열을 밖으로 쉽게 내보내 체온을 식히기 위해서)",
+      "explanation": "더운 사막에 사는 사막 여우는 귀 표면적을 넓혀 열을 방출하고, 추운 북극 여우는 귀를 작게 줄여 체온이 빠져나가는 것을 막습니다."
+    },
+    {
+      "question": "건조한 사막에 사는 선인장의 잎이 뾰족한 '가시' 모양으로 바뀐 까닭은 무엇인가요?",
+      "context": "오아시스 바위 옆에서 관찰한 선인장의 뚱뚱한 줄기와 가시를 기억해 보세요!",
+      "options": [
+        "물이 바깥으로 증발하는 것을 줄이고 소중한 물을 지키기 위해서",
+        "비를 맞으면 더 빨리 말라 버리기 위해서",
+        "사막의 모래를 파헤치기 위해서",
+        "겨울에 얼어붙기 쉽게 만들기 위해서"
+      ],
+      "answer": "1번 (물이 바깥으로 증발하는 것을 줄이고 소중한 물을 지키기 위해서)",
+      "explanation": "선인장은 잎을 가시로 줄여 수분 손실을 막고, 두꺼운 줄기에 물을 저장하며 건조한 환경에 적응했습니다."
+    },
+    {
+      "question": "다음 중 생물이 계절과 환경 변화에 적응하는 '행동'으로 알맞지 않은 것은?",
+      "context": "가을 갈대밭의 철새, 눈 속의 겨울잠을 떠올려 보세요!",
+      "options": [
+        "철새들이 따뜻한 곳과 먹이를 찾아 이동한다",
+        "곰이나 개구리가 추운 겨울에 겨울잠을 잔다",
+        "대벌레가 나뭇가지와 비슷한 모습으로 몸을 숨긴다",
+        "사막 여우가 북극 한복판에서 얇은 여름 옷만 입고 겨울을 보낸다"
+      ],
+      "answer": "4번 (사막 여우가 북극 한복판에서 얇은 여름 옷만 입고 겨울을 보낸다)",
+      "explanation": "사막 여우는 더운 사막 환경에 적응한 생물이며, 추운 북극에서 견디기에는 북극 여우의 작은 귀와 두꺼운 털이 알맞습니다."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "episode_id": "S2_U2_EP24",
+  "slug": "S2_U2_EP24_conservation",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "2단원. 생물과 환경 (4학년 2학기 · 2단원 완결)",
+  "title": "생태계 SOS! 환경 오염과 생물 보전",
+  "subtitle": "오염된 강과 숲을 되살려라! 우리 모두 생태계 지킴이!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "쓰레기·폐수·매연 같은 환경 오염과 무분별한 개발은 생물의 서식지를 파괴해 생태계 균형을 무너뜨린다",
+    "플라스틱 쓰레기나 미세 오염 물질은 먹이그물을 따라 이동하며 동물과 사람 모두에게 피해를 준다",
+    "쓰레기 줄이기, 분리배출, 물·전기 절약, 나무 심기와 생물 서식지 보호로 건강한 생태계를 되살릴 수 있다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Polluted City Stream Bend — Ecosystem SOS",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "플라스틱 컵과 비닐봉지가 둥둥 떠다니는 흐린 하천! 물고기와 오리가 살 곳을 잃은 모습에 하루가 깜짝 놀란다!",
+      "caption": "2단원 완결 | 생태계 SOS!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "으악! 쓰레기가 강물을 막아서 물고기들이 힘들어해!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "깜짝!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW HAZY SUBURBAN STREAM BEND with scattered plastic bottles and paper cups caught near dull reeds and murky water — child-friendly gentle warning mood, NOT scary or graphic! A few small fish dart away looking worried near a stone bank. Haru (left) points dismayed with eyebrows furrowed, Seoyun (right) holds her notebook looking determined to help. Clean luminous Shinkai x Ghibli 2D anime style, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime stream motion with locked camera. Gentle murky stream ripples nudge a floating plastic bottle slowly near swaying reeds while Haru and Seoyun look seriously at the water ready to help. Crisp 2D anime style, soft gentle breeze only, no dialogue, no speech, no text.",
+      "narration_ko": "버려진 쓰레기 하나, 쏟아진 오염수 한 방울이 생태계 전체의 균형을 흔들 수 있어요. 지금 생태계가 구조 신호를 보내고 있답니다!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Rooftop Air-Quality Lookout — Air, Water & Soil Pollution",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "학교 옥상 관찰대! 코미가 **대기(매연)·수질(폐수)·토양(쓰레기)** 3대 오염 아이콘을 띄워 환경 오염의 종류를 설명한다!",
+      "caption": "환경 오염 3총사 | 공기·물·흙!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "공기·물·흙이 오염되면 거기 사는 생물도 다 아파해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "삐빅!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT SCHOOL ROOFTOP OBSERVATION TERRACE overlooking distant city skyline with faint misty factory smoke wisps on the far horizon! Hovering Komi (upper-right) displays 3 sleek translucent warning icons floating cleanly in the air (smoke cloud icon, murky water drop icon, tangled plastic soil icon — strictly pure icons, NO text!). Haru (left) nods seriously, Seoyun (right) writes thoughtfully on her clipboard.",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Glowing Green Earth Hands — Conservation Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "맑은 폭포·푸른 숲·고래와 새가 어우러진 눈부신 **생태계 복원 파노라마**! 우리 손으로 되살린 푸른 지구의 대표 표지 컷!",
+      "bubbles": [
+        { "speaker": "코미", "text": "작은 실천이 모여 생태계를 다시 숨 쉬게 만들어!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "반짝~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli RESTORED GREEN EARTH VALLEY wide hero shot — radiant golden sunbeams piercing emerald treetops over a sparkling turquoise river brimming with leaping fish, fluttering blue butterflies, blooming wildflowers, a soaring eagle, and a soft glowing translucent emerald shield sparkle wrapping the valley harmoniously! Haru (bottom-left holding a tiny potted sapling), Seoyun (bottom-right smiling proudly holding a reusable eco tote), and hovering Komi (upper-right glowing bright) celebrate ecosystem conservation! Generous sky headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime valley restoration motion with locked camera. Sunbeams softly shimmer across lush green treetops and sparkling turquoise river ripples while butterflies drift gently past; Haru holds a tiny sapling smiling proudly alongside Seoyun and glowing Komi. Crisp 2D anime style, uplifting gentle forest ambiance and soft chime only, no dialogue, no speech, no text.",
+      "narration_ko": "오염된 자연도 우리가 함께 아끼고 되살리면, 다시 수많은 생물이 어우러지는 건강한 생태계로 돌아올 수 있어요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Clear Coastal Beach Cleanup — Plastic & Marine Life",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "파도가 밀려오는 모래사장! 하루와 서윤이가 집게와 천 가방으로 **플라스틱 쓰레기**를 주워 바다거북과 물고기를 지킨다!",
+      "caption": "실천 ① | 플라스틱 쓰레기 줍기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "비닐과 플라스틱을 치우면 바다거북이 안전하게 헤엄쳐!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "내가 줍는 한 조각이 바다 친구를 살리는구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT KOREAN SANDY BEACH COVE with crisp sparkling blue waves and friendly distant sea rocks! Haru (left) and Seoyun (right) wear cheerful cotton gloves using wooden tongs to cleanly pick up a couple of stray plastic bottles into bright canvas cleanup bags; offshore in sparkling clear shallow water a cute happy sea turtle swims peacefully! NO text, NO letters!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Bright Community Recycling Station — Separate Waste Smartly",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "산뜻한 동네 분리배출 정거장! **종이·플라스틱·캔·유리**를 알맞은 색깔 통에 쏙쏙 분리배출하며 자원을 재활용한다!",
+      "caption": "실천 ② | 꼼꼼한 분리배출!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "깨끗이 헹궈 분리배출하면 쓰레기가 새 자원으로 변신해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "쏙쏙!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN NEIGHBORHOOD ECO-RECYCLING PAVILION shaded by leafy green park trees! Four neat colorful color-coded recycling bins (blue, green, amber, coral — pure simple shape icons only, NO text!). Haru (left) happily drops a clean flattened cardboard box into the blue bin, Seoyun (right) neatly places a rinsed glass jar in the green bin, hovering Komi (upper-right) gives sparkling stars! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Sunlit Hillside Tree-Planting Day — Rebuilding Habitats",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "봄바람 부는 푸른 언덕! 하루와 서윤이가 어린 묘목을 심고 물을 주며 새와 다람쥐가 돌아올 **새 보금자리**를 만든다!",
+      "caption": "실천 ③ | 나무 심고 숲 가꾸기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우리가 심은 나무가 자라면 새와 다람쥐 집이 되겠지?!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "쑥쑥~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNNY SPRING HILLSIDE TREE-PLANTING FIELD dotted with small newly planted saplings and smiling warm distant community trees under fluffy clouds! Haru (left) gently pats rich dark soil around a fresh green sapling smiling warmly, Seoyun (right) waters the sapling with a cheerful sky-blue watering can as a little curious bluebird watches from a nearby fence post. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Eco-Friendly Wooden Home Kitchen — Saving Water & Energy",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 드는 따뜻한 집 안 부엌! 양치 컵 쓰기, 빈방 불 끄기, **텀블러·장바구니** 챙기기로 일상 속 환경 지킴이를 실천한다!",
+      "caption": "실천 ④ | 생활 속 작은 습관!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "텀블러 쓰고, 안 쓰는 불 끄기! 매일 쉽게 할 수 있어!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "딸깍!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW WARM SUNLIT WOODEN ECO-HOME KITCHEN — potted herbs on sunny windowsill, shiny stainless reusable water bottle/tumbler and folded canvas tote bag resting cleanly on a wooden counter! Seoyun (right) smiles holding her bright reusable tumbler, Haru (left) reaches up smiling cheerfully flipping off an unused hallway light switch. Bright cozy anime interior, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sparkling Restored River Park — Wildlife Returns",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "맑고 깨끗하게 되살아난 하천 공원! 1컷의 오염된 물가가 어느새 투명한 시냇물로 바뀌어 물고기와 백로가 다시 찾아왔다!",
+      "caption": "놀라운 변화 | 생물이 돌아온 강!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와!! 아까 그 강이 맞나?! 물고기와 백로가 돌아왔어!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "짜잔~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SPARKLING CLEAN RESTORED CITY RIVER PARK — crystal turquoise water flowing past lush blooming waterside irises, a graceful white egret standing proudly, shimmering small silver fish leaping cheerfully, children's wooden bike bridge glowing under warm blue skies! Haru (left), Seoyun (right), and hovering Komi (upper-right) wave delightedly from the spotless riverside deck! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Forest Ranger Bio-Dome — Conservation Mission Diagram",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "푸른 유리 돔 생태센터! 코미가 **줄이기(Reduce) · 다시 쓰기(Reuse) · 재활용(Recycle) + 서식지 보호** 4대 보전 미션을 한눈에 띄운다!",
+      "caption": "핵심 도해 | 생태계 보전 4원칙!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "줄이고, 다시 쓰고, 재활용하고, 숲을 지키면 지구 튼튼!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT ECO-CENTER GLASS BIO-DOME interior filled with lush botanical arches! Floating cleanly in the sunny center are 4 glowing circular translucent emerald-cyan icon badges (NO text!): (1) sparkling reusable tumbler badge, (2) cloth tote bag badge, (3) circular green recycle arrows badge, (4) sprouting tree sapling badge! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) cheer proudly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime eco bio-dome motion with locked camera. Warm sunlight beams shimmer gently behind four softly glowing circular conservation icon badges; Haru, Seoyun, and hovering Komi smile proudly nodding. Crisp 2D anime style, soft gentle crystal chime only, no dialogue, no speech, no text.",
+      "narration_ko": "쓰레기를 줄이고, 다시 쓰고, 재활용하며, 생물의 서식지를 아끼는 작은 실천이 생태계를 살리는 가장 큰 힘이에요!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "School Eco-Club Pledge Board — Friends Join Together",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 드는 학교 생태 동아리 화단! 하루와 서윤이가 손에 든 작은 화분을 들어 보이며 생태계 지킴이 약속을 다진다!",
+      "caption": "우리의 약속 | 함께 지켜요!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우리 반 친구들이랑 매일 1가지씩 꼭 실천할 거야!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "파이팅!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT SCHOOL COURTYARD FLOWERBED GARDEN with cheerful wooden planter boxes full of bright yellow marigolds and green herbs! Haru (left) and Seoyun (right) bump fists cheerfully holding cute painted terracotta mini flower pots with sprouting seedlings smiling brightly together. NO text, NO letters!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Golden Starlight Park Pavilion — Unit 2 Summary",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "2단원 `생물과 환경` 완결 축하! 하루·서윤·코미가 **생태계 구성·먹이그물·적응·보전**을 모두 정복하며 멋지게 하이파이브!",
+      "bubbles": [
+        { "speaker": "코미", "text": "2단원 생물과 환경 완결! 모두 멋진 생태계 지킴이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "완결!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW CELEBRATORY GOLDEN SUNSET PARK OVERLOOK DECK glowing with warm sky lanterns and sparkling emerald fireflies! Haru (left) gives a triumphant thumbs-up jumping slightly, Seoyun (right) holds up her completed nature field journal smiling radiant, hovering Komi (center-right) showers cheerful tiny green-gold sparkles! Generous clear sky headroom top-left, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Bright Chemistry Lab Bench — O2 & CO2 Gas Teaser for EP25",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "반짝이는 **3단원 `여러 가지 기체`** 실험실! 투명 집기병 속 **활활 타오르는 산소** vs **불을 끄는 이산화탄소** 예고!",
+      "caption": "다음 단원 예고 | 3단원 여러 가지 기체!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와!! 투명한 공기 속에도 힘이 다른 기체들이 있어?!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP25! 산소 vs 이산화탄소 불꽃 대결 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN ELEMENTARY SCIENCE CHEMISTRY LAB with gleaming glass gas jars and floating translucent pastel bubble sparkles! On the sunny lab table stand two clean glass jars side-by-side: LEFT jar glows gently with bright cheerful golden flame sparkles (oxygen), RIGHT jar shimmers softly with cool blue fizzing calm bubbles extinguishing a tiny ember (CO2) — strictly safe clean cartoon visual, NO smoke explosion, NO text! Haru (left) leans amazed wide-eyed, Seoyun (right) smiles adjusting her safety glasses, hovering Komi (upper-right) cheers!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "쓰레기·폐수·매연 같은 환경 오염은 생물의 서식지를 해치고 생태계 균형을 무너뜨립니다.",
+    "오염 물질과 플라스틱 쓰레기는 먹이그물을 따라 이동하며 동물과 사람 모두에게 피해를 줍니다.",
+    "분리배출, 쓰레기 줄이기, 물·전기 절약, 나무 심기로 건강한 생태계를 되살릴 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "다음 중 생태계의 균형을 깨뜨리는 '환경 오염'의 예로 알맞지 않은 것은?",
+      "context": "공기·물·흙이 아파하던 오염 장면과 되살아난 강가를 비교해 보세요!",
+      "options": [
+        "공장에서 정화되지 않은 폐수를 강에 흘려보낸다",
+        "하천이나 바다에 플라스틱 쓰레기를 함부로 버린다",
+        "어린 묘목을 심고 깨끗한 물가를 가꾼다",
+        "자동차와 공장에서 매연을 많이 내뿜는다"
+      ],
+      "answer": "3번 (어린 묘목을 심고 깨끗한 물가를 가꾼다)",
+      "explanation": "나무 심기와 물가 정화는 환경 오염이 아니라 생태계를 되살리는 보전 활동입니다."
+    },
+    {
+      "question": "바다에 버려진 플라스틱 쓰레기가 결국 사람에게도 피해를 주는 까닭은 무엇인가요?",
+      "context": "앞 화에서 배운 먹이사슬·먹이그물의 연결을 떠올려 보세요!",
+      "options": [
+        "작은 물고기가 먹은 오염 물질이 먹이그물을 따라 큰 물고기와 사람에게도 이어지기 때문이다",
+        "플라스틱이 바닷물을 모두 사막으로 바꿔 버리기 때문이다",
+        "쓰레기가 밤마다 하늘로 날아가 별을 가리기 때문이다",
+        "물고기가 플라스틱을 먹으면 더 튼튼해지기 때문이다"
+      ],
+      "answer": "1번 (작은 물고기가 먹은 오염 물질이 먹이그물을 따라 큰 물고기와 사람에게도 이어지기 때문이다)",
+      "explanation": "생태계는 먹이그물로 모두 연결되어 있어서, 오염 물질은 생물에서 생물로 이동하며 결국 사람에게까지 영향을 미칩니다."
+    },
+    {
+      "question": "우리들이 매일 생활 속에서 생태계를 지키기 위해 실천할 수 있는 행동은?",
+      "context": "분리배출 정거장과 따뜻한 집 안 부엌 장면을 기억해 보세요!",
+      "options": [
+        "텀블러와 장바구니를 사용하고 깨끗이 분리배출한다",
+        "양치하는 내내 수돗물을 끝까지 틀어 둔다",
+        "아무도 없는 빈방의 전등과 에어컨을 계속 켜 둔다",
+        "과자 봉지를 길가에 버리고 모른 척한다"
+      ],
+      "answer": "1번 (텀블러와 장바구니를 사용하고 깨끗이 분리배출한다)",
+      "explanation": "일회용품 줄이기, 분리배출, 물·전기 절약 같은 작은 실천이 모여 건강한 생태계를 지켜 줍니다."
+    }
+  ]
+}
