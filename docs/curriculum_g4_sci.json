@@ -326,7 +326,7 @@
                 "온도가 높아지면 기체 부피 증가",
                 "온도가 낮아지면 기체 부피 감소"
               ],
-              "status": "planned"
+              "status": "completed"
             },
             {
               "id": "S2_U3_EP27",
