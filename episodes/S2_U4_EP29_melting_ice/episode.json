@@ -1,0 +1,227 @@
+{
+  "episode_id": "S2_U4_EP29",
+  "slug": "S2_U4_EP29_melting_ice",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 기후변화와 우리 생활 (4학년 2학기)",
+  "title": "녹아내리는 빙하! 북극곰의 구조 신호",
+  "subtitle": "지구가 점점 뜨거워지는 지구 온난화와 기후변화의 첫 신호!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "기후는 오랜 기간 평균적인 날씨이며, 지구의 평균 기온이 점점 높아지는 현상을 지구 온난화라고 한다",
+    "지구 온난화로 북극 빙하가 녹고 폭염·가뭄·폭우 같은 이상 기후가 자주 나타난다",
+    "북극곰을 비롯한 많은 생물이 서식지를 잃어 위험에 처해 있어 관심과 실천이 필요하다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright Arctic Iceberg Ocean — Shrinking Ice Floe",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "푸른 북극 바다! 옛날 사진보다 훨씬 작아진 **얼음 조각** 위에 서 있는 귀여운 북극곰을 보고 하루가 깜짝 놀란다!",
+      "caption": "4단원 기후변화 | 북극곰의 구조 신호!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "앗! 북극곰이 서 있는 얼음이 전보다 훨씬 작아졌어!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "뚝뚝!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW CRISP ARCTIC SEA OBSERVATION BOAT DECK overlooking sparkling turquoise ocean dotted with small sunlit melting ice floes! One gentle cute white polar bear stands thoughtfully on a small rounded ice chunk looking toward the sky (child-friendly, hopeful mood). Haru (left) and Seoyun (right) wear cozy matching windbreakers watching intently holding binoculars. NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime arctic ocean motion with locked camera. Small ice floes bob gently in calm turquoise ripples while the polar bear blinks softly; Haru and Seoyun observe warmly from the boat rail. Crisp 2D anime style, soft arctic breeze only, no dialogue, no speech, no text.",
+      "narration_ko": "지구의 평균 기온이 조금씩 높아지면서, 북극의 거대한 빙하가 빠르게 녹아내리고 있어요."
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Weather Observatory Screen — Weather vs Climate",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "기상 관측소! 코미가 **오늘 하루 날씨**와 **수십 년 평균 기후**의 차이를 알기 쉽게 비교해 준다!",
+      "caption": "기본 개념 | 날씨 vs 기후!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "날씨는 오늘 하루 변화고, 기후는 오랜 기간의 평균이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "띠링!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN WEATHER OBSERVATORY ROOM with panoramic sky glass! Floating cleanly between Haru (left) and Seoyun (right) are two neat translucent glass icon displays (NO text!): LEFT daily icon panel (sun/cloud/raindrop quick flip); RIGHT long-term golden trend icon showing a gently rising thermometer line over calm seasons! Hovering Komi (upper-right) beams happily. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Glowing Earth Glacier & Polar Bear — Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "푸른 지구와 북극 빙하가 한눈에 펼쳐지는 웅장한 표지! 지구의 온도를 지키기 위한 **기후변화 탐험 출발!**",
+      "bubbles": [
+        { "speaker": "코미", "text": "뜨거워지는 지구를 식혀 줄 지혜를 함께 찾아보자!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "출발!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy wide hero shot — sunlit arctic mountain glacier horizon meeting a vast glowing sky showing a luminous translucent blue-emerald planet Earth hologram softly pulsing above calm sea ice where a gentle polar bear watches peacefully! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) stand bravely on a snowy lookout deck determined to protect Earth! Generous airy headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime arctic hero motion with locked camera. Sunbeams shimmer softly over sparkling glaciers while the glowing planet Earth hologram rotates very gently above; Haru, Seoyun, and hovering Komi smile determinedly. Crisp 2D anime style, soft airy chime only, no dialogue, no speech, no text.",
+      "narration_ko": "지구가 점점 따뜻해지는 지구 온난화! 왜 이런 일이 벌어지고, 우리는 지구를 위해 무엇을 할 수 있을까요?"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Split Glacier Then vs Now — Visible Evidence",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "빙하 박물관의 **옛날 vs 지금 사진 비교**! 눈부시게 넓었던 하얀 빙하가 지금은 많이 줄어들어 푸른 물이 드러났다!",
+      "caption": "증거 발견 | 줄어든 빙하!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "몇십 년 전엔 얼음이 가득했는데 지금은 물이 많아졌어!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "우리가 교과서에서 보던 것보다 훨씬 빠른 변화네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT POLAR SCIENCE MUSEUM GALLERY — two side-by-side framed landscape photo displays floating cleanly: LEFT frame shows expansive thick snow-white glacier covering a wide bay; RIGHT frame shows the same bay with noticeably smaller glacier and wider open blue water! Seoyun (right) points comparing thoughtfully, Haru (left) nods seriously. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Hot Summer City Street — Extreme Heatwaves",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "한여름 뜨거운 도심 그늘막! 예전보다 훨씬 더 길고 더워진 **폭염**과 갑자기 쏟아지는 **폭우·가뭄**이 모두 이상 기후 신호!",
+      "caption": "이상 기후 ① | 점점 심해지는 폭염!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "요즘 여름이 너무 덥고 소나기도 확 쏟아지는 것 같아!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "후끈!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUN-DRENCHED SUMMER PARK SHADE PAVILION — shimmering heatwave sunlight over city avenue while Haru (left) fans himself drinking cool water from a reusable bottle, Seoyun (right) smiles holding a pastel sun parasol looking thoughtfully at a bright sky. Child-friendly cheerful mood, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Dry Cracked Stream & Sudden Rain — Drought & Heavy Rain",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "한쪽은 메마른 **가뭄**, 한쪽은 넘치는 **폭우**! 기후가 균형을 잃으면 계절과 날씨도 예측하기 어려워진다!",
+      "caption": "이상 기후 ② | 가뭄과 폭우!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "지구가 뜨거워지면 가뭄·폭우·태풍도 더 자주 나타나!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "쏴아!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CLEAN SPLIT WEATHER ILLUSTRATION BOARD inside a bright weather lab — LEFT panel shows sunny dry cracked earth beside a thirsty little sprout; RIGHT panel shows heavy dramatic blue summer rain pouring over overflowing umbrellas! Haru (left), Seoyun (right), and hovering Komi (upper-right) examine carefully. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Mountain Apple Orchard — Shifting Korean Crops",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "햇살 좋은 과수원! 기온이 오르면서 우리나라에서 잘 자라던 **사과·감귤** 같은 작물 재배 지역도 점점 북쪽으로 이동한다!",
+      "caption": "우리 생활 변화 | 바뀐 과일 지도!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "날씨가 따뜻해져서 사과가 자라는 곳도 북쪽으로 옮겨 가!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "아삭!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT KOREAN HILLSIDE ORCHARD — lush leafy trees carrying both crisp bright red apples and distant sunny golden tangerines across terraced green hills under bright clouds! Haru (left) holds a glossy red apple amazed, Seoyun (right) smiles nodding thoughtfully with her field notebook. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Bright Coral Sea Window — Warming Oceans",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "바닷물도 따뜻해지고 있어요! 수온이 오르면 알록달록한 **산호초**가 하얗게 변하는 **백화 현상**으로 바다 생물 집이 줄어든다!",
+      "caption": "바다의 신호 | 아픈 산호초!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "바다가 따뜻해지면 산호초가 색을 잃어 물고기도 힘들어해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "출렁!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT MARINE RESEARCH GLASS WINDOW — clear turquoise reef contrasting vibrant healthy coral and bright clownfish (left side) with pale bleached white coral (right side, gentle educational visual, NOT scary!). Haru (left) and Seoyun (right) watch carefully, hovering Komi (upper-right) displays a small gentle blue water-thermometer icon. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Earth Thermometer Diagram Hall — 3 Global Warming Signs",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "투명 홀로그램 총정리! **① 빙하 감소 · ② 이상 기후(폭염·폭우·가뭄) · ③ 동식물 서식지 변화** 3대 신호를 한눈에!",
+      "caption": "핵심 도해 | 지구 온난화 3대 신호!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "빙하·날씨·생물이 모두 지구 온난화 신호를 보내고 있어!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT CIRCULAR CLIMATE SCIENCE CENTER — floating clearly across the sunlit dome are 3 crisp glowing glass icon circles (NO text!): (1) melting glacier ice floe + polar bear, (2) blazing sun + heavy rain cloud, (3) rising red-mercury globe thermometer! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) study determinedly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime climate dome motion with locked camera. Sunbeams drift gently across three glowing circular climate-sign icons while Haru, Seoyun, and hovering Komi nod thoughtfully. Crisp 2D anime style, soft crystal chime only, no dialogue, no speech, no text.",
+      "narration_ko": "녹아내리는 빙하, 잦아지는 폭염과 폭우, 변해 가는 동식물의 서식지! 모두가 우리 지구가 보내는 구조 신호랍니다."
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Cozy Reading Lounge — Hope for Our Planet",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "도서관 창가! 지구가 왜 뜨거워지는지 **원인**을 알면 우리가 다시 지구를 지킬 수 있다고 희망을 다진다!",
+      "caption": "우리의 다짐 | 원인을 찾자!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "지구가 왜 뜨거워지는지 알면 우리가 구할 수 있겠지?!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "불끈!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW COZY SUNLIT WOODEN LIBRARY WINDOW SEAT — bright green trees outside, stacks of illustrated Earth picture books on a low table. Haru (left) clenches his fist determinedly smiling hopeful, Seoyun (right) nods brightly opening a colorful atlas book. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Starlight Arctic Horizon Deck — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "맑은 밤하늘 오로라가 살짝 빛나는 전망대! 오늘 배운 **기후변화와 지구 온난화 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "빙하 감소·이상 기후·생물 변화! 다음엔 원인을 찾아보자!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "화이팅!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW SERENE TWILIGHT AURORA OVERLOOK DECK glowing gently with soft emerald and turquoise aurora ribbons above distant snowy peaks! Haru (left) gives a cheerful thumbs-up, Seoyun (right) holds her open notebook (tiny Earth & polar bear doodles, NO readable text!), hovering Komi (center-right) glows happily! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Earth Wrapped in Cozy Blanket — EP30 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "다음 화 예고! 지구를 포근하게 덮는 투명 **이불(온실가스)**이 너무 두꺼워져서 생기는 **온실효과** 대탐험!",
+      "caption": "다음 화 예고 | 지구를 덮은 이불!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우와! 지구를 덮은 이불이 너무 두꺼워졌어?!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP30! 인간 활동과 온실가스 탐험 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW PLAYFUL SPACE OBSERVATORY HOLOGRAM TEASER — cute bright planet Earth wrapped loosely inside a glowing translucent shimmering warm sky-amber blanket representing greenhouse gases trapping tiny golden sun-rays! Haru (left) leans amazed wide-eyed, Seoyun (right) smiles realizing, hovering Komi (upper-right) waves cheerily! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "기후는 오랜 기간 평균적인 날씨이며, 지구 평균 기온이 높아지는 현상을 지구 온난화라고 합니다.",
+    "지구 온난화로 북극 빙하가 녹고, 폭염·폭우·가뭄 같은 이상 기후가 점점 자주 나타납니다.",
+    "기온이 오르면서 산호초 백화, 과일 재배 지역 이동 등 동식물의 서식지와 우리 생활도 변하고 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "지구의 평균 기온이 점점 높아지는 현상을 무엇이라고 부르나요?",
+      "context": "북극 빙하가 줄어들고 여름 폭염이 심해지는 장면을 떠올려 보세요!",
+      "options": ["지구 온난화", "빙하기", "증발", "자전"],
+      "answer": "1번 (지구 온난화)",
+      "explanation": "지구 온난화는 오랜 기간 지구의 평균 기온이 점점 상승하는 현상을 말합니다."
+    },
+    {
+      "question": "지구 온난화로 인해 나타나는 변화로 알맞지 않은 것은?",
+      "context": "빙하 박물관·여름 공원·사과 과수원·산호초 장면을 기억해 보세요!",
+      "options": [
+        "북극의 빙하가 녹아 북극곰의 서식지가 줄어든다",
+        "폭염·폭우·가뭄 같은 이상 기후가 자주 나타난다",
+        "사과 같은 작물이 잘 자라는 지역이 점점 북쪽으로 이동한다",
+        "전 세계 바다의 얼음이 매년 10배씩 늘어나 여름이 사라진다"
+      ],
+      "answer": "4번 (전 세계 바다의 얼음이 매년 10배씩 늘어나 여름이 사라진다)",
+      "explanation": "지구 온난화가 진행되면 빙하가 늘어나지 않고 오히려 빠르게 녹아 줄어듭니다."
+    },
+    {
+      "question": "'날씨'와 '기후'를 바르게 구별한 설명은?",
+      "context": "기상 관측소의 두 투명 화면 비교를 떠올려 보세요!",
+      "options": [
+        "날씨는 오늘 하루의 변화이고, 기후는 오랜 기간의 평균적인 날씨이다",
+        "날씨는 바다에만 있고, 기후는 육지에만 있다",
+        "기후는 1시간마다 바뀌고, 날씨는 100년 동안 똑같다",
+        "날씨와 기후는 완전히 다른 행성의 이름이다"
+      ],
+      "answer": "1번 (날씨는 오늘 하루의 변화이고, 기후는 오랜 기간의 평균적인 날씨이다)",
+      "explanation": "날씨는 짧은 기간의 대기 상태, 기후는 수십 년 동안의 평균적인 날씨 특징을 뜻합니다."
+    }
+  ]
+}

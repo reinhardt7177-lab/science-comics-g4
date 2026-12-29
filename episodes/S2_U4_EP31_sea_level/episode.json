@@ -1,0 +1,222 @@
+{
+  "episode_id": "S2_U4_EP31",
+  "slug": "S2_U4_EP31_sea_level",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 기후변화와 우리 생활 (4학년 2학기)",
+  "title": "바다가 높아진다! 해수면 상승과 우리 생활",
+  "subtitle": "녹은 빙하와 데워진 바닷물이 만드는 해수면 상승의 비밀!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "지구 온난화로 육지 빙하가 녹아 바다로 흐르고, 바닷물도 데워져 부피가 커지면서 해수면이 높아진다",
+    "해수면이 상승하면 낮은 섬나라와 해안 도시가 침수 위험에 처하고 갯벌·해안 생태계도 변한다",
+    "온실가스를 줄이는 노력과 함께 해안 숲(맹그로브·갯벌) 보전 및 안전한 대비가 중요하다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright Coastal Stone Pier — Higher Tide Line",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "바닷가 돌계단! 예전보다 훨씬 높은 칸까지 **바닷물**이 차오른 모습을 보고 하루가 깜짝 놀란다!",
+      "caption": "해수면 상승 | 높아진 바다 높이!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어라? 바닷물이 예전보다 훨씬 위까지 올라왔잖아!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "찰싹!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT COASTAL HARBOR STONE STEPS beside crystal blue sea — gentle waves lapping noticeably higher along wet tide stairs with a simple brass measurement post (NO text or numbers!). Haru (left) points wide-eyed curious, Seoyun (right) compares thoughtfully with her notebook. Clean luminous Shinkai x Ghibli 2D anime style, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime coastal pier motion with locked camera. Gentle clear turquoise waves lap softly against wet stone steps while sunlit clouds drift peacefully; Haru and Seoyun observe curiously. Crisp 2D anime style, soft gentle sea wave sound only, no dialogue, no speech, no text.",
+      "narration_ko": "지구가 따뜻해지면 바다의 높이(해수면)가 점점 올라가요! 도대체 어떤 두 가지 이유 때문에 바다가 높아질까요?"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Two-Tub Lab Experiment — Melting Land Ice vs Sea Ice",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 깔끔한 **두 수조 실험**! 육지 위 **빙하(얼음)**가 녹아 물로 내려오면 수위가 쑥! 올라간다!",
+      "caption": "원인 ① | 육지 빙하가 녹아요!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "땅 위 빙하가 녹아 바다로 흘러들면 바다 높이가 쑥 올라!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "쑥~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SCIENCE LAB BENCH displaying a clear glass water tank with a smooth rock island holding melting sparkling ice cubes dripping steadily into clear blue water, visibly raising the calm waterline (simple colored tape tick marks, NO text!). Haru (left) and Seoyun (right) watch amazed, hovering Komi (upper-right) beams happily! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Island Village & Sparkling Tide — Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "투명한 푸른 바다 위 **작은 산호섬 마을**! 높아지는 파도 속에서 소중한 섬과 해안 마을을 지켜 내자는 대표 표지!",
+      "bubbles": [
+        { "speaker": "코미", "text": "빙하도 녹고 바닷물도 커져! 함께 바다 높이를 지켜야 해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "철썩~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy wide hero shot — sunlit tropical coral island village with charming stilt cottages surrounded by sparkling turquoise ocean waves rising gently near lush green mangrove trees under bright azure clouds! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) stand cheerfully on a safe wooden pier lookout holding a glowing protective Earth emblem! Generous airy headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime island lookout motion with locked camera. Sparkling turquoise sea gently ripples around green mangrove roots and charming wooden cottages while Haru, Seoyun, and hovering Komi smile warmly looking over the horizon. Crisp 2D anime style, soft ocean breeze and chime only, no dialogue, no speech, no text.",
+      "narration_ko": "육지 빙하가 녹아 흘러들고, 바닷물 자체가 따뜻해져 부피가 커지면서 전 세계 바다가 조금씩 높아지고 있답니다."
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Warm Flask Thermal Expansion Demo — Water Expands Too!",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "물도 데우면 커진다! 파란 물이 든 플라스크를 **따뜻한 물**에 담그자 유리관 속 물 높이가 스르르 올라간다!",
+      "caption": "원인 ② | 데워진 바닷물 팽창!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "바닷물도 따뜻해지면 부피가 조금씩 커져서 더 높아져!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "아하! 빙하가 녹는 것만이 아니라 물도 커지는구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT CLASSROOM EXPERIMENT BENCH — clear round flask filled with bright blue tinted water fitted with a tall narrow glass tube sitting inside a warm steaming bowl; sparkling upward arrow glow beside the rising blue water column inside the tube (NO text!). Seoyun (right) points smiling wisely, Haru (left) nods impressed wide-eyed. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Shrinking Sandy Beach — Coastal Changes",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "작아진 모래사장! 해수면이 오르면 우리가 뛰어놀던 **해수욕장**과 **갯벌**도 점점 좁아질 수 있다!",
+      "caption": "변화 ① | 좁아지는 해변과 갯벌!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "모래사장이 좁아지면 게와 조개도 살 곳이 줄겠네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "출렁!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT COASTAL SANDY COVE — gentle high tide lapping close to grassy beach dunes and wooden walkways leaving a narrow strip of wet golden sand with tiny scurrying crabs! Haru (left) and Seoyun (right) walk safely along the upper wooden boardwalk observing thoughtfully. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Low-Lying Pacific Island Homes — Neighbors at Risk",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "지대가 낮은 **작은 섬나라** 친구들의 집! 지구는 하나로 연결되어 있어 멀리 있는 이웃의 어려움도 우리 모두의 문제다!",
+      "caption": "변화 ② | 위험해진 낮은 섬마을!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "낮은 섬나라 친구들에겐 작은 높이 변화도 큰 위기야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "걱정!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT FRIENDLY PACIFIC ATOLL ISLAND PANORAMA — low sandy green strip lined with swaying coconut palms and cozy wooden seaside cottages barely above crystal blue water under warm clouds (peaceful, hopeful mood, NO disaster!). Haru (left), Seoyun (right), and hovering Komi (upper-right) watch empathetically determined to help. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Coastal Wetland & Mangrove Shield — Nature's Protector",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "든든한 자연 방파제 **갯벌과 맹그로브 숲**! 거센 파도를 부드럽게 흡수해 해안 마을을 지켜 준다!",
+      "caption": "자연 방패 | 갯벌과 해안 숲!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "갯벌과 해안 숲이 큰 파도를 막아 주는 든든한 방패야!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "튼튼!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW LUSH SUNLIT COASTAL MANGROVE WETLAND — tangled graceful green mangrove roots calmly breaking gentle turquoise waves before they reach a peaceful grassy shoreline village! Happy waterbirds perch overhead. Haru (left) and Seoyun (right) smile admiringly from a wooden nature trail. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Smart Seaside Flood-Safe Park — Adapting Smartly",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "튼튼한 해안 방파제와 물을 머금는 초록 공원! 과학 기술과 자연 보호로 미래 해안 도시를 안전하게 설계한다!",
+      "caption": "현명한 대비 | 안전한 해안 도시!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "온실가스를 줄이면서 안전한 해안 공원도 함께 만들어!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "안심!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT FUTURISTIC ECO-COASTAL PARK — elevated sunlit grassy promenade, clean curved sea wall, cheerful wooden bike paths, and serene sparkling harbor boats below blue skies! Haru (left), Seoyun (right), and hovering Komi (upper-right) wave joyfully! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "Coastal Science Center Diagram — Why Sea Level Rises",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "해수면 상승 핵심 도해! **① 육지 빙하 녹음 + ② 바닷물 열팽창 = 해수면 상승!** 한눈에 완벽 이해!",
+      "caption": "핵심 도해 | 해수면 상승 2가지 원인!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "빙하가 녹고 바닷물이 커져서 바다 높이가 쑥 올라가!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN OCEANOGRAPHY HALL — floating cleanly in center air is a sleek glowing equation hologram made strictly of pure icons (NO text, NO numbers!): [melting land glacier icon] + [warm sunlit expanding ocean waves icon] → [rising sea wave arrow icon]! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) applaud proudly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime oceanography hall motion with locked camera. Glowing translucent icon equation pulses gently in bright skylight beams while Haru, Seoyun, and hovering Komi smile nodding. Crisp 2D anime style, soft bright chime only, no dialogue, no speech, no text.",
+      "narration_ko": "육지 빙하가 녹아 바다로 흘러드는 양, 그리고 데워진 바닷물이 팽창하는 힘! 두 가지가 만나 해수면이 높아진답니다."
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Kids Writing Hopeful Postcards — Connected Planet",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "하나뿐인 푸른 지구! 우리가 아끼는 전기와 물 한 방울이 멀리 바닷가 친구들의 집을 지킨다!",
+      "caption": "연결된 지구 | 우리 모두 한 팀!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "우리가 아끼면 섬나라 친구들의 집도 지킬 수 있어!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "함께!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SEASIDE CAFÉ BALCONY — Haru (left) and Seoyun (right) sit cheerfully at a wooden table drawing cute Earth & wave postcards smiling warmly overlooking calm turquoise sea and sailboats! NO readable text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Golden Sunset Pier Deck — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "노을빛 등대와 부두! 오늘 배운 **해수면 상승 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "빙하 녹음 + 바닷물 팽창 = 해수면 상승! 완벽해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "반짝!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW GOLDEN SUNSET HARBOR WOODEN PIER reflecting peach clouds across gentle glassy ocean waves! Haru (left) gives a cheerful thumbs-up, Seoyun (right) holds up her open science journal (tiny glacier & wave doodles, NO readable text!), hovering Komi (center-right) celebrates with bright stars! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Green Earth Heroes Shield — EP32 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "다음 화 예고! **4단원 완결 `탄소 중립 실천 미션`**! 배출한 탄소 = 흡수한 탄소, 지구를 구하는 **푸른지구 지킴이 출동!**",
+      "caption": "다음 화 예고 | 탄소 중립 실천 미션!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "배출을 줄이고 흡수를 늘려서 0으로 만드는 탄소 중립!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 EP32! 4단원 완결! 푸른지구 지킴이 출동!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW HEROIC SUNLIT PARK SUMMIT overlooking gleaming green solar-powered town, wind turbines, lush forest, and sparkling clean river! Haru (left), Seoyun (right), and hovering Komi (upper-right) wear playful tiny green leaf cape badges striking cheerful eco-hero poses smiling radiant! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "육지 빙하가 녹아 바다로 흐르고 바닷물이 데워져 부피가 커지면서 해수면이 높아집니다.",
+    "해수면이 상승하면 낮은 섬나라와 해안 도시가 침수 위험에 처하고 해변·갯벌도 좁아집니다.",
+    "온실가스 줄이기와 함께 갯벌·해안 숲 보전, 안전한 해안 대비가 모두 중요합니다."
+  ],
+  "quiz": [
+    {
+      "question": "지구 온난화로 바다의 높이(해수면)가 높아지는 두 가지 큰 이유는?",
+      "context": "빙하 수조 실험과 파란 물 플라스크 실험을 함께 떠올려 보세요!",
+      "options": [
+        "육지 빙하가 녹아 바다로 흐르고, 바닷물이 따뜻해져 부피가 커지기 때문이다",
+        "바다 밑에 새로운 모래만 쌓이기 때문이다",
+        "달의 크기가 갑자기 2배로 커졌기 때문이다",
+        "지구에 비가 아예 오지 않기 때문이다"
+      ],
+      "answer": "1번 (육지 빙하가 녹아 바다로 흐르고, 바닷물이 따뜻해져 부피가 커지기 때문이다)",
+      "explanation": "육지 빙하의 융해와 바닷물의 열팽창이 합쳐져 전 세계 해수면이 높아집니다."
+    },
+    {
+      "question": "해수면 상승으로 가장 큰 어려움을 겪는 곳은 어디인가요?",
+      "context": "지대가 낮은 바닷가 마을과 작은 섬을 기억해 보세요!",
+      "options": ["지대가 낮은 섬나라와 해안 도시", "아주 높은 산 정상", "바다가 없는 내륙 사막", "우주 정거장"],
+      "answer": "1번 (지대가 낮은 섬나라와 해안 도시)",
+      "explanation": "해수면과 높이 차이가 작은 섬나라나 해안 저지대는 침수 피해에 매우 취약합니다."
+    },
+    {
+      "question": "거센 파도를 흡수해 해안 마을을 지켜 주는 고마운 '자연 방패'는?",
+      "context": "해안가에 펼쳐진 초록 숲과 갯벌을 떠올려 보세요!",
+      "options": ["갯벌과 맹그로브 같은 해안 숲", "버려진 플라스틱 더미", "빈방의 켜진 전등", "자동차 매연"],
+      "answer": "1번 (갯벌과 맹그로브 같은 해안 숲)",
+      "explanation": "갯벌과 해안 숲은 파도의 힘을 줄여 해안을 보호하고 다양한 생물의 보금자리가 됩니다."
+    }
+  ]
+}

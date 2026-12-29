@@ -1,0 +1,232 @@
+{
+  "episode_id": "S2_U4_EP32",
+  "slug": "S2_U4_EP32_carbon_neutral",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "4단원. 기후변화와 우리 생활 (4학년 2학기 · 4단원 완결)",
+  "title": "푸른지구 지킴이 출동! 탄소 중립 실천 미션",
+  "subtitle": "줄이고, 바꾸고, 심고! 배출량 = 흡수량 = ZERO!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "탄소 중립은 우리가 내뿜는 온실가스양과 숲·자연·기술로 흡수하는 양을 같게 맞춰 순배출량을 0으로 만드는 것이다",
+    "전기·물 아끼기, 대중교통·자전거 이용, 일회용품 줄이기, 음식 남기지 않기가 탄소 중립 실천이다",
+    "어린이 한 명 한 명의 작은 실천이 모여 건강한 지구와 미래를 만든다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright Eco-Command Treehouse — Carbon Neutral Mission",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "햇살 가득한 숲속 아지트! 코미가 띄운 **'배출 = 흡수 = 0'** 균형 저울을 보며 **탄소 중립** 미션을 시작한다!",
+      "caption": "4단원 완결 | 탄소 중립 미션!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "오! 내뿜는 탄소랑 흡수하는 탄소를 똑같이 맞추면 0이네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "짜잔!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNLIT FOREST TREEHOUSE ECO-CLUB ROOM with wooden balcony and leafy green views! Floating cleanly between Haru (left) and Seoyun (right) is a sleek glowing balanced scale hologram (NO text!): tiny gray cloud on left balanced perfectly level by glowing green tree & leaf sparkles on right! Haru (left) and Seoyun (right) smile excited ready for action. NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime eco treehouse motion with locked camera. Sunbeams softly shift across green leaves outside as the balanced glowing scale hologram hovers steadily; Haru and Seoyun smile enthusiastically. Crisp 2D anime style, soft bright chime only, no dialogue, no speech, no text.",
+      "narration_ko": "배출하는 온실가스를 최대한 줄이고, 남은 만큼은 푸른 숲으로 흡수해 순배출량을 0으로 만드는 것! 그것이 바로 탄소 중립이랍니다."
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "School Cafeteria Clean Plate — Mission 1: No Food Waste",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "즐거운 급식실! **먹을 만큼만 담아 깨끗이 비우기**도 음식 쓰레기에서 나오는 탄소를 확 줄이는 멋진 미션!",
+      "caption": "미션 ① | 음식 남기지 않기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "먹을 만큼만 담아 싹 비우면 탄소도 쑥 줄어들어!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "반짝반짝!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CHEERFUL SUNLIT SCHOOL CAFETERIA — Haru (left) and Seoyun (right) proudly hold up spotless sparkling clean empty stainless lunch trays smiling wide giving a thumbs-up, hovering Komi (upper-right) beams showering cheerful green star stickers! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Green Future Eco-City — Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "태양광 지붕·풍력 날개·푸른 공원·맑은 강이 어우러진 **미래 탄소 중립 도시**! 푸른지구 지킴이의 대표 표지 컷!",
+      "bubbles": [
+        { "speaker": "코미", "text": "우리의 작은 실천이 푸른 미래 지구를 만들어!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "출동~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy Makoto Shinkai x Studio Ghibli GREEN FUTURE ECO-CITY PANORAMA wide hero shot — sunlit rooftop solar gardens, graceful spinning wind turbines on emerald hills, clean bike bridges across sparkling turquoise river, joyful birds soaring through crystal blue skies! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) wear cute small green leaf cape pins cheering proudly! Generous airy headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime eco-city motion with locked camera. Graceful wind turbines turn slowly over sunlit rooftop gardens and sparkling blue river ripples; Haru, Seoyun, and hovering Komi wave happily. Crisp 2D anime style, soft uplifting chime only, no dialogue, no speech, no text.",
+      "narration_ko": "전기 아끼기, 텀블러 쓰기, 자전거 타기, 나무 심기! 우리 모두가 함께 움직이면 푸른 미래 지구는 꼭 이루어져요!"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Cozy Bedroom Power-Strip Off — Mission 2: Save Energy",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "안 쓰는 플러그 뽑고 **멀티탭 스위치 끄기**! 숨어서 새는 대기 전력까지 잡아 탄소를 아낀다!",
+      "caption": "미션 ② | 안 쓰는 전기 끄기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "안 쓰는 멀티탭 스위치만 꺼도 대기 전력이 쏙 절약돼!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "딸깍 한 번으로 지구 돕기 완전 쉽네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT TIDY STUDY ROOM — Seoyun (right) smiles neatly switching off a white power-strip switch with a cheerful green leaf indicator glow, Haru (left) nods impressed flipping off the desk lamp beside a sunny window. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Neighborhood Zero-Waste Shop — Mission 3: Reuse",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "장바구니와 **텀블러** 들고 나들이! 일회용 비닐봉지·플라스틱 컵 대신 여러 번 쓰는 물건이 최고!",
+      "caption": "미션 ③ | 텀블러·장바구니!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "내 텀블러랑 장바구니 쓰니까 쓰레기가 안 나와!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "뿌듯!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW CHARMING NEIGHBORHOOD ECO MARKET STREET with wooden storefront planters! Haru (left) carries a bright reusable cloth tote bag filled with fresh veggies smiling proud, Seoyun (right) cheers holding up her pastel stainless tumbler! Bright warm sunshine, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Crisp Bike Path Along Park Stream — Mission 4: Green Mobility",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "가까운 곳은 **걷거나 자전거**로! 시원한 바람도 쐬고 건강도 챙기고 온실가스도 0!",
+      "caption": "미션 ④ | 걷기와 자전거!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "건강도 쑥쑥, 공기도 맑게! 일석이조 탄소 중립이야!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "씽씽~!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT RIVERSIDE CHERRY-GREEN BIKE PATH — Haru (left, cute bike helmet) and Seoyun (right, cute bike helmet) pedal joyfully along a clean shaded trail beside sparkling water and blooming cosmos flowers, hovering Komi (upper-right) races cheerfully beside them! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Local Farmers' Produce Market — Seasonal Local Food",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "우리 동네에서 난 **제철 농산물** 먹기! 멀리서 실어 오는 운송 에너지를 줄여 **푸드 마일리지**도 DOWN!",
+      "caption": "미션 ⑤ | 우리 동네 제철 음식!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "가까운 곳에서 난 제철 과일은 운송 탄소도 적어!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "신선!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT OUTDOOR LOCAL FARMERS' MARKET under striped pastel canopies — wicker baskets overflowing with glossy fresh strawberries, bright oranges, crisp lettuce, and ripe tomatoes! Seoyun (right) selects fresh fruit smiling warmly, Haru (left) nods admiring the vibrant baskets! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Sparkling Forest Park Planting Festival — Carbon Sink",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "동네 공원 **나무 심기 축제**! 심은 나무들이 자라면서 이산화탄소를 쏙쏙 흡수하는 든든한 **탄소 흡수원**이 된다!",
+      "caption": "미션 ⑥ | 탄소 흡수원 나무 심기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "나무를 심어 탄소 흡수원도 쑥쑥 키워 주자!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "영차!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW JOYFUL COMMUNITY PARK PLANTING FESTIVAL under bright clouds — colorful bunting flags, families planting lush young trees together! Haru (left) pats soil around a fresh sapling beaming, Seoyun (right) waters carefully, hovering Komi (upper-right) cheers scattering sparkling green heart-leaves! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "6-Mission Eco Badge Hologram Wall — Review",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 **탄소 중립 6대 배지**! 빈 그릇 · 전기 OFF · 텀블러 · 자전거 · 제철 음식 · 나무 심기 — 모두 모아 지구를 지키자!",
+      "caption": "핵심 도해 | 탄소 중립 6대 미션!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "하루에 하나씩만 실천해도 지구 온도가 쑥 내려가!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT ECO-HERO BASE HALL — floating cleanly in bright daylight are 6 neat circular glowing emerald icon badges arranged in a 3x2 grid (NO text!): (1) sparkling empty plate, (2) power switch off, (3) reusable tumbler, (4) bicycle, (5) fresh apple basket, (6) sprouting green tree! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) salute proudly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime eco base motion with locked camera. Six glowing circular green eco badges softly shimmer in neat grid formation while Haru, Seoyun, and hovering Komi smile proudly saluting. Crisp 2D anime style, soft uplifting chime only, no dialogue, no speech, no text.",
+      "narration_ko": "빈 그릇·전기 절약·텀블러·자전거·제철 음식·나무 심기! 여섯 가지 작은 실천이 모여 탄소 중립 지구를 만든답니다."
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Golden Starlight School Rooftop — Graduation Certificate",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "4학년 2학기 1~4단원 정규 과학 완주! 서로에게 **푸른지구 지킴이 배지**를 달아 주며 활짝 웃는다!",
+      "caption": "완주 축하 | 푸른지구 지킴이 임명!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "앞으로도 매일매일 지구를 아끼는 어린이로 살 거야!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "짝짝짝!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW WARM GOLDEN SUNSET SCHOOL ROOFTOP TERRACE overlooking sparkling green town! Haru (left) and Seoyun (right) proudly pin cute matching shiny emerald leaf badges on each other's vest and cardigan smiling radiant together! Warm glowing confetti sparkles, NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Grand Rainbow Earth Plaza — Unit 4 Complete",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "4단원 `기후변화와 우리 생활` 완결! 하루·서윤·코미가 **푸른 미래 지구**를 향해 힘차게 만세!",
+      "bubbles": [
+        { "speaker": "코미", "text": "4학년 과학 1~4단원 완결! 보완편 감염병 2권만 남았어!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "만세~!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW RADIANT RAINBOW OVERLOOK PLAZA above sparkling emerald hills and shining clean city! Haru (left), Seoyun (right), and hovering Komi (center-right) throw their hands joyfully skyward celebrating under a shimmering double rainbow! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Sparkling Soap-Bubble Health Shield — SP01 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "보완편 예고! 눈에 안 보이는 **바이러스·세균**을 막아 내는 **감염병과 건강한 생활 (`S2_SP01~02`)** 출동!",
+      "caption": "보완편 예고 | 감염병 철벽 방어!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "으악! 재채기 방울 속에 작은 세균과 바이러스가?!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 S2_SP01! 감염병과 건강한 습관 탐험 출발!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT CLEAN HEALTH-SCIENCE LAB — playful cute harmless pastel cartoon germ/virus spheres bouncing harmlessly OFF a radiant sparkling iridescent soap-bubble shield! Haru (left), Seoyun (right), and hovering Komi (upper-right) grin bravely holding bright clean soap-bubble wands! NO scary monsters, NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "탄소 중립은 배출하는 온실가스양과 흡수하는 양을 같게 맞춰 순배출량을 0으로 만드는 것입니다.",
+    "음식 남기지 않기, 전기 아끼기, 텀블러·장바구니, 자전거·대중교통, 제철 음식, 나무 심기로 실천합니다.",
+    "작은 습관이 모이면 우리 모두의 푸른 지구와 건강한 미래를 지킬 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "'탄소 중립'의 뜻으로 가장 알맞은 것은 무엇인가요?",
+      "context": "숲속 아지트의 수평이 딱 맞은 균형 저울을 떠올려 보세요!",
+      "options": [
+        "배출하는 온실가스양과 흡수하는 양을 같게 맞춰 순배출량을 0으로 만드는 것",
+        "온실가스를 오늘보다 2배 더 많이 내뿜는 것",
+        "숲의 모든 나무를 베어 버리는 것",
+        "하루 종일 모든 전등을 켜 두는 것"
+      ],
+      "answer": "1번 (배출하는 온실가스양과 흡수하는 양을 같게 맞춰 순배출량을 0으로 만드는 것)",
+      "explanation": "온실가스 배출을 최대한 줄이고 숲 등으로 흡수해 순배출량이 0이 되게 하는 것이 탄소 중립입니다."
+    },
+    {
+      "question": "다음 중 탄소 중립을 실천하는 올바른 행동이 아닌 것은?",
+      "context": "탄소 중립 6대 미션 배지를 기억해 보세요!",
+      "options": [
+        "급식을 먹을 만큼만 담아 남기지 않고 비운다",
+        "안 쓰는 멀티탭 스위치를 꺼서 대기 전력을 줄인다",
+        "가까운 거리를 걷거나 자전거를 타고 다닌다",
+        "일회용 컵과 비닐봉지를 매일 10개씩 쓰고 길가에 버린다"
+      ],
+      "answer": "4번 (일회용 컵과 비닐봉지를 매일 10개씩 쓰고 길가에 버린다)",
+      "explanation": "일회용품 남용은 쓰레기와 온실가스 배출을 크게 늘립니다. 텀블러와 장바구니를 쓰는 것이 좋습니다."
+    },
+    {
+      "question": "우리 동네에서 난 '제철 농산물'을 먹으면 지구에 좋은 이유는?",
+      "context": "신선한 동네 농산물 시장 장면을 떠올려 보세요!",
+      "options": [
+        "멀리서 실어 오는 운송 에너지를 줄여 온실가스 배출을 낮출 수 있기 때문이다",
+        "제철 과일은 냉장고 전기를 10배 더 쓰기 때문이다",
+        "멀리서 비행기로 실어 와야 더 신선하기 때문이다",
+        "나무를 베어야만 농산물을 먹을 수 있기 때문이다"
+      ],
+      "answer": "1번 (멀리서 실어 오는 운송 에너지를 줄여 온실가스 배출을 낮출 수 있기 때문이다)",
+      "explanation": "가까운 지역에서 난 제철 음식은 이동 거리가 짧아 운송 과정에서 나오는 탄소가 훨씬 적습니다."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "episode_id": "S2_SP01",
+  "slug": "S2_SP01_infectious_disease",
+  "cover_panel": 3,
+  "summary_panel": 11,
+  "unit_title": "보완. 감염병과 건강한 생활 (4학년 2학기)",
+  "title": "침입자 경보! 감염병은 어떻게 퍼질까?",
+  "subtitle": "재채기 비말·손 접촉·오염된 물! 전파 경로를 딱 막아라!",
+  "grade": "초등 4학년 2학기 (2022 개정)",
+  "key_concepts": [
+    "감염병은 바이러스나 세균 같은 병원체가 우리 몸에 들어와 병을 일으키고 다른 사람에게 옮는 질병이다",
+    "감염병은 기침·재채기 비말, 오염된 손 접촉, 오염된 물·음식, 모기 같은 매개체를 통해 퍼진다",
+    "원인과 전파 경로를 정확히 알면 무섭기만 한 게 아니라 슬기롭게 예방하고 막을 수 있다"
+  ],
+  "panels": [
+    {
+      "panel_no": 1,
+      "shot_type": "Bright School Nurse Office — Achoo! Tiny Droplets",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "학교 보건실 앞! 감기에 걸려 '에취!' 재채기한 뒤 코미의 돋보기로 눈에 안 보이는 작은 방울들을 발견한다!",
+      "caption": "보완편 | 감염병은 어떻게 퍼질까?",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "어라? 에취 할 때 눈에 안 보이는 방울이 멀리 날아가네?!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "에취!", "position": "bottom-right", "angle": -6 },
+      "image_prompt": "COMPLETELY NEW SUNLIT CHEERFUL SCHOOL HALLWAY OUTSIDE NURSE ROOM — Haru (left) playfully covers his sneeze inside his elbow sleeve smiling slightly surprised while faint harmless sparkling blue mist droplets float gently in sunbeams; Seoyun (right) nods warmly holding a cute pastel tissue box! Clean luminous anime style, NO scary monsters, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime school hallway motion with locked camera. Sunbeams glint gently across tiny floating sparkles while Haru and Seoyun smile peacefully demonstrating proper sneeze etiquette. Crisp 2D anime style, soft clean room ambiance only, no dialogue, no speech, no text.",
+      "narration_ko": "감기나 독감 같은 감염병은 도대체 어떻게 다른 친구에게 옮겨 갈까요? 숨은 전파 경로를 함께 찾아봅시다!"
+    },
+    {
+      "panel_no": 2,
+      "shot_type": "Clean Microscope Discovery Room — Cute Germs & Viruses",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "코미의 **마법 현미경**! 병을 일으키는 작은 **세균과 바이러스**를 정확히 알아야 잘 막을 수 있다!",
+      "caption": "병원체 발견 | 세균과 바이러스!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "병원체는 아주 작지만 어디로 옮는지 알면 쉽게 막아!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "띠링!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT PASTEL HEALTH SCIENCE LAB — floating inside Komi's translucent glowing cyan magnifying ring are super tiny cute harmless cartoon round bacteria and spiky pastel virus sprites (friendly educational textbook style, NOT creepy!). Haru (left) leans curious smiling, Seoyun (right) sketches neatly, hovering Komi (upper-right) beams happily! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 3,
+      "shot_type": "Epic Iridescent Health Shield Dome — Cover Hero",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "반짝이는 투명 방패가 세균과 바이러스를 튕겨 내는 **건강 방어 본부** 대표 표지!",
+      "bubbles": [
+        { "speaker": "코미", "text": "전파 경로를 알면 철벽 방어 성공! 건강하게 지키자!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "팅~!", "position": "bottom-right", "angle": 6 },
+      "image_prompt": "Breathtaking iconic cover-worthy wide hero shot — bright sunlit rooftop health-shield observatory! A huge shimmering iridescent soap-bubble and clean light shield dome gently bounces away tiny playful pastel cartoon germ sprites into harmless sparkles! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) strike joyful confident health-hero poses! Generous airy headroom top-left 25%, NO text!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D theatrical anime health-shield motion with locked camera. Shimmering iridescent bubble shield gently pulses sparkling softly as Haru, Seoyun, and hovering Komi smile bravely. Crisp 2D anime style, soft bright chime only, no dialogue, no speech, no text.",
+      "narration_ko": "감염병이 어떻게 퍼지는지 알면 겁먹을 필요가 없어요! 우리 몸을 지키는 과학 방패를 함께 만들어 볼까요?"
+    },
+    {
+      "panel_no": 4,
+      "shot_type": "Classroom Door Handle Inspection — Hand Contact Path",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "전파 경로 ① **손 접촉**! 손잡이·책상·물건에 묻은 병원체가 씻지 않은 손을 타고 눈·코·입으로 들어간다!",
+      "caption": "전파 경로 ① | 오염된 손 접촉!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "손에 묻은 채 눈·코·입을 만지면 병원체가 쏙 들어가!", "position": "top-right", "tail": "down-center" },
+        { "speaker": "하루", "text": "손을 자주 씻고 얼굴은 안 만져야겠구나!", "position": "top-left", "tail": "down-center" }
+      ],
+      "image_prompt": "COMPLETELY NEW SUNLIT CLASSROOM DOORWAY — glowing subtle sparkling UV-light detector reveals faint glowing pastel dots on a shiny brass doorknob illustrating how invisible germs travel on hands (gentle clean science visual, NO text!). Seoyun (right) holds a neat glowing detector wand smiling wisely, Haru (left) checks his clean hands nodded wide-eyed. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 5,
+      "shot_type": "Sunny School Courtyard — Cough & Sneeze Droplets",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "전파 경로 ② **비말(침방울)**! 기침·재채기할 때 작은 물방울이 날아가 주변 친구에게 옮을 수 있다!",
+      "caption": "전파 경로 ② | 기침·재채기 비말!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "재채기할 땐 손 대신 옷소매로 가리는 게 최고네!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "쏙!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNLIT SCHOOL PLAYGROUND — Haru (left) happily demonstrates proper sneeze etiquette tucking his nose cleanly into his bent elbow sleeve, while Seoyun (right) claps approvingly holding up a bright cheerful check mark gesture! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 6,
+      "shot_type": "Clean Kitchen vs Spoiled Food — Water & Food Path",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "전파 경로 ③ **오염된 물과 음식**! 상한 음식이나 덜 익힌 음식을 먹으면 배탈·식중독 감염병에 걸릴 수 있다!",
+      "caption": "전파 경로 ③ | 물과 음식 조심!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "물은 깨끗이 끓여 마시고, 음식은 신선하게 보관해!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "뽀글!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT CLEAN HOME KITCHEN — sparkling clean clear water pitcher, covered fresh fruit bowl in a tidy open refrigerator, and clean steaming kettle! Haru (left) nods brightly, Seoyun (right) neatly covers a bowl with a lid, hovering Komi (upper-right) beams happily! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 7,
+      "shot_type": "Summer Dusk Wetland — Mosquitoes & Vectors",
+      "characters": ["서윤", "하루"],
+      "scene_summary_ko": "전파 경로 ④ **모기 같은 매개체**! 여름 저녁 물웅덩이 주변 모기가 병을 옮기기도 한다 — 긴 옷과 방충망으로 쏙 막기!",
+      "caption": "전파 경로 ④ | 모기 등 매개체!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "서윤", "text": "모기가 많은 곳에선 긴 옷과 방충망이 든든한 방패야!", "position": "top-right", "tail": "down-center" }
+      ],
+      "sfx": { "text": "윙~!", "position": "bottom-left", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW PEACEFUL SUMMER EVENING VERANDA overlooking garden trees — neat sparkling window insect screen safely protecting a cozy glowing room while a couple of tiny harmless cartoon mosquitoes stay clearly outside! Haru (left) and Seoyun (right) smile relaxed behind the clean screen. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 8,
+      "shot_type": "Warm Clinic Visit — Doctors & Vaccines",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "아플 땐 쉬고 **병원에 가기**! 그리고 미리 맞는 **예방 접종(백신)**은 우리 몸속 면역 군대를 튼튼하게 훈련시켜 준다!",
+      "caption": "든든한 지원군 | 병원과 예방 접종!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "예방 접종은 우리 몸속 면역 군대를 미리 훈련시켜 줘!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "튼튼!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT FRIENDLY PEDIATRIC CLINIC WAITING ROOM with pastel animal murals and warm sunny windows! A tiny glowing holographic badge near Komi shows cute smiling white immune-cell shield heroes training happily (strictly playful cute style, NO scary needles!). Haru (left) grins bravely, Seoyun (right) smiles reassuringly. NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 9,
+      "shot_type": "4-Path Prevention Hologram Board — Review",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "감염병 4대 전파 경로 한눈에! **손 접촉 · 비말(재채기) · 오염된 물/음식 · 매개체(모기)** — 경로만 끊으면 감염병 OUT!",
+      "caption": "핵심 도해 | 4대 전파 경로 차단!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "코미", "text": "네 가지 길만 딱 막아 주면 감염병은 꼼짝 못 해!", "position": "top-left", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW BRIGHT MODERN HEALTH SCIENCE MUSEUM — floating cleanly in center air are 4 sleek glowing translucent circular icon badges (NO text!): (1) sparkling soapy washed hands, (2) elbow sneeze cover, (3) clean fresh water drop & kettle, (4) clean window mesh screen blocking tiny mosquito! Haru (bottom-left), Seoyun (bottom-right), and hovering Komi (upper-right) cheer proudly!",
+      "video_scene": true,
+      "video_duration": 4,
+      "motion_prompt": "Calm, minimal, physically rock-steady 2D feature anime health museum motion with locked camera. Four glowing circular prevention icon badges shimmer softly under bright skylights while Haru, Seoyun, and hovering Komi smile proudly. Crisp 2D anime style, soft bright chime only, no dialogue, no speech, no text.",
+      "narration_ko": "손 접촉·비말·오염된 물과 음식·매개체! 네 가지 길만 잘 막아 주면 감염병을 거뜬히 예방할 수 있답니다!"
+    },
+    {
+      "panel_no": 10,
+      "shot_type": "Fresh Breezy Classroom — Ventilation Helps Everyone",
+      "characters": ["하루", "서윤"],
+      "scene_summary_ko": "쉬는 시간 창문 활짝 **환기**! 맑은 바람이 들어오면 교실 공기 속 병원체도 밖으로 쏙 빠져나간다!",
+      "caption": "교실 습관 | 쉬는 시간 환기!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "창문을 활짝 여니까 공기가 상쾌하고 기분도 최고!", "position": "top-left", "tail": "down-center" }
+      ],
+      "sfx": { "text": "상쾌!", "position": "bottom-right", "angle": -5 },
+      "image_prompt": "COMPLETELY NEW SUNLIT BREEZY ELEMENTARY CLASSROOM — curtains billowing cheerfully beside wide open windows letting sparkling fresh blue sky breeze and green leaves dance past! Haru (left) and Seoyun (right) take happy deep breaths smiling radiant! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 11,
+      "shot_type": "Sunny School Courtyard — Summary Time",
+      "characters": ["코미", "하루", "서윤"],
+      "scene_summary_ko": "푸른 운동장! 오늘 배운 **감염병 전파 경로 3줄 정리**를 멋지게 외친다!",
+      "bubbles": [
+        { "speaker": "코미", "text": "손·비말·물음식·모기 4경로 차단! 이제 건강 습관 배우자!", "position": "top-left", "tail": "none" }
+      ],
+      "sfx": { "text": "완벽!", "position": "bottom-right", "angle": 5 },
+      "image_prompt": "COMPLETELY NEW BRIGHT SUNLIT SCHOOL GARDEN DECK with blooming sunflowers and clear azure sky! Haru (left) gives a cheerful thumbs-up, Seoyun (right) holds her open health notebook (tiny soap bubble & shield doodles, NO readable text!), hovering Komi (center-right) celebrates with sparkling stars! NO text!",
+      "video_scene": false
+    },
+    {
+      "panel_no": 12,
+      "shot_type": "Sparkling Soap-Bubble Sink Station — Final Volume SP02 Teaser",
+      "characters": ["하루", "서윤", "코미"],
+      "scene_summary_ko": "대망의 마지막 34권 예고! **손 씻기 6단계 · 수면 · 운동 · 균형 식사**로 철벽 방어하는 **`S2_SP02` 건강한 습관!**",
+      "caption": "마지막 권 예고 | 철벽 방어 작전!",
+      "caption_position": "top-right",
+      "bubbles": [
+        { "speaker": "하루", "text": "드디어 마지막 34권! 비누 거품 30초 철벽 방어!", "position": "top-left", "tail": "down-center" },
+        { "speaker": "코미", "text": "다음은 S2_SP02 완결편! 34권 전권 완주 가자!", "position": "bottom-right", "tail": "none" }
+      ],
+      "image_prompt": "COMPLETELY NEW SPARKLING PASTEL HAND-WASHING FOUNTAIN gleaming with rainbow soap bubbles floating joyfully in bright sunbeams! Haru (left), Seoyun (right), and hovering Komi (upper-right) grin beaming with clean bubbly hands ready for the grand finale! NO text!",
+      "video_scene": false
+    }
+  ],
+  "summary_points": [
+    "감염병은 바이러스·세균 같은 병원체가 몸에 들어와 다른 사람에게 옮는 질병입니다.",
+    "감염병은 손 접촉, 기침·재채기 비말, 오염된 물·음식, 모기 같은 매개체로 퍼집니다.",
+    "올바른 손 씻기, 옷소매 기침 예절, 환기, 깨끗한 음식, 예방 접종으로 잘 막을 수 있습니다."
+  ],
+  "quiz": [
+    {
+      "question": "감염병이 친구에게 퍼지는 대표적인 경로가 아닌 것은?",
+      "context": "과학관에서 본 4대 전파 경로 배지를 떠올려 보세요!",
+      "options": [
+        "기침·재채기할 때 튀는 침방울(비말)",
+        "병원체가 묻은 손으로 눈·코·입을 만지는 접촉",
+        "오염된 물과 상한 음식 섭취",
+        "깨끗한 창문을 열고 환기하기"
+      ],
+      "answer": "4번 (깨끗한 창문을 열고 환기하기)",
+      "explanation": "환기는 공기 중 병원체를 바깥으로 내보내 감염병을 예방하는 좋은 습관입니다."
+    },
+    {
+      "question": "기침이나 재채기가 나올 때 가장 올바른 예절은?",
+      "context": "운동장에서 하루가 보여 준 멋진 동작을 기억해 보세요!",
+      "options": [
+        "휴지나 옷소매(팔꿈치 안쪽)로 입과 코를 가린다",
+        "친구 얼굴을 똑바로 보고 크게 재채기한다",
+        "손바닥으로 가린 뒤 바로 문손잡이를 잡는다",
+        "아무 곳에도 가리지 않고 그대로 뱉는다"
+      ],
+      "answer": "1번 (휴지나 옷소매(팔꿈치 안쪽)로 입과 코를 가린다)",
+      "explanation": "휴지나 팔꿈치 안쪽 옷소매로 가리면 침방울 확산을 크게 줄일 수 있습니다."
+    },
+    {
+      "question": "미리 맞아서 우리 몸속 면역 힘을 길러 감염병을 예방하는 것은?",
+      "context": "밝은 소아과 병원에서 코미가 설명한 지원군을 떠올려 보세요!",
+      "options": ["예방 접종(백신)", "밤늦게까지 게임하기", "손 안 씻고 밥 먹기", "상한 음식 먹기"],
+      "answer": "1번 (예방 접종(백신))",
+      "explanation": "예방 접종은 우리 몸이 병원체를 미리 기억하고 싸울 수 있도록 면역력을 길러 줍니다."
+    }
+  ]
+}
