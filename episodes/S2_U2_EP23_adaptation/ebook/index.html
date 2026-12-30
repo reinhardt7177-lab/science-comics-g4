@@ -246,7 +246,7 @@
     border: 2.5px solid var(--gold);
     box-shadow: 0 14px 30px rgba(0,0,0,0.48);
   }
-  .cover-art-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover-art-frame img { width: 100%; height: 100%; object-fit: contain; background: #141926; display: block; }
   .cover-live-ribbon {
     position: absolute; left: 12px; bottom: 12px;
     background: rgba(14, 24, 44, 0.88); color: var(--gold-bright);
@@ -340,7 +340,7 @@
     background: #fff; border-radius: 8px; overflow: hidden;
     border: 1.5px solid rgba(38, 28, 24, 0.16);
   }
-  .teaser-tile img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .teaser-tile img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #141926; display: block; }
   .teaser-tile span {
     display: block; text-align: center; font-size: 11.5px; font-weight: 800;
     padding: 4px 4px; color: #1d2b49; background: #fffdf7;
@@ -404,7 +404,7 @@
     background: rgba(255,255,255,0.75); padding: 4px 9px; border-radius: 8px;
   }
 
-  /* Comic Pages (Pages 4-9): Full-Width 4:3 Panels, ZERO Sidebars! */
+  /* Comic Pages (Pages 4-9): Full-Width 16:9 Panels, ZERO Cropping! */
   .comic-page { padding: 12px 16px 10px; }
   .two-panel-stack {
     flex: 1; min-height: 0;
@@ -417,17 +417,18 @@
   }
   .panel-frame {
     position: relative;
-    height: 100%; max-width: 100%;
-    aspect-ratio: 4 / 3;
-    border-radius: 6px; overflow: hidden;
-    background: #1b1613;
+    width: 100%; height: auto;
+    max-width: 100%; max-height: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px; overflow: hidden;
+    background: #141926;
     box-shadow: 0 5px 14px rgba(38, 28, 24, 0.22);
   }
   .panel-img {
-    width: 100%; height: 100%; object-fit: cover; display: block;
+    width: 100%; height: 100%; object-fit: contain; display: block;
   }
   .panel-video {
-    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
     display: none; background: #000; z-index: 4;
   }
   .panel-frame.playing .panel-video { display: block; }
@@ -489,8 +490,8 @@
     display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: stretch; flex-shrink: 0;
   }
   .summary-art {
-    height: 205px; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
-    border: 2px solid rgba(29, 43, 73, 0.32); background: #1d1612;
+    height: 205px; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden;
+    border: 2px solid rgba(29, 43, 73, 0.32); background: #141926;
     box-shadow: 0 6px 16px rgba(38, 28, 24, 0.14); position: relative;
   }
   .summary-art img { width: 100%; height: 100%; object-fit: contain; display: block; }
@@ -768,7 +769,7 @@
     }
     .rh-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .comic-page .two-panel-stack { gap: 4px; }
-    .panel-frame { width: auto; height: 100%; max-width: 100%; aspect-ratio: 4 / 3; }
+    .panel-frame { width: auto; height: 100%; max-width: 100%; aspect-ratio: 16 / 9; }
     .panel-img, .panel-video { object-fit: contain; }
     .panel-num-chip { left: 4px; bottom: 4px; font-size: 9px; padding: 1px 5px; }
     .zoom-btn { right: 4px; bottom: 4px; width: 22px; height: 22px; font-size: 11px; border-radius: 6px; }
@@ -819,10 +820,10 @@
     .m-cover-card .cover-title { font-size: 23px; margin: 6px 0 4px; color: #fff; }
     .m-cover-card .cover-sub { font-size: 13px; color: rgba(255,248,234,0.85); margin: 0 0 12px; line-height: 1.45; }
     .m-cover-img {
-      width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
-      border: 2px solid rgba(255,224,138,0.75);
+      width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden;
+      border: 2px solid rgba(255,224,138,0.75); background: #141926;
     }
-    .m-cover-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .m-cover-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .m-card {
       background: var(--paper); color: var(--ink); border-radius: 14px;
       padding: 15px 14px; border: 1.5px solid rgba(230,190,106,0.45);
@@ -838,7 +839,7 @@
       box-shadow: 0 10px 24px rgba(0,0,0,0.34);
     }
     .m-panel-media {
-      position: relative; width: 100%; aspect-ratio: 4 / 3; background: #1b1613;
+      position: relative; width: 100%; aspect-ratio: 16 / 9; background: #141926;
     }
     .m-panel-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .m-panel-video {
@@ -867,8 +868,8 @@
       cursor: pointer; white-space: nowrap;
     }
     .m-summary-img {
-      width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden;
-      border: 1.5px solid rgba(29,43,73,0.25); margin-bottom: 10px;
+      width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden;
+      border: 1.5px solid rgba(29,43,73,0.25); margin-bottom: 10px; background: #141926;
     }
     .m-summary-img img { width: 100%; height: 100%; object-fit: contain; background: #1d1612; display: block; }
     .m-summary-item {
@@ -1902,34 +1903,34 @@
                           <span class="shelf-ep-badge">읽는 중</span>
                         </div>
                         
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S2_U2_EP24_conservation/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP24</span>
                           <span class="shelf-ep-title">생태계 SOS! 환경 오염과 생물 보전</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         </div>
                 </div>
                 
                 <div class="shelf-unit">
                   <div class="shelf-unit-title">3. 여러 가지 기체 <em>(물질)</em></div>
                   <div class="shelf-ep-list">
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S2_U3_EP25_o2_co2/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP25</span>
                           <span class="shelf-ep-title">불을 키우는 산소 vs 불을 끄는 이산화탄소</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S2_U3_EP26_gas_temperature/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP26</span>
                           <span class="shelf-ep-title">찌그러진 탁구공 부활! 온도와 기체 부피</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
-                        <div class="shelf-ep planned">
+                        <a class="shelf-ep ready" href="../../S2_U3_EP27_gas_pressure/ebook/index.html" style="text-decoration:none;">
                           <span class="shelf-ep-id">EP27</span>
                           <span class="shelf-ep-title">주사기 속 투명 스프링! 압력과 기체 부피</span>
-                          <span class="shelf-ep-badge">예정</span>
-                        </div>
+                          <span class="shelf-ep-badge">완성 →</span>
+                        </a>
                         
                         <div class="shelf-ep planned">
                           <span class="shelf-ep-id">EP28</span>
