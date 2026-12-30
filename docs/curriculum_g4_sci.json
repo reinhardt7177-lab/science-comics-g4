@@ -336,7 +336,7 @@
                 "압력이 커지면 기체 부피 감소",
                 "압력이 작아지면 기체 부피 증가"
               ],
-              "status": "planned"
+              "status": "completed"
             },
             {
               "id": "S2_U3_EP28",
