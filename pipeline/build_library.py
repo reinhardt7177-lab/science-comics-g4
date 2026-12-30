@@ -290,10 +290,25 @@ def main() -> None:
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>무무 학습만화 서재 | 학년·과목별 교과서 코믹스</title>
-<meta property="og:title" content="무무 학습만화 서재 | 학년·과목별 교과서 코믹스" />
-<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(3D 양장 전자책·AI 영상·문해력 퀴즈) 디지털 서재입니다." />
-<meta property="og:image" content="https://comics.mumuworld.com/og-cover.webp" />
+<title>무무 학습만화 서재 | 초등 4학년 과학 교과서 코믹스</title>
+<meta name="description" content="2022 개정 초등 4학년 과학 34권(3D 양장 전자책·라이브 AI 영상·문해력 퀴즈·A4 인쇄본)을 한곳에서 읽는 무무 학습만화 서재입니다." />
+<meta name="theme-color" content="#2b1e15" />
+<link rel="canonical" href="https://comics.mumuworld.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="무무 학습만화 서재" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://comics.mumuworld.com/" />
+<meta property="og:title" content="무무 학습만화 서재 | 초등 4학년 과학 교과서 코믹스" />
+<meta property="og:description" content="2022 개정 초등 4학년 과학 34권(현재 {sci_done}권 공개 · 라이브 AI 영상 {sci_videos}편 · 문해력 퀴즈)을 3D 양장 전자책으로 바로 만나보세요." />
+<meta property="og:image" content="https://comics.mumuworld.com/og-cover.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="무무 학습만화 서재 초등 4학년 과학 34권 표지" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="무무 학습만화 서재 | 초등 4학년 과학 교과서 코믹스" />
+<meta name="twitter:description" content="2022 개정 초등 4학년 과학 34권(현재 {sci_done}권 공개 · 라이브 AI 영상 {sci_videos}편) 3D 양장 전자책" />
+<meta name="twitter:image" content="https://comics.mumuworld.com/og-cover.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Jua&family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">

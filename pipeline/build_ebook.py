@@ -377,7 +377,22 @@ def build_html(
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>{esc(ep_num_label)} {esc(episode['title'])} | 교과서 코믹스 전자책</title>
+<title>{esc(ep_num_label)} {esc(episode['title'])} | 무무 학습만화 서재</title>
+<meta name="description" content="{esc(episode.get('unit_title', ''))} · {esc(episode.get('subtitle', episode['title']))}" />
+<meta name="theme-color" content="#2b1e15" />
+<link rel="canonical" href="https://comics.mumuworld.com/episodes/{esc(episode['slug'])}/ebook/" />
+<meta property="og:type" content="book" />
+<meta property="og:site_name" content="무무 학습만화 서재" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://comics.mumuworld.com/episodes/{esc(episode['slug'])}/ebook/" />
+<meta property="og:title" content="{esc(ep_num_label)} {esc(episode['title'])}" />
+<meta property="og:description" content="{esc(episode.get('unit_title', ''))} · {esc(episode.get('subtitle', '3D 넘기는 전자책과 문해력 퀴즈로 재미있게 배우는 과학!'))}" />
+<meta property="og:image" content="https://comics.mumuworld.com/episodes/{esc(episode['slug'])}/ebook/assets/cover_art.png" />
+<meta property="og:image:alt" content="{esc(ep_num_label)} {esc(episode['title'])} 표지" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{esc(ep_num_label)} {esc(episode['title'])}" />
+<meta name="twitter:description" content="{esc(episode.get('unit_title', ''))} · {esc(episode.get('subtitle', ''))}" />
+<meta name="twitter:image" content="https://comics.mumuworld.com/episodes/{esc(episode['slug'])}/ebook/assets/cover_art.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Jua&family=Noto+Sans+KR:wght@400;600;700;900&display=swap" rel="stylesheet">

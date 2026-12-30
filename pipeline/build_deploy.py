@@ -161,7 +161,7 @@ def build_dist() -> None:
     expected: set[Path] = set()
     copied = 0
 
-    for name in ("library.html", "index.html", "og-cover.webp"):
+    for name in ("library.html", "index.html", "og-cover.webp", "og-cover.jpg"):
         src = ROOT / name
         if src.exists():
             dst = DIST / name
